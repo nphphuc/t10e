@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import Icon, { type IconName } from '../ui/Icon';
 import { countOf } from '../ui/SubjectPage';
 import '../ui/sheet.css';
-import { pru213Map, prn222Map, prn232Map, prm393Map, pmg201cMap, mln111Map, mln122Map } from './ReviewPage';
+import { pru213Map, prn222Map, prn232Map, prm393Map, hcm202Map, pmg201cMap, mln111Map, mln122Map } from './ReviewPage';
 
 // Ẩn khu SWD392 (Bài học / Ôn thi PE / Ôn thi FE). Đổi thành true để hiện lại —
 // các route /home, /pe-review, /term-bank vẫn hoạt động bình thường.
@@ -19,6 +19,8 @@ type Subject = {
 };
 
 const SUBJECTS: Subject[] = [
+  { to: '/hcm202', code: 'HCM202', name: 'Tư tưởng Hồ Chí Minh', icon: 'star', mark: 0,
+    total: ['d1', 'd2', 'd3', 'd4', 'd5', 'd6'].reduce((n, k) => n + countOf(hcm202Map[k]), 0) },
   { to: '/prm393', code: 'PRM393', name: 'Mobile — Flutter & Dart', icon: 'phone', mark: 3,
     total: countOf(prm393Map['fe']) + countOf(prm393Map['re']) + countOf(prm393Map['b5']) },
   { to: '/prn232', code: 'PRN232', name: '.NET Web API — REST, gRPC, OData, WCF', icon: 'globe', mark: 2,

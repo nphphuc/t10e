@@ -67,6 +67,12 @@ import prn232Sp26 from '../content/prn232/prn232-sp26.json';
 import prm393Fe from '../content/prm393/prm393-fe.json';
 import prm393Re from '../content/prm393/prm393-re.json';
 import prm393B5 from '../content/prm393/prm393-b5.json';
+import hcm202D1 from '../content/hcm202/hcm202-d1.json';
+import hcm202D2 from '../content/hcm202/hcm202-d2.json';
+import hcm202D3 from '../content/hcm202/hcm202-d3.json';
+import hcm202D4 from '../content/hcm202/hcm202-d4.json';
+import hcm202D5 from '../content/hcm202/hcm202-d5.json';
+import hcm202D6 from '../content/hcm202/hcm202-d6.json';
 
 // Quiz môn PMG201c (Project Management) — 3 đề thi thật + trộn 3 đề + chia theo chủ đề
 import pmg201cD1 from '../content/pmg201c/pmg201c-d1.json';
@@ -266,6 +272,20 @@ export const prm393Map: Record<string, any> = {
   'b5': prm393B5,
 };
 
+export const hcm202Map: Record<string, any> = {
+  'd1': hcm202D1, 'd2': hcm202D2, 'd3': hcm202D3, 'd4': hcm202D4, 'd5': hcm202D5, 'd6': hcm202D6,
+};
+
+// Đề trộn HCM202: 50 câu ngẫu nhiên từ cả 6 đề — KHÔNG đảo vị trí đáp án.
+function buildHcm202Mix() {
+  const pool = [hcm202D1, hcm202D2, hcm202D3, hcm202D4, hcm202D5, hcm202D6].flatMap((d: any) => d.questions);
+  return {
+    id: 'HCM202-MIX',
+    title: 'HCM202 — Đề Trộn (50 câu)',
+    questions: shuffleArray(pool).slice(0, 50),
+  };
+}
+
 // Đề trộn PRM393: gộp 3 đề, bỏ câu trùng (cùng đề bài), lấy ngẫu nhiên 50 câu — KHÔNG đảo vị trí đáp án.
 function buildPrm393Mix() {
   const seen = new Set<string>();
@@ -464,7 +484,7 @@ const MISCONCEPTION_INFO: Record<string, { title: string; desc: string; advice: 
 
 const SUPPORTED_REVIEW_TYPES = new Set(['choice', 'multi', 'truefalse', 'order', 'match']);
 
-export default function ReviewPage({ isPeReview = false, isTermBank = false, isMockExam = false, isPru213 = false, isPrn222 = false, isPrn222Mix = false, isPmg201c = false, isPmg201cMix = false, isMln111 = false, isMln111Mix = false, isMln122 = false, isMln122Mix = false, isPrn232 = false, isPrn232Mix = false, isPrm393 = false, isPrm393Mix = false, levelIdOverride }: { isPeReview?: boolean; isTermBank?: boolean; isMockExam?: boolean; isPru213?: boolean; isPrn222?: boolean; isPrn222Mix?: boolean; isPmg201c?: boolean; isPmg201cMix?: boolean; isMln111?: boolean; isMln111Mix?: boolean; isMln122?: boolean; isMln122Mix?: boolean; isPrn232?: boolean; isPrn232Mix?: boolean; isPrm393?: boolean; isPrm393Mix?: boolean; levelIdOverride?: string }) {
+export default function ReviewPage({ isPeReview = false, isTermBank = false, isMockExam = false, isPru213 = false, isPrn222 = false, isPrn222Mix = false, isPmg201c = false, isPmg201cMix = false, isMln111 = false, isMln111Mix = false, isMln122 = false, isMln122Mix = false, isPrn232 = false, isPrn232Mix = false, isPrm393 = false, isPrm393Mix = false, isHcm202 = false, isHcm202Mix = false, levelIdOverride }: { isPeReview?: boolean; isTermBank?: boolean; isMockExam?: boolean; isPru213?: boolean; isPrn222?: boolean; isPrn222Mix?: boolean; isPmg201c?: boolean; isPmg201cMix?: boolean; isMln111?: boolean; isMln111Mix?: boolean; isMln122?: boolean; isMln122Mix?: boolean; isPrn232?: boolean; isPrn232Mix?: boolean; isPrm393?: boolean; isPrm393Mix?: boolean; isHcm202?: boolean; isHcm202Mix?: boolean; levelIdOverride?: string }) {
   const { levelId } = useParams<{ levelId: string }>();
   const resolvedLevelId = levelIdOverride ?? levelId;
   const navigate = useNavigate();
@@ -478,6 +498,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [mln122MixData, setMln122MixData] = useState<any>(() => (isMln122Mix ? buildMln122Mix() : null));
   const [prn232MixData, setPrn232MixData] = useState<any>(() => (isPrn232Mix ? buildPrn232Mix() : null));
   const [prm393MixData, setPrm393MixData] = useState<any>(() => (isPrm393Mix ? buildPrm393Mix() : null));
+  const [hcm202MixData, setHcm202MixData] = useState<any>(() => (isHcm202Mix ? buildHcm202Mix() : null));
 
   let reviewData = null;
   let reviewLessonId: string | null = null;
@@ -492,6 +513,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     reviewData = mln111MixData;
   } else if (isMln122Mix) {
     reviewData = mln122MixData;
+  } else if (isHcm202Mix) {
+    reviewData = hcm202MixData;
   } else if (isPrm393Mix) {
     reviewData = prm393MixData;
   } else if (isPrn232Mix) {
@@ -510,6 +533,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     reviewData = resolvedLevelId ? mln111Map[resolvedLevelId] : null;
   } else if (isMln122) {
     reviewData = resolvedLevelId ? mln122Map[resolvedLevelId] : null;
+  } else if (isHcm202) {
+    reviewData = resolvedLevelId ? hcm202Map[resolvedLevelId] : null;
   } else if (isPrm393) {
     reviewData = resolvedLevelId ? prm393Map[resolvedLevelId] : null;
   } else if (isPrn232) {
@@ -530,7 +555,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [isFinished, setIsFinished] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
+  const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
 
   if (!reviewData) {
     return (
@@ -702,6 +727,9 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     }
     if (isPrm393Mix) {
       setPrm393MixData(buildPrm393Mix());
+    }
+    if (isHcm202Mix) {
+      setHcm202MixData(buildHcm202Mix());
     }
   };
 

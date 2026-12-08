@@ -1,0 +1,621 @@
+{
+  "id": "HCM202-D5",
+  "title": "HCM202 — Đề 5",
+  "questions": [
+    {
+      "id": "HCM202-D5-01",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vì sao đoàn kết được xem là nguồn sức mạnh của cách mạng?",
+      "options": [
+        "Vì đoàn kết tạo sự thống nhất giữa các tầng lớp xã hội",
+        "Vì đoàn kết góp phần phát triển phong trào quần chúng",
+        "Vì đoàn kết tập hợp được mọi lực lượng yêu nước",
+        "Vì đoàn kết giúp củng cố tinh thần dân tộc trong nhân dân"
+      ],
+      "correct": 2,
+      "explanation": "Đoàn kết tập hợp được mọi lực lượng yêu nước, tạo thành sức mạnh to lớn của cách mạng."
+    },
+    {
+      "id": "HCM202-D5-02",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, người cán bộ nhà nước phải chống thái độ nào?",
+      "options": [
+        "Cậy quyền, hách dịch, coi thường nhân dân",
+        "Gần gũi nhân dân trong quá trình công tác",
+        "Tôn trọng quyền giám sát của nhân dân",
+        "Lắng nghe ý kiến của quần chúng ở cơ sở"
+      ],
+      "correct": 0,
+      "explanation": "Cán bộ là \"công bộc\" của dân, phải chống thái độ cậy quyền, hách dịch, coi thường nhân dân."
+    },
+    {
+      "id": "HCM202-D5-03",
+      "type": "choice",
+      "prompt": "Tư tưởng Hồ Chí Minh có giá trị như thế nào đối với phong trào giải phóng dân tộc trên thế giới?",
+      "options": [
+        "Góp phần nâng cao tinh thần phản kháng của các dân tộc bị áp bức",
+        "Cổ vũ các dân tộc thuộc địa đấu tranh giành độc lập dân tộc",
+        "Góp phần tăng cường tinh thần đoàn kết quốc tế giữa các dân tộc bị áp bức",
+        "Khẳng định vai trò của các nước thuộc địa trong lịch sử nhân loại hiện đại"
+      ],
+      "correct": 1,
+      "explanation": "Tư tưởng Hồ Chí Minh cổ vũ các dân tộc thuộc địa đứng lên đấu tranh giành độc lập."
+    },
+    {
+      "id": "HCM202-D5-04",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vì sao phải xây dựng đội ngũ cán bộ vừa có đức vừa có tài?",
+      "options": [
+        "Vì cán bộ hỗ trợ nhân dân tham gia các hoạt động xã hội",
+        "Vì cán bộ làm cho thủ tục hành chính được thực hiện đều hơn",
+        "Vì cán bộ giúp triển khai một số nhiệm vụ quản lý ở địa phương",
+        "Vì cán bộ quyết định chất lượng hoạt động của Nhà nước phục vụ nhân dân"
+      ],
+      "correct": 3,
+      "explanation": "Cán bộ quyết định chất lượng hoạt động của bộ máy nhà nước phục vụ nhân dân, nên phải vừa có đức vừa có tài."
+    },
+    {
+      "id": "HCM202-D5-05",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, căn bệnh nào làm Nhà nước xa rời bản chất vì dân?",
+      "options": [
+        "Hạn chế về kỹ năng hành chính",
+        "Thiếu phối hợp giữa các cơ quan",
+        "Quan liêu, tham ô, lãng phí",
+        "Chậm đổi mới phương pháp làm việc"
+      ],
+      "correct": 2,
+      "explanation": "Quan liêu, tham ô, lãng phí làm Nhà nước xa rời bản chất vì dân."
+    },
+    {
+      "id": "HCM202-D5-06",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, nội dung nào phản ánh đúng bản chất của nền tổng đại đoàn kết dân tộc?",
+      "options": [
+        "Hoạt động đoàn kết giữa các tổ chức chính trị xã hội trong cộng đồng",
+        "Sự tham gia rộng rãi của các tầng lớp yêu nước trong xã hội",
+        "Liên minh công - nông - trí thức dưới sự lãnh đạo của Đảng",
+        "Mặt trận dân tộc thống nhất tập hợp các lực lượng cách mạng"
+      ],
+      "correct": 2,
+      "explanation": "Nền tảng của khối đại đoàn kết là liên minh công - nông - trí thức dưới sự lãnh đạo của Đảng."
+    },
+    {
+      "id": "HCM202-D5-07",
+      "type": "choice",
+      "prompt": "Nhà nước của nhân dân theo Hồ Chí Minh được hiểu như thế nào?",
+      "options": [
+        "Nhân dân tham gia một số hoạt động quản lý xã hội",
+        "Nhân dân có điều kiện đóng góp ý kiến vào công việc chung",
+        "Mọi quyền lực trong Nhà nước đều thuộc về nhân dân",
+        "Nhà nước chăm lo các quyền lợi chính đáng của nhân dân"
+      ],
+      "correct": 2,
+      "explanation": "Nhà nước của nhân dân: mọi quyền lực trong Nhà nước đều thuộc về nhân dân."
+    },
+    {
+      "id": "HCM202-D5-08",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, chủ nghĩa xã hội trước hết nhằm mục tiêu gì?",
+      "options": [
+        "Nâng cao đời sống vật chất và tinh thần của nhân dân",
+        "Hạn chế các hình thức bất bình đẳng xã hội trong quá trình phát triển đất nước",
+        "Từng bước hoàn thiện các quan hệ xã hội phù hợp với lợi ích của nhân dân lao động",
+        "Phát triển lực lượng sản xuất hiện đại gắn với tiến bộ xã hội"
+      ],
+      "correct": 0,
+      "explanation": "CNXH trước hết nhằm nâng cao đời sống vật chất và tinh thần của nhân dân."
+    },
+    {
+      "id": "HCM202-D5-09",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, xây dựng Nhà nước hợp hiến, hợp pháp có ý nghĩa gì?",
+      "options": [
+        "Tạo điều kiện thuận lợi cho một số hoạt động vận động quần chúng",
+        "Mở rộng phạm vi quản lý của các cơ quan trong bộ máy nhà nước",
+        "Khẳng định quyền lực nhà nước do nhân dân trao và được pháp luật quy định",
+        "Tăng cường hiệu quả xử lý các công việc hành chính thường xuyên"
+      ],
+      "correct": 2,
+      "explanation": "Nhà nước hợp hiến, hợp pháp khẳng định quyền lực nhà nước do nhân dân trao (qua Tổng tuyển cử) và được pháp luật quy định."
+    },
+    {
+      "id": "HCM202-D5-10",
+      "type": "choice",
+      "prompt": "Cương lĩnh chính trị đầu tiên của Đảng phản ánh tư tưởng Hồ Chí Minh ở những nội dung nào?",
+      "options": [
+        "Thể hiện tinh thần đoàn kết giữa phong trào cách mạng Việt Nam và thế giới",
+        "Đề cập nhiệm vụ đấu tranh chống các thế lực áp bức ở Việt Nam",
+        "Khẳng định vai trò lãnh đạo của giai cấp công nhân trong cách mạng Việt Nam",
+        "Thể hiện tư tưởng độc lập dân tộc gắn liền với cách mạng vô sản"
+      ],
+      "correct": 3,
+      "explanation": "Cương lĩnh 1930 thể hiện tư tưởng độc lập dân tộc gắn liền với chủ nghĩa xã hội, theo con đường cách mạng vô sản."
+    },
+    {
+      "id": "HCM202-D5-11",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vai trò của Đảng trong xây dựng khối đại đoàn kết dân tộc là gì?",
+      "options": [
+        "Điều phối sự phối hợp giữa các tổ chức chính trị xã hội",
+        "Hỗ trợ triển khai các phong trào vận động quần chúng yêu nước",
+        "Tổ chức các hoạt động đoàn kết trong quần chúng nhân dân",
+        "Giữ vai trò định hướng và bảo đảm sự thống nhất của khối đại đoàn kết"
+      ],
+      "correct": 3,
+      "explanation": "Đảng vừa là thành viên vừa là lực lượng lãnh đạo, giữ vai trò định hướng và bảo đảm sự thống nhất của khối đại đoàn kết."
+    },
+    {
+      "id": "HCM202-D5-12",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vì sao đại đoàn kết dân tộc được xem là vấn đề chiến lược của cách mạng Việt Nam?",
+      "options": [
+        "Vì đại đoàn kết tạo cơ sở mở rộng lực lượng cách mạng",
+        "Vì đại đoàn kết hỗ trợ phát huy tinh thần yêu nước trong nhân dân",
+        "Vì đại đoàn kết góp phần duy trì sự ổn định xã hội",
+        "Vì đại đoàn kết là nhân tố quyết định thắng lợi của cách mạng"
+      ],
+      "correct": 3,
+      "explanation": "Đại đoàn kết là vấn đề chiến lược vì là nhân tố quyết định thắng lợi của cách mạng."
+    },
+    {
+      "id": "HCM202-D5-13",
+      "type": "choice",
+      "prompt": "Theo giáo trình Tư tưởng Hồ Chí Minh, lý luận về đảng kiểu mới của giai cấp vô sản do ai đưa ra?",
+      "options": [
+        "C. Mác",
+        "J. Stalin",
+        "Hồ Chí Minh",
+        "V.I. Lênin"
+      ],
+      "correct": 3,
+      "explanation": "Lý luận về đảng kiểu mới của giai cấp vô sản do V.I. Lênin đưa ra."
+    },
+    {
+      "id": "HCM202-D5-14",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vai trò lãnh đạo tất yếu của Đảng Cộng sản Việt Nam xuất phát từ yêu cầu nào sau đây?",
+      "options": [
+        "Từ yêu cầu phát triển của dân tộc Việt Nam",
+        "Từ yêu cầu của giai cấp công nhân Việt Nam",
+        "Từ yêu cầu của Hồ Chí Minh và các nhà lãnh đạo của Đảng",
+        "Từ yêu cầu của Quốc tế Cộng sản"
+      ],
+      "correct": 0,
+      "explanation": "Đảng lãnh đạo là tất yếu, xuất phát từ yêu cầu phát triển của dân tộc Việt Nam."
+    },
+    {
+      "id": "HCM202-D5-15",
+      "type": "choice",
+      "prompt": "Đâu không phải là yêu cầu của Hồ Chí Minh sau thắng lợi của Cách mạng Tháng Tám năm 1945?",
+      "options": [
+        "Làm cho dân có chỗ ở",
+        "Làm cho dân có ăn",
+        "Làm cho dân có tài chính",
+        "Làm cho dân có học hành"
+      ],
+      "correct": 2,
+      "explanation": "Sau Cách mạng Tháng Tám, Người yêu cầu \"làm cho dân có ăn, có mặc, có chỗ ở, có học hành\"."
+    },
+    {
+      "id": "HCM202-D5-16",
+      "type": "choice",
+      "prompt": "Văn hào nào sau đây được coi là những người đỡ đầu văn học cho Hồ Chí Minh?",
+      "options": [
+        "Anatole France",
+        "William Shakespeare",
+        "Lỗ Tấn",
+        "Léon Tolstoi"
+      ],
+      "correct": 0,
+      "explanation": "Theo đáp án phổ biến của câu này: văn hào Anatole France được xem là người đỡ đầu văn học của Nguyễn Ái Quốc thời ở Pháp. (Đề không có đáp án gốc — nên kiểm tra lại với giáo trình.)"
+    },
+    {
+      "id": "HCM202-D5-17",
+      "type": "choice",
+      "prompt": "Vì sao một số người trong Quốc tế Cộng sản và Đảng Cộng sản Đông Dương có những nhìn nhận sai lầm về Hồ Chí Minh ngay sau khi thành lập Đảng Cộng sản Việt Nam đầu năm 1930?",
+      "options": [
+        "Những định kiến về văn hóa và dân tộc ảnh hưởng đến cách đánh giá về Hồ Chí Minh của một số người trong Quốc tế Cộng sản và Đảng Cộng sản Đông Dương",
+        "Có sự tranh chấp và áp lực từ các phong trào quốc gia khác trong khu vực, khiến cho một số thành viên có thể xem nhẹ hoặc hiểu sai các chiến lược cách mạng mà Hồ Chí Minh đang đề xuất",
+        "Do chịu ảnh hưởng quan điểm giáo điều tả khuynh xuất hiện trong Đại hội VI của Quốc tế Cộng sản, không nắm vững tình hình các dân tộc thuộc địa và ở Đông Dương",
+        "Trong giai đoạn đầu của Đảng Cộng sản Việt Nam, có nhiều tổ chức và cá nhân với quan điểm khác nhau, dẫn đến sự phân vân và tranh cãi trong nội bộ, điều này cũng ảnh hưởng đến cách nhìn nhận Hồ Chí Minh"
+      ],
+      "correct": 2,
+      "explanation": "Do ảnh hưởng quan điểm giáo điều \"tả\" khuynh từ Đại hội VI Quốc tế Cộng sản (1928), không nắm vững tình hình thuộc địa và Đông Dương."
+    },
+    {
+      "id": "HCM202-D5-18",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, cán bộ Nhà nước muốn được dân yêu, được lòng dân thì trước hết cần làm gì?",
+      "options": [
+        "Phải có một tinh thần chí công vô tư",
+        "Phải có lòng nhân ái, vị tha với lỗi lầm của dân",
+        "Phải yêu dân, phải đặt lợi ích của dân lên trên hết thảy",
+        "Phải biết tự phê bình và phê bình"
+      ],
+      "correct": 2,
+      "explanation": "Muốn được dân yêu, được lòng dân, cán bộ phải yêu dân, đặt lợi ích của dân lên trên hết."
+    },
+    {
+      "id": "HCM202-D5-19",
+      "type": "choice",
+      "prompt": "Hồ Chí Minh trích dẫn tục ngữ “Nhiều sãi không ai đóng cửa chùa” nhằm nói về điều gì trong nguyên tắc hoạt động của Đảng?",
+      "options": [
+        "Phải có kỷ luật tự giác, nghiêm minh, không ngó lơ, bỏ qua sai phạm, khuyết điểm của đảng viên",
+        "Phải có tập thể lãnh đạo, tránh việc chuyên quyền, độc đoán, độc hành",
+        "Phải thường xuyên phê bình và tự phê bình, tránh việc cứ làm cho xong, cho qua mặc kệ khuyết điểm",
+        "Phải có cá nhân phụ trách, tránh việc người này ủy người kia, người kia ủy người nọ, kết quả là không ai thi hành"
+      ],
+      "correct": 3,
+      "explanation": "\"Nhiều sãi không ai đóng cửa chùa\" nói về nguyên tắc tập thể lãnh đạo, cá nhân phụ trách — phải có người chịu trách nhiệm cụ thể."
+    },
+    {
+      "id": "HCM202-D5-20",
+      "type": "multi",
+      "prompt": "Nội hàm cơ bản trong khái niệm Tư tưởng Hồ Chí Minh bao gồm nội dung nào sau đây? Chọn 3 phương án.",
+      "options": [
+        "Bản chất khoa học và cách mạng",
+        "Sự ghi nhận quá trình nhận thức của các vĩ nhân về tư tưởng Hồ Chí Minh",
+        "Ý nghĩa của tư tưởng Hồ Chí Minh",
+        "Cơ sở hình thành tư tưởng Hồ Chí Minh"
+      ],
+      "correctSet": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Định nghĩa tư tưởng Hồ Chí Minh trong giáo trình gồm: bản chất khoa học và cách mạng; nguồn gốc/cơ sở hình thành; nội dung; giá trị, ý nghĩa. \"Sự ghi nhận của các vĩ nhân\" không thuộc nội hàm."
+    },
+    {
+      "id": "HCM202-D5-21",
+      "type": "choice",
+      "prompt": "Theo giáo trình Tư tưởng Hồ Chí Minh, nguyên tắc nào được coi là rất cơ bản trong phương pháp luận nghiên cứu tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Sự quán triệt của quan điểm lịch sử - cụ thể",
+        "Sự thống nhất giữa tính đẳng và tính khoa học",
+        "Sự thống nhất giữa tính kế thừa và phát triển",
+        "Sự quán triệt của quan điểm toàn diện và hệ thống"
+      ],
+      "correct": 1,
+      "explanation": "Thống nhất giữa tính đảng và tính khoa học là nguyên tắc phương pháp luận rất cơ bản khi nghiên cứu tư tưởng Hồ Chí Minh."
+    },
+    {
+      "id": "HCM202-D5-22",
+      "type": "choice",
+      "prompt": "Khẳng định nào sau đây đúng với quan điểm của Hồ Chí Minh về hình thức dân chủ gián tiếp?",
+      "options": [
+        "Nhân dân trực tiếp quyết định mọi vấn đề liên quan đến quốc gia",
+        "Đây là hình thức dân chủ hoàn bị nhất",
+        "Quyền lực nhà nước là do nhân dân ủy thác cho",
+        "Cán bộ, đảng viên làm quan cách mạng trong hình thức này"
+      ],
+      "correct": 2,
+      "explanation": "Dân chủ gián tiếp (đại diện): quyền lực nhà nước là do nhân dân ủy thác cho các cơ quan đại diện."
+    },
+    {
+      "id": "HCM202-D5-23",
+      "type": "choice",
+      "prompt": "Tư tưởng dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc được Hồ Chí Minh tiếp thu và vận dụng sáng tạo từ nhà cách mạng nào sau đây?",
+      "options": [
+        "Stalin",
+        "Tôn Trung Sơn",
+        "Găngđi",
+        "Mao Trạch Đông"
+      ],
+      "correct": 1,
+      "explanation": "Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc là chủ nghĩa Tam dân của Tôn Trung Sơn."
+    },
+    {
+      "id": "HCM202-D5-24",
+      "type": "choice",
+      "prompt": "Hồ Chí Minh nói: “Chở thuyền và lật thuyền cũng là dân” nhằm đề cập đến điều kiện nào để xây dựng khối đại đoàn kết dân tộc?",
+      "options": [
+        "Phải lấy điểm chung làm điểm quy tụ",
+        "Phải kế thừa truyền thống yêu nước của dân tộc",
+        "Phải có lòng khoan dung, độ lượng với con người",
+        "Phải có niềm tin vào nhân dân"
+      ],
+      "correct": 3,
+      "explanation": "\"Chở thuyền và lật thuyền cũng là dân\" — phải tin vào sức mạnh của nhân dân."
+    },
+    {
+      "id": "HCM202-D5-25",
+      "type": "choice",
+      "prompt": "Tổ chức Giáo dục, Khoa học và Văn hóa của Liên hợp quốc (UNESCO) ra Nghị quyết vinh danh Chủ tịch Hồ Chí Minh là “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam” vào thời gian nào?",
+      "options": [
+        "1987",
+        "1990",
+        "1969",
+        "1989"
+      ],
+      "correct": 0,
+      "explanation": "Năm 1987, UNESCO ra Nghị quyết vinh danh Hồ Chí Minh \"Anh hùng giải phóng dân tộc, Nhà văn hóa kiệt xuất của Việt Nam\" (kỷ niệm 100 năm ngày sinh năm 1990)."
+    },
+    {
+      "id": "HCM202-D5-26",
+      "type": "choice",
+      "prompt": "Trong Chánh cương văn tắt của Đảng năm 1930, Hồ Chí Minh xác định phương hướng chiến lược của cách mạng Việt Nam là làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới hình thái xã hội nào?",
+      "options": [
+        "Chủ nghĩa tư bản",
+        "Xã hội cộng sản",
+        "Chủ nghĩa xã hội",
+        "Quá độ lên chủ nghĩa xã hội"
+      ],
+      "correct": 1,
+      "explanation": "Chánh cương vắn tắt: \"làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản\"."
+    },
+    {
+      "id": "HCM202-D5-27",
+      "type": "choice",
+      "prompt": "Cơ sở phương pháp luận nền tảng nhất quyết định việc tiếp cận và nghiên cứu khoa học môn học Tư tưởng Hồ Chí Minh là gì?",
+      "options": [
+        "Phương pháp luận của các học thuyết tư sản",
+        "Phương pháp phân tích hành vi của chủ nghĩa thực chứng phương Tây",
+        "Phương pháp luận duy vật biện chứng và duy vật lịch sử của chủ nghĩa Mác - Lênin",
+        "Phương pháp tiếp cận khoa học, cách mạng, hiện đại"
+      ],
+      "correct": 2,
+      "explanation": "Phương pháp luận nền tảng là duy vật biện chứng và duy vật lịch sử của chủ nghĩa Mác - Lênin."
+    },
+    {
+      "id": "HCM202-D5-28",
+      "type": "choice",
+      "prompt": "Việc phân biệt rõ ràng giữa 'Tư tưởng Hồ Chí Minh' (với tư cách là một hệ thống lý luận khoa học) và 'Suy nghĩ cá nhân của Hồ Chí Minh' trong sinh hoạt thường ngày là biểu hiện của việc áp dụng phương pháp nào?",
+      "options": [
+        "Phương pháp diễn giải khoa học",
+        "Phương pháp điều tra xã hội học",
+        "Phương pháp lôgic và phân tích cấu trúc hệ thống",
+        "Phương pháp trích dẫn văn bản"
+      ],
+      "correct": 2,
+      "explanation": "Phân biệt hệ thống lý luận với suy nghĩ cá nhân thường ngày là áp dụng phương pháp lôgic, phân tích cấu trúc hệ thống."
+    },
+    {
+      "id": "HCM202-D5-29",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vì sao đại đoàn kết dân tộc có ý nghĩa chiến lược đối với cách mạng Việt Nam?",
+      "options": [
+        "Vì đoàn kết tạo nên sức mạnh quyết định thắng lợi của cách mạng",
+        "Vì đoàn kết bảo đảm sự thống nhất giữa lợi ích dân tộc và lợi ích giai cấp",
+        "Tăng cường sự phối hợp giữa các tầng lớp nhân dân trong đấu tranh cách mạng",
+        "Vì đoàn kết là điều kiện để xây dựng nền dân chủ nhân dân"
+      ],
+      "correct": 0,
+      "explanation": "Đoàn kết tạo nên sức mạnh quyết định thắng lợi của cách mạng."
+    },
+    {
+      "id": "HCM202-D5-30",
+      "type": "choice",
+      "prompt": "Vì sao Hồ Chí Minh không lựa chọn con đường cách mạng tư sản để giải phóng dân tộc?",
+      "options": [
+        "Vì cách mạng tư sản không thể giành được thắng lợi trước sự áp bức của chủ nghĩa đế quốc",
+        "Vì cách mạng tư sản không phù hợp với xu thế phát triển của thời đại mới",
+        "Vì cách mạng tư sản không giải quyết triệt để vấn đề độc lập và quyền lợi của nhân dân lao động",
+        "Vì cách mạng tư sản chủ yếu bảo vệ lợi ích của giai cấp tư sản dân tộc"
+      ],
+      "correct": 2,
+      "explanation": "Cách mạng tư sản là \"cách mệnh không đến nơi\": không giải quyết triệt để độc lập dân tộc và quyền lợi của nhân dân lao động."
+    },
+    {
+      "id": "HCM202-D5-31",
+      "type": "choice",
+      "prompt": "Cụm từ nào trong định nghĩa Tư tưởng Hồ Chí Minh của Đại hội XI (2011) thể hiện rõ nhất NGUỒN GỐC LÝ LUẬN QUYẾT ĐỊNH bước chuyển về chất trong tư duy của Nguyễn Ái Quốc?",
+      "options": [
+        "Truyền thống tốt đẹp của dân tộc",
+        "Tinh hoa văn hóa nhân loại",
+        "Vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin",
+        "Kinh nghiệm phong trào cách mạng thế giới"
+      ],
+      "correct": 2,
+      "explanation": "Vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin là nguồn gốc lý luận quyết định bước chuyển về chất."
+    },
+    {
+      "id": "HCM202-D5-32",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vì sao lợi ích của nhân dân là động lực quan trọng của chủ nghĩa xã hội?",
+      "options": [
+        "Cải thiện đời sống nhân dân tạo điều kiện ổn định xã hội trong thời kỳ phát triển",
+        "Vì lợi ích của nhân dân thúc đẩy sự tham gia tích cực vào xây dựng xã hội mới",
+        "Nhân dân được hưởng lợi ích sẽ tăng cường sự đồng thuận xã hội trong quá trình phát triển đất nước",
+        "Vì lợi ích của nhân dân phản ánh bản chất tốt đẹp của chủ nghĩa xã hội"
+      ],
+      "correct": 1,
+      "explanation": "Lợi ích chính đáng của nhân dân thúc đẩy họ tích cực tham gia xây dựng xã hội mới."
+    },
+    {
+      "id": "HCM202-D5-33",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, nhiệm vụ cơ bản của thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+      "options": [
+        "Cải tạo xã hội cũ và xây dựng xã hội mới xã hội chủ nghĩa",
+        "Điều chỉnh quan hệ kinh tế đáp ứng yêu cầu phát triển sản xuất",
+        "Từng bước hiện đại hóa nền kinh tế phục vụ phát triển đất nước",
+        "Phát triển lực lượng sản xuất đi đôi với nâng cao đời sống nhân dân"
+      ],
+      "correct": 0,
+      "explanation": "Nhiệm vụ cơ bản của thời kỳ quá độ: cải tạo xã hội cũ và xây dựng xã hội mới — \"xây\" đi đôi với \"chống\"."
+    },
+    {
+      "id": "HCM202-D5-34",
+      "type": "choice",
+      "prompt": "Tại sao nói Tư tưởng Hồ Chí Minh là một hệ thống 'Mở' chứ không phải một học thuyết đóng kín?",
+      "options": [
+        "Vì hệ thống này không có những nguyên tắc cố định nào",
+        "Vì hệ thống này được công khai hoàn toàn trên mạng internet",
+        "Vì nó luôn tiếp tục được bổ sung, phát triển và làm phong phú bởi thực tiễn cách mạng sinh động của Việt Nam và tinh hoa trí tuệ thời đại mới",
+        "Vì bất kỳ ai cũng có thể tự ý thay đổi nội dung văn kiện theo ý mình"
+      ],
+      "correct": 2,
+      "explanation": "Tư tưởng Hồ Chí Minh là hệ thống mở, luôn được bổ sung, phát triển bởi thực tiễn và trí tuệ thời đại."
+    },
+    {
+      "id": "HCM202-D5-35",
+      "type": "choice",
+      "prompt": "Văn kiện Đại hội đại biểu toàn quốc lần thứ IX (2001) của Đảng đã làm rõ nguồn gốc hình thành Tư tưởng Hồ Chí Minh bao gồm những yếu tố nào?",
+      "options": [
+        "Chủ nghĩa Mác - Lênin, tư tưởng cách mạng tư sản Pháp và Mỹ",
+        "Vận dụng chủ nghĩa Mác - Lênin vào điều kiện Việt Nam, tiếp thu truyền thống tốt đẹp của dân tộc và tinh hoa văn hóa nhân loại",
+        "Chủ nghĩa Mác - Lênin, tinh hoa văn hóa nhân loại, phẩm chất cá nhân của Người",
+        "Phẩm chất chính trị, đạo đức, tư tưởng của Người"
+      ],
+      "correct": 1,
+      "explanation": "Đại hội IX: tư tưởng Hồ Chí Minh là kết quả vận dụng sáng tạo chủ nghĩa Mác - Lênin vào điều kiện Việt Nam, kế thừa truyền thống dân tộc và tiếp thu tinh hoa văn hóa nhân loại."
+    },
+    {
+      "id": "HCM202-D5-36",
+      "type": "choice",
+      "prompt": "Năng lực tổng kết thực tiễn của Hồ Chí Minh có ý nghĩa gì đối với sự hình thành tư tưởng của Người?",
+      "options": [
+        "Góp phần nâng cao khả năng vận động quần chúng trong cách mạng",
+        "Giúp kết hợp thực tiễn cách mạng với lý luận để hình thành tư tưởng cách mạng phù hợp Việt Nam",
+        "Giúp tích lũy thêm hiểu biết thực tế về xã hội thuộc địa",
+        "Giúp Hồ Chí Minh tích lũy nhiều kinh nghiệm hoạt động thực tiễn trong phong trào cách mạng"
+      ],
+      "correct": 1,
+      "explanation": "Năng lực tổng kết thực tiễn giúp Người kết hợp lý luận với thực tiễn để hình thành tư tưởng phù hợp Việt Nam."
+    },
+    {
+      "id": "HCM202-D5-37",
+      "type": "choice",
+      "prompt": "Hồ Chí Minh từng phê phán nghiêm khắc căn bệnh 'lý luận suông, tức là học thuộc lòng sách vở nhưng khi gặp công việc thực tế thì lúng túng. Lời phê phán này là bài học sâu sắc cho việc thực hiện nguyên tắc phương pháp luận nào?",
+      "options": [
+        "Nguyên tắc quan điểm lịch sử - cụ thể",
+        "Nguyên tắc thống nhất lý luận và thực tiễn",
+        "Nguyên tắc đảng tính và khách quan",
+        "Nguyên tắc quan điểm toàn diện và hệ thống"
+      ],
+      "correct": 1,
+      "explanation": "Phê phán \"lý luận suông\" là bài học về nguyên tắc thống nhất lý luận và thực tiễn."
+    },
+    {
+      "id": "HCM202-D5-38",
+      "type": "choice",
+      "prompt": "Giai đoạn 1911-1920 có vai trò như thế nào trong quá trình hình thành tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Là giai đoạn Hồ Chí Minh tham gia nhiều phong trào cách mạng ở nước ngoài",
+        "Là thời kỳ tìm tòi, khảo nghiệm và xác định con đường cứu nước theo cách mạng vô sản",
+        "Tạo điều kiện để Hồ Chí Minh tiếp cận phong trào công nhân quốc tế",
+        "Giúp Hồ Chí Minh có thêm trải nghiệm về các phong trào chính trị quốc tế"
+      ],
+      "correct": 1,
+      "explanation": "1911–1920: thời kỳ tìm tòi, khảo nghiệm, xác định con đường cứu nước theo cách mạng vô sản."
+    },
+    {
+      "id": "HCM202-D5-39",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, vì sao phải chống chủ nghĩa cá nhân trong quá trình xây dựng chủ nghĩa xã hội?",
+      "options": [
+        "Chủ nghĩa cá nhân có thể làm giảm tinh thần trách nhiệm trong công việc tập thể",
+        "Vì chủ nghĩa cá nhân làm suy yếu lợi ích tập thể và cản trở sự phát triển của xã hội mới",
+        "Làm suy giảm ý thức phục vụ cộng đồng trong một bộ phận cán bộ và nhân dân",
+        "Vì chủ nghĩa cá nhân làm giảm tinh thần đoàn kết và trách nhiệm xã hội"
+      ],
+      "correct": 1,
+      "explanation": "Chủ nghĩa cá nhân làm suy yếu lợi ích tập thể, cản trở xây dựng xã hội mới — là \"kẻ thù\" của CNXH."
+    },
+    {
+      "id": "HCM202-D5-40",
+      "type": "choice",
+      "prompt": "Theo Hồ Chí Minh, mục tiêu xã hội của chủ nghĩa xã hội ở Việt Nam là gì?",
+      "options": [
+        "Xây dựng quan hệ xã hội dựa trên tinh thần đoàn kết và nhân ái",
+        "Thiết lập xã hội công bằng, dân chủ và văn minh",
+        "Từng bước cải thiện điều kiện sống và mở rộng quyền tham gia xã hội của nhân dân",
+        "Hạn chế sự chênh lệch về điều kiện sống giữa các nhóm xã hội"
+      ],
+      "correct": 1,
+      "explanation": "Mục tiêu xã hội: xây dựng xã hội công bằng, dân chủ, văn minh."
+    },
+    {
+      "id": "HCM202-D5-41",
+      "type": "choice",
+      "prompt": "Giai đoạn 1945-1969 có ý nghĩa gì trong sự phát triển và hoàn thiện tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Tạo cơ sở tư tưởng cho nhiệm vụ bảo vệ và thống nhất đất nước",
+        "Hoàn thiện toàn diện hệ thống tư tưởng Hồ Chí Minh trong lãnh đạo cách mạng Việt Nam",
+        "Là giai đoạn Hồ Chí Minh lãnh đạo kháng chiến chống thực dân và đế quốc",
+        "Bổ sung thêm quan điểm về phát triển đất nước sau cách mạng"
+      ],
+      "correct": 1,
+      "explanation": "1945–1969: tư tưởng Hồ Chí Minh tiếp tục phát triển, hoàn thiện toàn diện qua lãnh đạo kháng chiến và xây dựng CNXH."
+    },
+    {
+      "id": "HCM202-D5-42",
+      "type": "choice",
+      "prompt": "Truyền thống yêu nước Việt Nam ảnh hưởng như thế nào đến tư tưởng Hồ Chí Minh?",
+      "options": [
+        "Là nguồn gốc tư tưởng và động lực đầu tiên trong quá trình hình thành tư tưởng Hồ Chí Minh",
+        "Tạo điều kiện hình thành khối đoàn kết dân tộc trong lịch sử Việt Nam",
+        "Góp phần duy trì tinh thần tự chủ dân tộc trong lịch sử Việt Nam",
+        "Hình thành tinh thần đấu tranh chống ngoại xâm của dân tộc Việt Nam"
+      ],
+      "correct": 0,
+      "explanation": "Chủ nghĩa yêu nước là nguồn gốc tư tưởng và động lực đầu tiên thúc đẩy Người ra đi tìm đường cứu nước."
+    },
+    {
+      "id": "HCM202-D5-43",
+      "type": "choice",
+      "prompt": "Hồ Chí Minh đã kế thừa và phát triển tư tưởng về quyền con người thành quyền dân tộc như thế nào?",
+      "options": [
+        "Mở rộng quyền bình đẳng cá nhân thành quyền bình đẳng giữa các dân tộc",
+        "Tăng cường niềm tin vào khả năng liên kết giữa các dân tộc thuộc địa",
+        "Gắn quyền con người với quyền sống, quyền tự do và quyền mưu cầu hạnh phúc của dân tộc",
+        "Khẳng định quyền dân tộc tự quyết là điều kiện quan trọng để thực hiện quyền con người"
+      ],
+      "correct": 0,
+      "explanation": "Tuyên ngôn độc lập 1945: từ quyền bình đẳng của con người, Người \"suy rộng ra\" quyền bình đẳng, quyền sống, quyền tự do của mọi dân tộc."
+    },
+    {
+      "id": "HCM202-D5-44",
+      "type": "choice",
+      "prompt": "Sự phát triển nhận thức của Đảng Cộng sản Việt Nam về Tư tưởng Hồ Chí Minh từ Đại hội II (1951) đến Đại hội VII (1991) chứng minh cho quy luật nào trong nghiên cứu lý luận?",
+      "options": [
+        "Đại hội sau phủ định các luận điểm của Đại hội trước đó",
+        "Nhận thức về chân lý là một quá trình phát triển từ thấp đến cao, ngày càng hoàn thiện gắn liền với tổng kết thực tiễn cách mạng",
+        "Lý luận chính trị của Đảng có xu hướng thay đổi theo quy luật",
+        "Nhận thức của Đảng là quá trình tiếp thu những cái mới, cái tiến bộ của nhân loại"
+      ],
+      "correct": 1,
+      "explanation": "Nhận thức về tư tưởng Hồ Chí Minh phát triển từ thấp đến cao, gắn với tổng kết thực tiễn."
+    },
+    {
+      "id": "HCM202-D5-45",
+      "type": "choice",
+      "prompt": "Phẩm chất cá nhân Hồ Chí Minh có vai trò như thế nào trong sự hình thành tư tưởng của Người?",
+      "options": [
+        "Giúp Hồ Chí Minh xây dựng hình ảnh người lãnh tụ mẫu mực của cách mạng Việt Nam",
+        "Là nhân tố chủ quan quyết định khả năng tiếp thu, vận dụng và phát triển tư tưởng cách mạng",
+        "Góp phần tạo nên tinh thần vượt khó trong hoạt động cách mạng",
+        "Góp phần hình thành phong cách sống giản dị và gần gũi với nhân dân"
+      ],
+      "correct": 1,
+      "explanation": "Phẩm chất cá nhân là nhân tố chủ quan quyết định khả năng tiếp thu, vận dụng, phát triển tư tưởng."
+    },
+    {
+      "id": "HCM202-D5-46",
+      "type": "choice",
+      "prompt": "Theo giáo trình Tư tưởng Hồ Chí Minh, xã hội xã hội chủ nghĩa là xã hội nằm ở giai đoạn nào của xã hội cộng sản chủ nghĩa?",
+      "options": [
+        "Giai đoạn manh nha",
+        "Giai đoạn đầu",
+        "Giai đoạn phôi thai",
+        "Giai đoạn cuối"
+      ],
+      "correct": 1,
+      "explanation": "Xã hội XHCN là giai đoạn đầu (giai đoạn thấp) của hình thái kinh tế - xã hội cộng sản chủ nghĩa."
+    },
+    {
+      "id": "HCM202-D5-47",
+      "type": "choice",
+      "prompt": "“Luận cương của Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao! Tôi vui mừng đến phát khóc lên”. Phát biểu trên được trích trong tác phẩm nào của Người?",
+      "options": [
+        "Sửa đổi lối làm việc",
+        "Đường Cách mệnh",
+        "Bản án chế độ thực dân Pháp",
+        "Con đường dẫn tôi đến chủ nghĩa Lênin"
+      ],
+      "correct": 3,
+      "explanation": "Trích bài \"Con đường dẫn tôi đến chủ nghĩa Lênin\" (1960)."
+    }
+  ]
+}

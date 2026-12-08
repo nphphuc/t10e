@@ -12,6 +12,7 @@ import Mln111Landing from './pages/Mln111Landing';
 import Mln122Landing from './pages/Mln122Landing';
 import Prn232Landing from './pages/Prn232Landing';
 import Prm393Landing from './pages/Prm393Landing';
+import Hcm202Landing from './pages/Hcm202Landing';
 import PracticePage from './pages/PracticePage';
 import ClassDiagramBuilderPage from './pages/ClassDiagramBuilderPage';
 import ActivityBuilderPage from './pages/ActivityBuilderPage';
@@ -55,6 +56,9 @@ function AnimatedRoutes() {
         <Route path="/mln122" element={<PageTransition><Mln122Landing /></PageTransition>} />
         <Route path="/mln122/mix" element={<PageTransition><ReviewPage isMln122Mix={true} /></PageTransition>} />
         <Route path="/mln122/:levelId" element={<PageTransition><ReviewPage isMln122={true} /></PageTransition>} />
+        <Route path="/hcm202" element={<PageTransition><Hcm202Landing /></PageTransition>} />
+        <Route path="/hcm202/mix" element={<PageTransition><ReviewPage isHcm202Mix={true} /></PageTransition>} />
+        <Route path="/hcm202/:levelId" element={<PageTransition><ReviewPage isHcm202={true} /></PageTransition>} />
         <Route path="/prm393" element={<PageTransition><Prm393Landing /></PageTransition>} />
         <Route path="/prm393/mix" element={<PageTransition><ReviewPage isPrm393Mix={true} /></PageTransition>} />
         <Route path="/prm393/:levelId" element={<PageTransition><ReviewPage isPrm393={true} /></PageTransition>} />
