@@ -67,6 +67,8 @@ import prn232Sp26 from '../content/prn232/prn232-sp26.json';
 import prm393Fe from '../content/prm393/prm393-fe.json';
 import prm393Re from '../content/prm393/prm393-re.json';
 import prm393B5 from '../content/prm393/prm393-b5.json';
+import ite302cSu26 from '../content/ite302c/ite302c-su26.json';
+import ite302cSp26 from '../content/ite302c/ite302c-sp26.json';
 import hcm202D1 from '../content/hcm202/hcm202-d1.json';
 import hcm202D2 from '../content/hcm202/hcm202-d2.json';
 import hcm202D3 from '../content/hcm202/hcm202-d3.json';
@@ -286,6 +288,27 @@ function buildHcm202Mix() {
   };
 }
 
+export const ite302cMap: Record<string, any> = {
+  'su26': ite302cSu26,
+  'sp26': ite302cSp26,
+};
+
+// Đề trộn ITE302c: gộp 2 đề, bỏ câu trùng (cùng đề bài), lấy ngẫu nhiên 50 câu — KHÔNG đảo vị trí đáp án.
+function buildIte302cMix() {
+  const seen = new Set<string>();
+  const pool = [...ite302cSu26.questions, ...ite302cSp26.questions].filter((q: any) => {
+    const key = q.prompt.trim().toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  return {
+    id: 'ITE302C-MIX',
+    title: 'ITE302c — Đề Trộn (50 câu từ 2 đề)',
+    questions: shuffleArray(pool).slice(0, 50),
+  };
+}
+
 // Đề trộn PRM393: gộp 3 đề, bỏ câu trùng (cùng đề bài), lấy ngẫu nhiên 50 câu — KHÔNG đảo vị trí đáp án.
 function buildPrm393Mix() {
   const seen = new Set<string>();
@@ -484,7 +507,7 @@ const MISCONCEPTION_INFO: Record<string, { title: string; desc: string; advice: 
 
 const SUPPORTED_REVIEW_TYPES = new Set(['choice', 'multi', 'truefalse', 'order', 'match']);
 
-export default function ReviewPage({ isPeReview = false, isTermBank = false, isMockExam = false, isPru213 = false, isPrn222 = false, isPrn222Mix = false, isPmg201c = false, isPmg201cMix = false, isMln111 = false, isMln111Mix = false, isMln122 = false, isMln122Mix = false, isPrn232 = false, isPrn232Mix = false, isPrm393 = false, isPrm393Mix = false, isHcm202 = false, isHcm202Mix = false, levelIdOverride }: { isPeReview?: boolean; isTermBank?: boolean; isMockExam?: boolean; isPru213?: boolean; isPrn222?: boolean; isPrn222Mix?: boolean; isPmg201c?: boolean; isPmg201cMix?: boolean; isMln111?: boolean; isMln111Mix?: boolean; isMln122?: boolean; isMln122Mix?: boolean; isPrn232?: boolean; isPrn232Mix?: boolean; isPrm393?: boolean; isPrm393Mix?: boolean; isHcm202?: boolean; isHcm202Mix?: boolean; levelIdOverride?: string }) {
+export default function ReviewPage({ isPeReview = false, isTermBank = false, isMockExam = false, isPru213 = false, isPrn222 = false, isPrn222Mix = false, isPmg201c = false, isPmg201cMix = false, isMln111 = false, isMln111Mix = false, isMln122 = false, isMln122Mix = false, isPrn232 = false, isPrn232Mix = false, isPrm393 = false, isPrm393Mix = false, isHcm202 = false, isHcm202Mix = false, isIte302c = false, isIte302cMix = false, levelIdOverride }: { isPeReview?: boolean; isTermBank?: boolean; isMockExam?: boolean; isPru213?: boolean; isPrn222?: boolean; isPrn222Mix?: boolean; isPmg201c?: boolean; isPmg201cMix?: boolean; isMln111?: boolean; isMln111Mix?: boolean; isMln122?: boolean; isMln122Mix?: boolean; isPrn232?: boolean; isPrn232Mix?: boolean; isPrm393?: boolean; isPrm393Mix?: boolean; isHcm202?: boolean; isHcm202Mix?: boolean; isIte302c?: boolean; isIte302cMix?: boolean; levelIdOverride?: string }) {
   const { levelId } = useParams<{ levelId: string }>();
   const resolvedLevelId = levelIdOverride ?? levelId;
   const navigate = useNavigate();
@@ -499,6 +522,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [prn232MixData, setPrn232MixData] = useState<any>(() => (isPrn232Mix ? buildPrn232Mix() : null));
   const [prm393MixData, setPrm393MixData] = useState<any>(() => (isPrm393Mix ? buildPrm393Mix() : null));
   const [hcm202MixData, setHcm202MixData] = useState<any>(() => (isHcm202Mix ? buildHcm202Mix() : null));
+  const [ite302cMixData, setIte302cMixData] = useState<any>(() => (isIte302cMix ? buildIte302cMix() : null));
 
   let reviewData = null;
   let reviewLessonId: string | null = null;
@@ -513,6 +537,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     reviewData = mln111MixData;
   } else if (isMln122Mix) {
     reviewData = mln122MixData;
+  } else if (isIte302cMix) {
+    reviewData = ite302cMixData;
   } else if (isHcm202Mix) {
     reviewData = hcm202MixData;
   } else if (isPrm393Mix) {
@@ -533,6 +559,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     reviewData = resolvedLevelId ? mln111Map[resolvedLevelId] : null;
   } else if (isMln122) {
     reviewData = resolvedLevelId ? mln122Map[resolvedLevelId] : null;
+  } else if (isIte302c) {
+    reviewData = resolvedLevelId ? ite302cMap[resolvedLevelId] : null;
   } else if (isHcm202) {
     reviewData = resolvedLevelId ? hcm202Map[resolvedLevelId] : null;
   } else if (isPrm393) {
@@ -555,7 +583,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [isFinished, setIsFinished] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
+  const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isIte302c || isIte302cMix) ? '/ite302c' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
 
   if (!reviewData) {
     return (
@@ -730,6 +758,9 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     }
     if (isHcm202Mix) {
       setHcm202MixData(buildHcm202Mix());
+    }
+    if (isIte302cMix) {
+      setIte302cMixData(buildIte302cMix());
     }
   };
 

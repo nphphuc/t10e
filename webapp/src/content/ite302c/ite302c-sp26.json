@@ -1,0 +1,800 @@
+{
+  "id": "ITE302C-SP26",
+  "title": "ITE302c — Đề SP26",
+  "questions": [
+    {
+      "id": "ITE302C-SP26-01",
+      "type": "choice",
+      "prompt": "Which of the following is the most important idea that a crisis communication program should manage?",
+      "options": [
+        "The public's perception of a crisis",
+        "The real-world effects of a crisis",
+        "The individual details of a crisis",
+        "Internal stakeholder consensus about how to approach a crisis"
+      ],
+      "correct": 0,
+      "explanation": "Truyền thông khủng hoảng chủ yếu quản lý nhận thức của công chúng về khủng hoảng."
+    },
+    {
+      "id": "ITE302C-SP26-02",
+      "type": "choice",
+      "prompt": "What percentage of frameworks include privacy as core tenet?",
+      "options": [
+        "50%",
+        "85%",
+        "25%",
+        "99%"
+      ],
+      "correct": 0,
+      "explanation": "Theo khảo sát Jobin và cộng sự (2019), quyền riêng tư xuất hiện ở 47/84 bộ nguyên tắc (khoảng 56%), gần nhất với 50%. (Đề không có đáp án gốc; một số tài liệu khóa học có thể dùng số khác.)"
+    },
+    {
+      "id": "ITE302C-SP26-03",
+      "type": "choice",
+      "prompt": "Which approach to corporate governance is more likely to create an ethical organizational culture?",
+      "options": [
+        "A systemic approach with incentive systems.",
+        "An oversight committee focus on rules.",
+        "A board focused on legal and regulatory compliance.",
+        "An oversight committee focus on frameworks."
+      ],
+      "correct": 0,
+      "explanation": "Cách tiếp cận có hệ thống kết hợp cơ chế khuyến khích dễ tạo văn hóa đạo đức hơn so với chỉ tập trung vào luật lệ hay tuân thủ."
+    },
+    {
+      "id": "ITE302C-SP26-04",
+      "type": "choice",
+      "prompt": "What is the benefit of hosting a virtual reality press conference over a traditional in-person press conference?",
+      "options": [
+        "It will be easier to communicate your overall message to your audience.",
+        "The conference will be easily accessible to all willing participants.",
+        "The conference can be interactive without the participants needing to be co-located.",
+        "The participants will be impressed by your leveraging of new and exciting technologies."
+      ],
+      "correct": 2,
+      "explanation": "Họp báo bằng VR vẫn tương tác được mà người tham dự không cần có mặt cùng một chỗ."
+    },
+    {
+      "id": "ITE302C-SP26-05",
+      "type": "choice",
+      "prompt": "Which of the following is a notable aspect of the Personal Information Protection and Electronic Documents Act (PIPEDA) when compared to similar laws and regulations?",
+      "options": [
+        "Its exclusive focus on a single domain rather than a breadth of domains",
+        "The early date of its inauguration",
+        "Its nationwide scope and specific national focus",
+        "A stipulation to continue providing service even if data usage is denied"
+      ],
+      "correct": 2,
+      "explanation": "Điểm nổi bật của PIPEDA (Canada) là phạm vi áp dụng trên toàn quốc với trọng tâm quốc gia cụ thể. (Đề không có đáp án gốc — nên kiểm tra lại với tài liệu khóa học.)"
+    },
+    {
+      "id": "ITE302C-SP26-06",
+      "type": "choice",
+      "prompt": "The nature of a predictive model may reveal",
+      "options": [
+        "the researchers behind it",
+        "the algorithm's bias",
+        "the data it is trained on",
+        "the ethics of the individual inputs"
+      ],
+      "correct": 2,
+      "explanation": "Bản chất của mô hình dự đoán có thể làm lộ dữ liệu huấn luyện (vd tấn công model inversion hay membership inference)."
+    },
+    {
+      "id": "ITE302C-SP26-07",
+      "type": "choice",
+      "prompt": "Which of the following is one explanation for why cognitive biases exist?",
+      "options": [
+        "We receive too much information and are overloaded.",
+        "We use them to help remember things.",
+        "They help us think logically instead of emotionally.",
+        "They are taught to us in school."
+      ],
+      "correct": 0,
+      "explanation": "Thiên lệch nhận thức tồn tại vì não bị quá tải thông tin nên phải dùng lối tắt (heuristic)."
+    },
+    {
+      "id": "ITE302C-SP26-08",
+      "type": "choice",
+      "prompt": "Which psychological reason contributes to automation bias?",
+      "options": [
+        "Over-reliance on technology",
+        "Fear of technology",
+        "Lack of technical skills",
+        "Distrust in human judgment"
+      ],
+      "correct": 0,
+      "explanation": "Automation bias bắt nguồn từ việc quá tin cậy vào công nghệ."
+    },
+    {
+      "id": "ITE302C-SP26-09",
+      "type": "choice",
+      "prompt": "How can artificial intelligence facilitate feedback and monitoring processes in crisis communication strategies?",
+      "options": [
+        "By automating sentiment analysis to gauge public opinion",
+        "By creating holding statements for immediate use",
+        "By replacing human oversight in communication strategies",
+        "By predicting future crises through historical data analysis"
+      ],
+      "correct": 0,
+      "explanation": "AI hỗ trợ theo dõi phản hồi bằng cách tự động phân tích cảm xúc (sentiment analysis) để nắm dư luận."
+    },
+    {
+      "id": "ITE302C-SP26-10",
+      "type": "multi",
+      "prompt": "Why is it important to categorize ethical risks into different types? (Chọn 2 đáp án)",
+      "options": [
+        "It makes it easier for us to identify and manage different types of risks.",
+        "It ensures that customers and other external stakeholders know that we take ethical risks seriously.",
+        "It helps us understand the many complexities involved in different types of ethical risks.",
+        "It helps us consider risk mitigation in terms of universal tactics that apply to all potential kinds of ethical risk."
+      ],
+      "correctSet": [
+        0,
+        2
+      ],
+      "explanation": "Phân loại rủi ro đạo đức giúp dễ nhận diện, quản lý từng loại và hiểu sự phức tạp riêng của mỗi loại. Ý D sai vì mỗi loại cần biện pháp riêng, không có chiến thuật \"dùng chung cho mọi loại\"."
+    },
+    {
+      "id": "ITE302C-SP26-11",
+      "type": "choice",
+      "prompt": "How can small organizations implement ethical practices with limited resources?",
+      "options": [
+        "Wait until they grow larger",
+        "Focus on core ethical principles and gradual implementation",
+        "Copy larger organizations exactly",
+        "Ignore ethics until legally required"
+      ],
+      "correct": 1,
+      "explanation": "Tổ chức nhỏ nên tập trung vào các nguyên tắc cốt lõi và triển khai dần dần."
+    },
+    {
+      "id": "ITE302C-SP26-12",
+      "type": "choice",
+      "prompt": "What is the purpose of change management in terms of creating an ethical organizational culture?",
+      "options": [
+        "To create a fast transition through training.",
+        "To create a management transition.",
+        "To create a smooth transition.",
+        "To create a slow transition through training."
+      ],
+      "correct": 2,
+      "explanation": "Quản lý thay đổi nhằm giúp quá trình chuyển đổi sang văn hóa đạo đức diễn ra suôn sẻ."
+    },
+    {
+      "id": "ITE302C-SP26-13",
+      "type": "choice",
+      "prompt": "Which of the following resources does the National Institute of Standards and Technology (NIST) provide to organizations?",
+      "options": [
+        "Measurement technologies",
+        "Reference materials",
+        "Security tools",
+        "Industrial configurations"
+      ],
+      "correct": 1,
+      "explanation": "NIST cung cấp vật liệu tham chiếu chuẩn (Standard Reference Materials) cùng các tiêu chuẩn, hướng dẫn."
+    },
+    {
+      "id": "ITE302C-SP26-14",
+      "type": "choice",
+      "prompt": "What is the long-term impact of ignoring ethical considerations in technology development?",
+      "options": [
+        "Faster time to market",
+        "Loss of public trust and potential regulatory backlash",
+        "Higher profits",
+        "Simplified development processes"
+      ],
+      "correct": 1,
+      "explanation": "Về lâu dài, bỏ qua đạo đức dẫn tới mất lòng tin của công chúng và bị siết chặt về pháp lý."
+    },
+    {
+      "id": "ITE302C-SP26-15",
+      "type": "choice",
+      "prompt": "What does informed consent require in the context of AI?",
+      "options": [
+        "Legal approval of AI patents",
+        "Clear communication of data use and user permission",
+        "Selling user data to partners",
+        "Disabling all tracking features"
+      ],
+      "correct": 1,
+      "explanation": "Đồng ý có hiểu biết (informed consent) đòi hỏi thông báo rõ dữ liệu được dùng thế nào và có sự cho phép của người dùng."
+    },
+    {
+      "id": "ITE302C-SP26-16",
+      "type": "choice",
+      "prompt": "Which method can be implemented to effectively communicate with the media during an ethical crisis?",
+      "options": [
+        "Provide regular updates to keep the media informed",
+        "Ignore media inquiries until the crisis resolves",
+        "Offer incentives for positive coverage",
+        "Release information only to major news networks"
+      ],
+      "correct": 0,
+      "explanation": "Trong khủng hoảng, cần cập nhật thông tin đều đặn cho báo chí."
+    },
+    {
+      "id": "ITE302C-SP26-17",
+      "type": "choice",
+      "prompt": "An example of automation bias is",
+      "options": [
+        "using biased survey data instead of parsed survey data",
+        "using parsed twitter data over parsed Facebook data",
+        "using new data over existing data",
+        "using scraped twitter data over survey data"
+      ],
+      "correct": 3,
+      "explanation": "Ví dụ về automation bias: tin dữ liệu Twitter được thu thập tự động (scrape) hơn dữ liệu khảo sát chỉ vì nó đến từ quy trình tự động."
+    },
+    {
+      "id": "ITE302C-SP26-18",
+      "type": "choice",
+      "prompt": "Which ethical framework emphasizes the importance of moral duties and rules when addressing ethical dilemmas?",
+      "options": [
+        "Deontological Ethics",
+        "Ethical Relativism",
+        "Utilitarianism",
+        "Virtue Ethics"
+      ],
+      "correct": 0,
+      "explanation": "Đạo đức nghĩa vụ (deontological ethics) đề cao bổn phận và quy tắc."
+    },
+    {
+      "id": "ITE302C-SP26-19",
+      "type": "choice",
+      "prompt": "Which type of bias occurs when training data is not representative of the population?",
+      "options": [
+        "Confirmation bias",
+        "Selection bias",
+        "Anchoring bias",
+        "Availability bias"
+      ],
+      "correct": 1,
+      "explanation": "Selection bias: dữ liệu huấn luyện không đại diện cho tổng thể."
+    },
+    {
+      "id": "ITE302C-SP26-20",
+      "type": "choice",
+      "prompt": "Which technique helps improve algorithmic fairness?",
+      "options": [
+        "Using larger datasets only",
+        "Bias testing and diverse training data",
+        "Increasing processing speed",
+        "Reducing system complexity"
+      ],
+      "correct": 1,
+      "explanation": "Kiểm thử thiên lệch và dùng dữ liệu huấn luyện đa dạng giúp cải thiện tính công bằng của thuật toán."
+    },
+    {
+      "id": "ITE302C-SP26-21",
+      "type": "choice",
+      "prompt": "Which element is essential for system accountability?",
+      "options": [
+        "Complete automation",
+        "Clear responsibility assignment",
+        "Maximum data collection",
+        "Fastest processing speed"
+      ],
+      "correct": 1,
+      "explanation": "Trách nhiệm giải trình đòi hỏi phân định rõ ai chịu trách nhiệm việc gì."
+    },
+    {
+      "id": "ITE302C-SP26-22",
+      "type": "choice",
+      "prompt": "In which of the following could STRIDE or VAST classifications be applied?",
+      "options": [
+        "Black box mitigation methods",
+        "Network optimization tools",
+        "Bias mitigation techniques",
+        "Threat modeling or analysis tools"
+      ],
+      "correct": 3,
+      "explanation": "STRIDE và VAST là các phương pháp mô hình hóa mối đe dọa (threat modeling)."
+    },
+    {
+      "id": "ITE302C-SP26-23",
+      "type": "choice",
+      "prompt": "Identify the privacy risks associated with data collection, transmission, storage, and access in ambient intelligence systems. Which risk is most prevalent due to constant data monitoring?",
+      "options": [
+        "Unauthorized data access",
+        "Enhanced data analytics",
+        "Improved user experience",
+        "Optimized resource allocation"
+      ],
+      "correct": 0,
+      "explanation": "Giám sát liên tục làm tăng rủi ro dữ liệu bị truy cập trái phép."
+    },
+    {
+      "id": "ITE302C-SP26-24",
+      "type": "choice",
+      "prompt": "Why is stakeholder communication vital in managing ethical risk?",
+      "options": [
+        "To improve company branding only",
+        "To ensure stakeholder expectations and values are understood",
+        "To avoid legal responsibilities",
+        "To control product pricing strategies"
+      ],
+      "correct": 1,
+      "explanation": "Trao đổi với các bên liên quan giúp hiểu đúng kỳ vọng và giá trị của họ."
+    },
+    {
+      "id": "ITE302C-SP26-25",
+      "type": "choice",
+      "prompt": "Why is it important to take a proactive approach to addressing liability issues?",
+      "options": [
+        "The law often lags behind innovation.",
+        "The law is not always applied consistently.",
+        "The law is not always clear.",
+        "The law often difficult to understand."
+      ],
+      "correct": 0,
+      "explanation": "Pháp luật thường đi sau đổi mới công nghệ, nên cần chủ động xử lý vấn đề trách nhiệm pháp lý từ trước."
+    },
+    {
+      "id": "ITE302C-SP26-26",
+      "type": "multi",
+      "prompt": "Which of the following are tools of an effective media communication plan? (Chọn 2 đáp án)",
+      "options": [
+        "Mission statement",
+        "Press release",
+        "Public education campaign",
+        "Video briefing"
+      ],
+      "correctSet": [
+        1,
+        3
+      ],
+      "explanation": "Thông cáo báo chí và video briefing là công cụ của kế hoạch truyền thông với báo chí."
+    },
+    {
+      "id": "ITE302C-SP26-27",
+      "type": "choice",
+      "prompt": "What is one outcome of not considering ethics in algorithm design?",
+      "options": [
+        "Lower electricity bills",
+        "Enhanced system performance",
+        "Discriminatory or unsafe results",
+        "Better customer loyalty"
+      ],
+      "correct": 2,
+      "explanation": "Bỏ qua đạo đức trong thiết kế thuật toán có thể cho ra kết quả phân biệt đối xử hoặc không an toàn."
+    },
+    {
+      "id": "ITE302C-SP26-28",
+      "type": "choice",
+      "prompt": "What can be learned from a predictive model should not change if the is either included or excluded in the training set",
+      "options": [
+        "dataset filter",
+        "biased dataset",
+        "model fairness score",
+        "individual's data"
+      ],
+      "correct": 3,
+      "explanation": "Theo nguyên lý differential privacy, điều học được từ mô hình không nên thay đổi dù dữ liệu của một cá nhân có hay không có trong tập huấn luyện."
+    },
+    {
+      "id": "ITE302C-SP26-29",
+      "type": "choice",
+      "prompt": "What is one risk of ignoring ethical concerns in AI design?",
+      "options": [
+        "Reduced testing time",
+        "Improved speed of deployment",
+        "Public backlash and regulatory consequences",
+        "Higher profit margins"
+      ],
+      "correct": 2,
+      "explanation": "Bỏ qua đạo đức khi thiết kế AI dễ dẫn đến phản ứng dữ dội từ công chúng và hệ quả pháp lý."
+    },
+    {
+      "id": "ITE302C-SP26-30",
+      "type": "choice",
+      "prompt": "If you were faced with an AI system that identifies exactly what individuals will be infected in a pandemic of a novel disease before the first case occurs, what kind of AI is this?",
+      "options": [
+        "Narrow AI",
+        "General AI",
+        "Superintelligence",
+        "Basic AI"
+      ],
+      "correct": 2,
+      "explanation": "Dự đoán chính xác những ai sẽ nhiễm bệnh trước cả ca bệnh đầu tiên là năng lực vượt xa con người — siêu trí tuệ (superintelligence)."
+    },
+    {
+      "id": "ITE302C-SP26-31",
+      "type": "choice",
+      "prompt": "Our goals for building an ethical predictive model include making sure the results are",
+      "options": [
+        "precise, explainable, predictable",
+        "accurate, precise, fair",
+        "precise, methodical, ethical",
+        "accurate, fair and explainable"
+      ],
+      "correct": 3,
+      "explanation": "Mô hình dự đoán có đạo đức cần kết quả chính xác, công bằng và giải thích được."
+    },
+    {
+      "id": "ITE302C-SP26-32",
+      "type": "choice",
+      "prompt": "Which of the following is a misuse of intellectual property (IP) when it comes to ethical accountability for an organization?",
+      "options": [
+        "Collecting returns on investments made in research and development.",
+        "Filing a patent for the IP that makes non-obvious information known to the public.",
+        "Enhancing the security posture of a product or service.",
+        "Using IP as a defensive mechanism to eschew transparency requirements."
+      ],
+      "correct": 3,
+      "explanation": "Dùng sở hữu trí tuệ làm \"lá chắn\" để né yêu cầu minh bạch là lạm dụng IP."
+    },
+    {
+      "id": "ITE302C-SP26-33",
+      "type": "multi",
+      "prompt": "Which of the following are potential training data inadequacies that you should communicate to your users in support of transparency? (Chọn 2 đáp án)",
+      "options": [
+        "The amount of time it took to collect the data.",
+        "Any known bias in the sample data.",
+        "The relatively large size of a dataset used in training.",
+        "Any missing values in the dataset and how they were handled."
+      ],
+      "correctSet": [
+        1,
+        3
+      ],
+      "explanation": "Để minh bạch, cần cho người dùng biết các thiên lệch đã biết trong dữ liệu mẫu, các giá trị bị thiếu và cách xử lý chúng."
+    },
+    {
+      "id": "ITE302C-SP26-34",
+      "type": "choice",
+      "prompt": "Which principle emphasizes treating people as ends in themselves, not merely as means?",
+      "options": [
+        "Utilitarianism",
+        "Virtue ethics",
+        "Kantian deontology",
+        "Social contract theory"
+      ],
+      "correct": 2,
+      "explanation": "Đạo đức nghĩa vụ của Kant: đối xử với con người như mục đích tự thân, không đơn thuần là phương tiện."
+    },
+    {
+      "id": "ITE302C-SP26-35",
+      "type": "choice",
+      "prompt": "What distinguishes consequentialist ethics from deontological ethics?",
+      "options": [
+        "Consequentialism focuses on outcomes, deontology on duties",
+        "Consequentialism ignores results, deontology focuses on happiness",
+        "They are essentially the same approach",
+        "Consequentialism is newer than deontology"
+      ],
+      "correct": 0,
+      "explanation": "Thuyết hệ quả chú trọng kết quả; đạo đức nghĩa vụ chú trọng bổn phận."
+    },
+    {
+      "id": "ITE302C-SP26-36",
+      "type": "choice",
+      "prompt": "Which of the following is a key element of communications with internal and external stakeholders regarding an organization's ethics policies?",
+      "options": [
+        "Simple to follow examples",
+        "Daily communications",
+        "Dense procedural descriptions",
+        "Flexible verbiage"
+      ],
+      "correct": 0,
+      "explanation": "Trao đổi về chính sách đạo đức nên kèm ví dụ đơn giản, dễ làm theo."
+    },
+    {
+      "id": "ITE302C-SP26-37",
+      "type": "choice",
+      "prompt": "How can organizations ensure continuous ethical improvement?",
+      "options": [
+        "By implementing systems once and forgetting them",
+        "Through regular assessment, feedback, and adaptation",
+        "By following competitors only",
+        "By focusing solely on compliance"
+      ],
+      "correct": 1,
+      "explanation": "Để cải thiện đạo đức liên tục, cần đánh giá định kỳ, nhận phản hồi và điều chỉnh."
+    },
+    {
+      "id": "ITE302C-SP26-38",
+      "type": "choice",
+      "prompt": "How can effective communication mitigate ethical risks in AI and Data Science?",
+      "options": [
+        "By ensuring transparency and understanding of ethical guidelines",
+        "By limiting access to AI technologies",
+        "By prioritizing speed over accuracy in data processing",
+        "By encouraging the concealment of ethical concerns"
+      ],
+      "correct": 0,
+      "explanation": "Truyền thông hiệu quả giúp các hướng dẫn đạo đức được minh bạch và được hiểu đúng."
+    },
+    {
+      "id": "ITE302C-SP26-39",
+      "type": "choice",
+      "prompt": "Which strategy is key to building and maintaining an ethical organizational culture?",
+      "options": [
+        "Implementing ethics training and effective sessions",
+        "Focusing solely on financial performance",
+        "Ignoring regional and diversity differences",
+        "Minimizing leadership roles"
+      ],
+      "correct": 0,
+      "explanation": "Đào tạo đạo đức và các buổi sinh hoạt hiệu quả là chìa khóa xây dựng văn hóa đạo đức."
+    },
+    {
+      "id": "ITE302C-SP26-40",
+      "type": "choice",
+      "prompt": "Which of the following best describes beneficence?",
+      "options": [
+        "Beneficence is a term coined by IBM that relates to their Green Horizons initiative in 2014.",
+        "Beneficence is the promotion of well-being, not just for moral agents like humans, but of animals, the environment, and societies.",
+        "Beneficence is the promotion of well-being for moral agents like humans.",
+        "Beneficence is the promotion of efficient systems that perform rapidly and benefit companies."
+      ],
+      "correct": 1,
+      "explanation": "Beneficence (làm điều thiện): thúc đẩy phúc lợi không chỉ cho con người mà cả động vật, môi trường và xã hội."
+    },
+    {
+      "id": "ITE302C-SP26-41",
+      "type": "choice",
+      "prompt": "What is non-maleficence?",
+      "options": [
+        "The principle of doing no harm.",
+        "The principle of having no bias.",
+        "The principle of having no security risk.",
+        "The principle of having security risk."
+      ],
+      "correct": 0,
+      "explanation": "Non-maleficence: nguyên tắc không gây hại."
+    },
+    {
+      "id": "ITE302C-SP26-42",
+      "type": "choice",
+      "prompt": "Pseudocode can best be defined as",
+      "options": [
+        "an explainable description of code that is meant for humans, not computers",
+        "a Python library for machine learning",
+        "a middle ground between code and plain writing that can be fed into a computer",
+        "a type of Javascript that is both human and machine-readable"
+      ],
+      "correct": 0,
+      "explanation": "Pseudocode là mô tả thuật toán cho người đọc, không phải cho máy chạy."
+    },
+    {
+      "id": "ITE302C-SP26-43",
+      "type": "choice",
+      "prompt": "Which of the following best describes capability caution as referenced in the Asilomar AI Principles?",
+      "options": [
+        "If there is no understanding of the internal mechanisms of AI, then AI development should be halted.",
+        "Given a lack of consensus, we should avoid strong assumptions regarding upper limits on future AI capabilities.",
+        "Should there be a greater reliance on AI, measures should be taken to ensure that humans are still capable of finding work.",
+        "We should keep limits on on what artificial general intelligence (AGI) is capable of."
+      ],
+      "correct": 1,
+      "explanation": "Capability caution (Asilomar): vì chưa có đồng thuận, nên tránh giả định chắc chắn về giới hạn trên của năng lực AI tương lai."
+    },
+    {
+      "id": "ITE302C-SP26-44",
+      "type": "choice",
+      "prompt": "A type of artificial intelligence that outperforms humans in all tasks is known as",
+      "options": [
+        "General AI",
+        "Outwit AI",
+        "Specific AI",
+        "Encompassing AI"
+      ],
+      "correct": 0,
+      "explanation": "Trong các lựa chọn, AI vượt con người ở mọi tác vụ ứng với General AI (đúng ra là superintelligence, nhưng đáp án đó không có ở đây)."
+    },
+    {
+      "id": "ITE302C-SP26-45",
+      "type": "choice",
+      "prompt": "How do AI and other data-driven technologies use probability?",
+      "options": [
+        "By determining the objective likelihood of some event happening",
+        "By estimating the likelihood of some event happening without input data",
+        "By providing a model of belief about the likelihood of some event happening",
+        "By guaranteeing that some event will occur with 100% likelihood"
+      ],
+      "correct": 2,
+      "explanation": "AI dùng xác suất như một mô hình niềm tin (belief) về khả năng xảy ra của sự kiện, không phải xác suất khách quan tuyệt đối."
+    },
+    {
+      "id": "ITE302C-SP26-46",
+      "type": "choice",
+      "prompt": "Why is deciding how to act using moral reasoning not always a feasible goal for human beings?",
+      "options": [
+        "Most people are not educated on normative ethical theories and therefore cannot perform true moral reasoning.",
+        "Moral reasoning is too complicated to apply to a real-world situation.",
+        "Moral reasoning has few tangible benefits for most people.",
+        "Human decision making is often influenced by emotion and not logic."
+      ],
+      "correct": 3,
+      "explanation": "Quyết định của con người thường bị cảm xúc chi phối chứ không thuần lý trí."
+    },
+    {
+      "id": "ITE302C-SP26-47",
+      "type": "choice",
+      "prompt": "Unknown Unknowns refer to",
+      "options": [
+        "being unsure about the morals of the research team",
+        "lack of explainability and what a model is actually looking at to make it's prediction",
+        "facing unknown empirical data with an incomplete dataset",
+        "an uncertainty of how the data is gathered"
+      ],
+      "correct": 1,
+      "explanation": "\"Unknown unknowns\" ở đây nói tới việc thiếu khả năng giải thích: không biết mô hình thực sự dựa vào đâu để dự đoán."
+    },
+    {
+      "id": "ITE302C-SP26-48",
+      "type": "choice",
+      "prompt": "Why is equity an important principle in emerging tech ethics?",
+      "options": [
+        "It increases brand value",
+        "It ensures fairness in access and outcomes",
+        "It simplifies design",
+        "It boosts marketing campaigns"
+      ],
+      "correct": 1,
+      "explanation": "Công bằng (equity) bảo đảm sự công bằng trong khả năng tiếp cận và kết quả."
+    },
+    {
+      "id": "ITE302C-SP26-49",
+      "type": "choice",
+      "prompt": "Which of the following types of malware monitors a user's behavior without their knowledge or permission?",
+      "options": [
+        "Virus",
+        "Spyware",
+        "Ransomware",
+        "Trojan horse"
+      ],
+      "correct": 1,
+      "explanation": "Spyware theo dõi hành vi người dùng mà họ không hề biết."
+    },
+    {
+      "id": "ITE302C-SP26-50",
+      "type": "choice",
+      "prompt": "Which of the following risk categories deals with stakeholder responsibility in creating and using data-driven technologies?",
+      "options": [
+        "Explainability",
+        "Accountability",
+        "Transparency",
+        "Understandability"
+      ],
+      "correct": 1,
+      "explanation": "Accountability: trách nhiệm của các bên trong việc tạo ra và sử dụng công nghệ dữ liệu."
+    },
+    {
+      "id": "ITE302C-SP26-51",
+      "type": "choice",
+      "prompt": "In the following scatter plot, the GrossIncome variable is plotted against the Revenue variable. What type of correlation does this plot suggest?",
+      "options": [
+        "There is a weak negative correlation between both variables.",
+        "There is a weak positive correlation between both variables.",
+        "There is a strong negative correlation between both variables.",
+        "There is a strong positive correlation between both variables."
+      ],
+      "correct": 3,
+      "image": "/img-ite302c/scatter.png",
+      "explanation": "Các điểm tăng rõ rệt và bám theo một xu hướng đi lên, nên đây là tương quan dương mạnh."
+    },
+    {
+      "id": "ITE302C-SP26-52",
+      "type": "choice",
+      "prompt": "What is a key step in monitoring ethical organizational policies?",
+      "options": [
+        "Establishing a policy committee",
+        "Regular compliance checks",
+        "Creating a rewards system",
+        "Hosting annual policy workshops"
+      ],
+      "correct": 1,
+      "explanation": "Kiểm tra tuân thủ định kỳ là bước quan trọng để giám sát chính sách đạo đức."
+    },
+    {
+      "id": "ITE302C-SP26-53",
+      "type": "choice",
+      "prompt": "What is the primary motivating factor behind hacktivism?",
+      "options": [
+        "The desire to make money.",
+        "The desire to serve an authority figure.",
+        "The desire to spread fear.",
+        "The desire for social change."
+      ],
+      "correct": 3,
+      "explanation": "Hacktivism được thúc đẩy bởi mong muốn thay đổi xã hội hoặc chính trị."
+    },
+    {
+      "id": "ITE302C-SP26-54",
+      "type": "choice",
+      "prompt": "Which of the following constitute external stakeholders in the context of a code of ethics?",
+      "options": [
+        "Business managers",
+        "Developers",
+        "Regulators",
+        "Designers"
+      ],
+      "correct": 2,
+      "explanation": "Cơ quan quản lý (regulators) là bên liên quan bên ngoài; quản lý, lập trình viên, nhà thiết kế là bên trong."
+    },
+    {
+      "id": "ITE302C-SP26-55",
+      "type": "choice",
+      "prompt": "Why is it important to engage stakeholders at the beginning of the ethical risk management process?",
+      "options": [
+        "It proves that you are completely equipped to address any ethical risks in your data-driven systems.",
+        "It lets stakeholders know that the organization cannot address ethical risks in data-driven systems without input from stakeholders first.",
+        "It helps the organization avoid legal trouble during the development and deployment of data-driven systems.",
+        "It demonstrates that the organization is committed to accountability and transparency in their data-driven systems."
+      ],
+      "correct": 3,
+      "explanation": "Thu hút các bên liên quan ngay từ đầu cho thấy tổ chức cam kết trách nhiệm giải trình và minh bạch."
+    },
+    {
+      "id": "ITE302C-SP26-56",
+      "type": "choice",
+      "prompt": "What does a code of ethics provide for a data-driven organization?",
+      "options": [
+        "Specific employee salaries",
+        "Legal immunity from lawsuits",
+        "Guiding values and expectations for ethical behavior",
+        "Product development timelines"
+      ],
+      "correct": 2,
+      "explanation": "Bộ quy tắc đạo đức đưa ra các giá trị định hướng và kỳ vọng về hành vi đạo đức."
+    },
+    {
+      "id": "ITE302C-SP26-57",
+      "type": "choice",
+      "prompt": "As a cognitive bias, humans see lack of context/meaning around a piece of information and tend to",
+      "options": [
+        "fill in gaps with existing knowledge",
+        "use biased sources of research",
+        "seek authority figures",
+        "disagree with their previous beliefs"
+      ],
+      "correct": 0,
+      "explanation": "Khi thiếu ngữ cảnh, con người có xu hướng lấp chỗ trống bằng kiến thức sẵn có."
+    },
+    {
+      "id": "ITE302C-SP26-58",
+      "type": "choice",
+      "prompt": "Which of the following describes an ethical framework?",
+      "options": [
+        "Ethical frameworks raise timeless ethical questions that are not easily put into action.",
+        "Ethical frameworks apply meta-ethical theories to everyday business operations.",
+        "Ethical frameworks consolidate regulatory requirements for an industry.",
+        "Ethical frameworks seek to mitigate ethical concerns by creating actionable steps."
+      ],
+      "correct": 3,
+      "explanation": "Khung đạo đức (ethical framework) giúp xử lý mối lo về đạo đức bằng các bước hành động cụ thể."
+    },
+    {
+      "id": "ITE302C-SP26-59",
+      "type": "multi",
+      "prompt": "Which of the following statements are promoted by the categorical imperative? (Chọn 3 đáp án)",
+      "options": [
+        "You have a moral duty to choose your actions based on their potential outcomes.",
+        "Act in such a way that your actions may become a universal law.",
+        "Don't treat people as a means to an end; treat them always as an end.",
+        "Each person must use reason to will moral laws."
+      ],
+      "correctSet": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Mệnh lệnh tuyệt đối của Kant: hành động sao cho có thể thành luật phổ quát; coi con người là mục đích; mỗi người dùng lý trí để tự đặt luật đạo đức. Ý A (dựa vào kết quả) là thuyết hệ quả."
+    },
+    {
+      "id": "ITE302C-SP26-60",
+      "type": "choice",
+      "prompt": "If one group comprises the majority of the training data, they will skew the dataset and give the model",
+      "options": [
+        "less fairness for that group",
+        "more confidence about that group",
+        "less confidence about that group",
+        "more fairness for that group"
+      ],
+      "correct": 1,
+      "explanation": "Nhóm chiếm đa số trong dữ liệu khiến mô hình tự tin hơn (more confidence) về nhóm đó."
+    }
+  ]
+}

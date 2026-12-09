@@ -1,0 +1,804 @@
+{
+  "id": "ITE302C-SU26",
+  "title": "ITE302c — Đề SU26",
+  "questions": [
+    {
+      "id": "ITE302C-SU26-01",
+      "type": "multi",
+      "prompt": "Which of the following elements are important aspects of ethical integrity with regards to data? (Chọn 2 đáp án)",
+      "options": [
+        "If the holders of data are trustworthy entities.",
+        "Whether the data was gathered in an ethical manner.",
+        "If the data is commercially viable or monetarily valuable.",
+        "What type of data (audio, visual, etc.) is being collected and/or utilized."
+      ],
+      "correctSet": [
+        0,
+        1
+      ],
+      "explanation": "Tính toàn vẹn đạo đức của dữ liệu xét ở hai mặt: người nắm giữ dữ liệu có đáng tin không, và dữ liệu có được thu thập một cách có đạo đức không. Giá trị thương mại hay loại dữ liệu không quyết định tính đạo đức."
+    },
+    {
+      "id": "ITE302C-SU26-02",
+      "type": "choice",
+      "prompt": "How do anonymized datasets fall short of their goal of being anonymous?",
+      "options": [
+        "Anonymized datasets can be re-identified by anyone holding the hash key",
+        "Anonymized datasets aren't actually anonymous because many of the data fields can identify a user",
+        "Anonymized datasets can be traced back to the individuals by looking at their browsing history in the app",
+        "Anonymized datasets can be combined with other datasets, which can re-identify individuals"
+      ],
+      "correct": 3,
+      "explanation": "Dữ liệu ẩn danh vẫn có thể bị tái định danh khi ghép với các bộ dữ liệu khác (linkage attack), vd ghép theo mã bưu chính + ngày sinh + giới tính."
+    },
+    {
+      "id": "ITE302C-SU26-03",
+      "type": "choice",
+      "prompt": "What should be included in an effective AI risk mitigation plan?",
+      "options": [
+        "User awareness and system testing",
+        "Full data exposure",
+        "Elimination of all transparency",
+        "Focus only on legal review"
+      ],
+      "correct": 0,
+      "explanation": "Kế hoạch giảm thiểu rủi ro AI cần nâng cao nhận thức người dùng và kiểm thử hệ thống; các phương án còn lại làm tăng rủi ro."
+    },
+    {
+      "id": "ITE302C-SU26-04",
+      "type": "choice",
+      "prompt": "What tools do researchers have to evaluate the fairness of existing black box models?",
+      "options": [
+        "Change inputs, evaluate outputs",
+        "Change training data, evaluate outputs",
+        "Change inputs, evaluate training data",
+        "Evaluate inputs, evaluate data"
+      ],
+      "correct": 0,
+      "explanation": "Với mô hình hộp đen, không xem được bên trong, nên chỉ có thể thay đổi đầu vào (vd đổi giới tính, chủng tộc) rồi quan sát đầu ra để đánh giá công bằng."
+    },
+    {
+      "id": "ITE302C-SU26-05",
+      "type": "choice",
+      "prompt": "Which of the following types of bias emerges when the same data is sampled over and over again, limiting a model's perspective?",
+      "options": [
+        "Confirmation bias",
+        "Implicit bias",
+        "Temporal bias",
+        "Reinforcement bias"
+      ],
+      "correct": 3,
+      "explanation": "Reinforcement bias: cùng một dữ liệu được lấy mẫu lặp đi lặp lại, mô hình tự củng cố một góc nhìn hẹp."
+    },
+    {
+      "id": "ITE302C-SU26-06",
+      "type": "choice",
+      "prompt": "Why is it important for organizations to manage privacy risks effectively?",
+      "options": [
+        "To protect stakeholder trust and comply with legal regulations",
+        "To decrease the cost of cybersecurity measures",
+        "To outsource data handling to third parties",
+        "To reduce employee training on data protection"
+      ],
+      "correct": 0,
+      "explanation": "Quản lý tốt rủi ro quyền riêng tư giúp giữ lòng tin của các bên liên quan và tuân thủ pháp luật (GDPR...)."
+    },
+    {
+      "id": "ITE302C-SU26-07",
+      "type": "multi",
+      "prompt": "Which of the following are reasons to design, develop, and deploy a code of ethics within an organization? (Chọn 2 đáp án)",
+      "options": [
+        "It compels employees to operate in an ethical and integral manner.",
+        "It prevents regulatory scrutiny of the organization's practices.",
+        "It lets external stakeholders know that you are an ethical company.",
+        "It creates consistency in the ethical practices across the organization, rather than patchy implementation of the practices."
+      ],
+      "correctSet": [
+        2,
+        3
+      ],
+      "explanation": "Bộ quy tắc đạo đức giúp bên ngoài biết công ty cam kết hành xử có đạo đức, và tạo sự nhất quán trong thực hành đạo đức toàn tổ chức. Nó không \"bắt buộc\" được nhân viên, cũng không giúp né sự giám sát của cơ quan quản lý."
+    },
+    {
+      "id": "ITE302C-SU26-08",
+      "type": "choice",
+      "prompt": "A predictive model's false negative result can be defined as",
+      "options": [
+        "The predicted result was positive, and the actual result was positive",
+        "The predicted result was negative, and the actual result was negative",
+        "The predicted result was positive, and the actual result was negative",
+        "The predicted result was negative, and the actual result was positive"
+      ],
+      "correct": 3,
+      "explanation": "False negative: mô hình dự đoán âm tính nhưng thực tế là dương tính (bỏ sót)."
+    },
+    {
+      "id": "ITE302C-SU26-09",
+      "type": "choice",
+      "prompt": "The pessimist view of general AI references a scenario in which advancement is",
+      "options": [
+        "winner take all",
+        "a potential extinction event",
+        "creating AI for all governments",
+        "impossible"
+      ],
+      "correct": 1,
+      "explanation": "Góc nhìn bi quan về AI tổng quát (general AI) cho rằng nó có thể dẫn tới nguy cơ tuyệt chủng của loài người."
+    },
+    {
+      "id": "ITE302C-SU26-10",
+      "type": "multi",
+      "prompt": "Which of the following are possible causes of the limited adoption of a code of ethics within an organization? (Chọn 2 đáp án)",
+      "options": [
+        "Comprehensive coverage of areas of concerns by the code of ethics",
+        "Lack of clarity in the code of ethics",
+        "Prescriptive language used in the code of ethics",
+        "Lack of awareness of the code of ethics and where it is meant to be applied"
+      ],
+      "correctSet": [
+        1,
+        3
+      ],
+      "explanation": "Bộ quy tắc đạo đức ít được áp dụng khi nội dung thiếu rõ ràng và khi nhân viên không biết đến nó hay không biết áp dụng ở đâu."
+    },
+    {
+      "id": "ITE302C-SU26-11",
+      "type": "choice",
+      "prompt": "What is the significance of cultural considerations in global ethics?",
+      "options": [
+        "They can be ignored in digital contexts",
+        "They require adaptation of ethical approaches",
+        "They complicate ethical frameworks unnecessarily",
+        "They are only relevant for local businesses"
+      ],
+      "correct": 1,
+      "explanation": "Khác biệt văn hóa đòi hỏi điều chỉnh cách tiếp cận đạo đức cho phù hợp từng bối cảnh toàn cầu."
+    },
+    {
+      "id": "ITE302C-SU26-12",
+      "type": "choice",
+      "prompt": "Which of the following is a misuse of intellectual property (IP) when it comes to ethical accountability for an organization?",
+      "options": [
+        "Collecting returns on investments made in research and development.",
+        "Filing a patent for the IP that makes non-obvious information known to the public.",
+        "Enhancing the security posture of a product or service.",
+        "Using IP as a defensive mechanism to eschew transparency requirements."
+      ],
+      "correct": 3,
+      "explanation": "Dùng sở hữu trí tuệ làm \"lá chắn\" để né yêu cầu minh bạch là lạm dụng IP về mặt trách nhiệm giải trình."
+    },
+    {
+      "id": "ITE302C-SU26-13",
+      "type": "choice",
+      "prompt": "What is the purpose of a business impact assessment in the risk management process?",
+      "options": [
+        "To evaluate the consequences of disruptions and help plan recovery strategies",
+        "To improve the technical specifications of products for better market competitiveness",
+        "To assess employee satisfaction and workplace harmony",
+        "To analyze financial growth and expansion opportunities"
+      ],
+      "correct": 0,
+      "explanation": "Business impact assessment (BIA) đánh giá hậu quả khi hoạt động bị gián đoạn, từ đó lập chiến lược phục hồi."
+    },
+    {
+      "id": "ITE302C-SU26-14",
+      "type": "choice",
+      "prompt": "Which of the following is a benefit of using focus groups over surveys?",
+      "options": [
+        "They can provide more data through structured information gathering.",
+        "They are a more scalable option for the collection of information.",
+        "They are an easier way to collect information from a target audience.",
+        "They allow for deeper engagement with the target demographic community."
+      ],
+      "correct": 3,
+      "explanation": "Focus group cho phép trao đổi sâu với nhóm đối tượng; khảo sát thì dễ mở rộng quy mô hơn nhưng nông hơn."
+    },
+    {
+      "id": "ITE302C-SU26-15",
+      "type": "choice",
+      "prompt": "What is crucial during an ethical crisis communication?",
+      "options": [
+        "Hiding the problem",
+        "Transparency and prompt response",
+        "Delaying all communications",
+        "Blaming external factors only"
+      ],
+      "correct": 1,
+      "explanation": "Truyền thông khủng hoảng có đạo đức đòi hỏi minh bạch và phản hồi kịp thời."
+    },
+    {
+      "id": "ITE302C-SU26-16",
+      "type": "choice",
+      "prompt": "What is a potential impact of a privacy breach on an organization?",
+      "options": [
+        "Loss of customer trust and potential legal penalties",
+        "Improved public reputation and trust",
+        "Increase in data security measures",
+        "Enhanced employee morale"
+      ],
+      "correct": 0,
+      "explanation": "Vi phạm quyền riêng tư dẫn tới mất lòng tin của khách hàng và có thể bị phạt theo luật."
+    },
+    {
+      "id": "ITE302C-SU26-17",
+      "type": "choice",
+      "prompt": "Which of the following is a technique used by the Python tool Alibi to produce a subset of features that will usually result in the same model prediction?",
+      "options": [
+        "Local Interpretable Model-Agnostic Explanations",
+        "Shapley value",
+        "Anchor Explanations",
+        "Perturbation"
+      ],
+      "correct": 2,
+      "explanation": "Anchor Explanations của Alibi tìm một tập điều kiện (\"anchor\") trên các đặc trưng mà khi thỏa thì mô hình gần như luôn cho cùng dự đoán."
+    },
+    {
+      "id": "ITE302C-SU26-18",
+      "type": "choice",
+      "prompt": "Which of the following describes an opt-out policy in regards to the collection of private data?",
+      "options": [
+        "Data about that user isn't collected until that user explicitly states you are allowed to.",
+        "Data about the user is always collected, regardless of the user's consent.",
+        "Data about the user is automatically collected unless that user explicitly states that you should not do so.",
+        "Data about the user is never collected, regardless of the user’s consent."
+      ],
+      "correct": 2,
+      "explanation": "Opt-out: mặc định thu thập dữ liệu, trừ khi người dùng chủ động từ chối. (A là opt-in.)"
+    },
+    {
+      "id": "ITE302C-SU26-19",
+      "type": "choice",
+      "prompt": "In the context of open data, what is FAIR?",
+      "options": [
+        "An acronym for findable, accessible, interoperable, and reusable.",
+        "An acronym for fundamental artificial intelligence research.",
+        "A reference to fair competition, which makes open data possible.",
+        "An acronym for finance accountability intelligence research."
+      ],
+      "correct": 0,
+      "explanation": "FAIR = Findable, Accessible, Interoperable, Reusable — nguyên tắc cho dữ liệu mở."
+    },
+    {
+      "id": "ITE302C-SU26-20",
+      "type": "choice",
+      "prompt": "Which of the following is a type of technology contract that establishes the goals of both parties and describes how those goals will be achieved?",
+      "options": [
+        "Software as a Service (SaaS)",
+        "Terms of Service (ToS)",
+        "End-user license agreement (EULA)",
+        "Service-level agreement (SLA)"
+      ],
+      "correct": 3,
+      "explanation": "SLA (Service-level agreement) xác định mục tiêu, mức dịch vụ của hai bên và cách đạt được."
+    },
+    {
+      "id": "ITE302C-SU26-21",
+      "type": "choice",
+      "prompt": "Why is it important to maintain public trust?",
+      "options": [
+        "Trust, once lost, is difficult to regain.",
+        "Trust is required to avoid legal pitfalls.",
+        "Trust can be used against the organization.",
+        "Trust is the new trend of organization."
+      ],
+      "correct": 0,
+      "explanation": "Lòng tin của công chúng một khi mất đi thì rất khó lấy lại."
+    },
+    {
+      "id": "ITE302C-SU26-22",
+      "type": "choice",
+      "prompt": "What is the purpose of a holding statement in crisis and media communications?",
+      "options": [
+        "To order the business to temporarily halt certain operations",
+        "To retain the services of specific media outlets",
+        "To pre-write communications before they are needed",
+        "To prevent personnel from communicating prematurely"
+      ],
+      "correct": 2,
+      "explanation": "Holding statement là thông cáo soạn sẵn để dùng ngay khi khủng hoảng xảy ra, trước khi có đủ thông tin chi tiết."
+    },
+    {
+      "id": "ITE302C-SU26-23",
+      "type": "choice",
+      "prompt": "Our goals for building an ethical predictive model include making sure the results are",
+      "options": [
+        "precise, explainable, predictable",
+        "accurate, precise, fair",
+        "precise, methodical, ethical",
+        "accurate, fair and explainable"
+      ],
+      "correct": 3,
+      "explanation": "Mô hình dự đoán có đạo đức cần kết quả chính xác (accurate), công bằng (fair) và giải thích được (explainable)."
+    },
+    {
+      "id": "ITE302C-SU26-24",
+      "type": "choice",
+      "prompt": "What is one risk of ignoring ethical concerns in AI design?",
+      "options": [
+        "Reduced testing time",
+        "Improved speed of deployment",
+        "Public backlash and regulatory consequences",
+        "Higher profit margins"
+      ],
+      "correct": 2,
+      "explanation": "Bỏ qua đạo đức khi thiết kế AI dễ dẫn đến phản ứng dữ dội từ công chúng và hệ quả pháp lý."
+    },
+    {
+      "id": "ITE302C-SU26-25",
+      "type": "choice",
+      "prompt": "What is the capability caution?",
+      "options": [
+        "We need to take steps to ensure that humans capabilities are not limited by AI growth.",
+        "We need to freeze AI's capabilities at the current state so that we can ensure AI systems won't take over the world.",
+        "We need to remember that we don’t know the full extent of what AI systems might become capable of so that we can better plan.",
+        "We need to remember that we know the full extent of what AI systems might become capable of so that we can better plan."
+      ],
+      "correct": 2,
+      "explanation": "Capability caution (Asilomar): vì chưa biết AI có thể đạt tới năng lực nào, nên tránh giả định chắc chắn về giới hạn để lập kế hoạch tốt hơn."
+    },
+    {
+      "id": "ITE302C-SU26-26",
+      "type": "choice",
+      "prompt": "An algorithm that takes an input, tries 10 different sorting techniques, and uses the best fit on the next 100 inputs is best described as a",
+      "options": [
+        "implicit algorithm",
+        "data algorithm",
+        "learning algorithm",
+        "explicit algorithm"
+      ],
+      "correct": 2,
+      "explanation": "Thuật toán thử nhiều cách, chọn cách tốt nhất rồi dùng cho các đầu vào sau là thuật toán học (learning algorithm)."
+    },
+    {
+      "id": "ITE302C-SU26-27",
+      "type": "choice",
+      "prompt": "K-anonymity in a dataset is achieved when each individual cannot be",
+      "options": [
+        "distinguished from at least K individuals who are also in the dataset",
+        "reidentified in K datasets",
+        "hidden from a quasi-identifier column as long as K individuals belong",
+        "harmed from datasets with K individuals belonging to the sensitive class"
+      ],
+      "correct": 0,
+      "explanation": "K-anonymity: mỗi bản ghi không thể phân biệt với ít nhất K-1 bản ghi khác (cùng nhóm K người) theo các quasi-identifier."
+    },
+    {
+      "id": "ITE302C-SU26-28",
+      "type": "choice",
+      "prompt": "When conducting a business impact assessment (BIA), why is it important to interview or survey personnel at the ground level, not just managers and other higher-ups?",
+      "options": [
+        "They are more likely to be candid and give forthright responses.",
+        "They may have more institutional knowledge about a subject than managers.",
+        "They are more likely to find the time to complete an interview or survey.",
+        "They have a greater obligation to answer questions."
+      ],
+      "correct": 1,
+      "explanation": "Nhân viên tuyến đầu thường nắm kiến thức thực tế về quy trình hơn quản lý, nên cần phỏng vấn cả họ khi làm BIA."
+    },
+    {
+      "id": "ITE302C-SU26-29",
+      "type": "multi",
+      "prompt": "Which of the following are transport encryption protocols? (Chọn 2 đáp án)",
+      "options": [
+        "SSH/TLS",
+        "SSH",
+        "FTP",
+        "HTTP"
+      ],
+      "correctSet": [
+        0,
+        1
+      ],
+      "explanation": "SSH và TLS là giao thức mã hóa đường truyền; FTP và HTTP truyền dạng rõ (không mã hóa)."
+    },
+    {
+      "id": "ITE302C-SU26-30",
+      "type": "choice",
+      "prompt": "What are the limitations of training and testing an AI model in a specific context?",
+      "options": [
+        "Models may perform poorly when applied to different contexts",
+        "Models require less computational power in limited contexts",
+        "Models reduce training data requirements when context is specified",
+        "Models automatically improve when tested in the same context"
+      ],
+      "correct": 0,
+      "explanation": "Mô hình huấn luyện và kiểm thử trong một bối cảnh cụ thể có thể hoạt động kém khi đem sang bối cảnh khác (vấn đề tổng quát hóa)."
+    },
+    {
+      "id": "ITE302C-SU26-31",
+      "type": "choice",
+      "prompt": "Which of the following is a reason to engage in a comprehensive information gathering phase before drafting your internal and external ethics policies?",
+      "options": [
+        "It helps to unearth best practices from peers in the industry.",
+        "It provides examples of possible ethical pitfalls that the organization should avoid.",
+        "It helps to collect reaffirming evidence for your own ethical beliefs.",
+        "It saves you effort if you just copy the existing ethics policies from other organizations."
+      ],
+      "correct": 0,
+      "explanation": "Thu thập thông tin kỹ trước khi soạn chính sách giúp tìm ra thực tiễn tốt nhất (best practices) từ các tổ chức cùng ngành. D (sao chép nguyên văn) và C (chỉ tìm bằng chứng củng cố niềm tin) đều sai."
+    },
+    {
+      "id": "ITE302C-SU26-32",
+      "type": "choice",
+      "prompt": "How does the low likelihood of a crisis relate to its potential impact?",
+      "options": [
+        "A crisis with low likelihood tends to have moderate impact.",
+        "A crisis with low likelihood tends to have high impact.",
+        "A crisis with low likelihood tends to have little to no effect on its impact.",
+        "A crisis with low likelihood tends to have low impact."
+      ],
+      "correct": 1,
+      "explanation": "Khủng hoảng ít khả năng xảy ra thường lại có tác động lớn (high impact, low probability — kiểu \"thiên nga đen\")."
+    },
+    {
+      "id": "ITE302C-SU26-33",
+      "type": "choice",
+      "prompt": "For a model to clean, parse, and self-train it's own dataset while remaining impartial, the model needs",
+      "options": [
+        "more powerful computing algorithms to auto-scrub data",
+        "a list of bias and domain tests to run and adjust for",
+        "10x the amount of data",
+        "a test for recency bias"
+      ],
+      "correct": 1,
+      "explanation": "Để tự làm sạch và tự huấn luyện mà vẫn khách quan, mô hình cần một danh sách kiểm thử thiên lệch và kiểm thử theo miền để phát hiện và điều chỉnh."
+    },
+    {
+      "id": "ITE302C-SU26-34",
+      "type": "choice",
+      "prompt": "Dating algorithms become biased mostly through offering users",
+      "options": [
+        "collaborative filtering",
+        "access to separate data models",
+        "different ways to match with users",
+        "unlimited matches per day"
+      ],
+      "correct": 0,
+      "explanation": "Collaborative filtering gợi ý dựa trên hành vi của người dùng giống mình, nên dễ khuếch đại thiên lệch có sẵn (vd thiên lệch chủng tộc trong app hẹn hò)."
+    },
+    {
+      "id": "ITE302C-SU26-35",
+      "type": "choice",
+      "prompt": "To uphold transparency and explainability, communication about data-driven technologies should be...",
+      "options": [
+        "Clear, concise, and coherent.",
+        "Complex, convincing, and contained.",
+        "Caring, consistent, and creative.",
+        "Long, complex and iterative."
+      ],
+      "correct": 0,
+      "explanation": "Truyền thông về công nghệ dữ liệu cần rõ ràng, súc tích, mạch lạc (clear, concise, coherent)."
+    },
+    {
+      "id": "ITE302C-SU26-36",
+      "type": "choice",
+      "prompt": "How should organizations handle ethical dilemmas with no clear solutions?",
+      "options": [
+        "Avoid making decisions",
+        "Use systematic ethical analysis and stakeholder engagement",
+        "Choose randomly",
+        "Follow majority opinion only"
+      ],
+      "correct": 1,
+      "explanation": "Với tình huống khó xử không có lời giải rõ ràng, nên phân tích đạo đức có hệ thống và tham vấn các bên liên quan."
+    },
+    {
+      "id": "ITE302C-SU26-37",
+      "type": "choice",
+      "prompt": "Which factor is most important for ethical decision-making in uncertain situations?",
+      "options": [
+        "Following precedent exactly",
+        "Applying consistent ethical principles and stakeholder consideration",
+        "Choosing the fastest solution",
+        "Minimizing costs above all else"
+      ],
+      "correct": 1,
+      "explanation": "Trong tình huống không chắc chắn, cần áp dụng nhất quán các nguyên tắc đạo đức và cân nhắc các bên liên quan."
+    },
+    {
+      "id": "ITE302C-SU26-38",
+      "type": "choice",
+      "prompt": "What strategy can help promote an ethical organizational culture using Data Science?",
+      "options": [
+        "Incorporating ethical guidelines into data analytics processes",
+        "Relying solely on automated systems for decision-making",
+        "Centralizing decision-making to reduce ethical risks",
+        "Prioritizing cost reduction over ethical outcomes"
+      ],
+      "correct": 0,
+      "explanation": "Đưa hướng dẫn đạo đức vào quy trình phân tích dữ liệu giúp xây dựng văn hóa tổ chức có đạo đức."
+    },
+    {
+      "id": "ITE302C-SU26-39",
+      "type": "choice",
+      "prompt": "Which type of bias causes people to trust an automated decision-making system (ADS) over a human's decision?",
+      "options": [
+        "Implicit bias",
+        "Automation bias",
+        "Complacency bias",
+        "Confirmation bias"
+      ],
+      "correct": 1,
+      "explanation": "Automation bias: xu hướng tin vào quyết định của hệ thống tự động hơn quyết định của con người."
+    },
+    {
+      "id": "ITE302C-SU26-40",
+      "type": "choice",
+      "prompt": "What is ambient intelligence?",
+      "options": [
+        "Linked IoT technology that collects and stores data about a home or office environment.",
+        "Linked IoT technology that conducts covert surveillance for the government on the people within its environment.",
+        "Linked IoT technology that always on and acting to personalize the experience for the people within its environment.",
+        "Linked IoT technology that collects and stores data about campus environment."
+      ],
+      "correct": 2,
+      "explanation": "Ambient intelligence: mạng IoT luôn bật, liên tục cảm nhận và cá nhân hóa trải nghiệm cho người trong môi trường đó."
+    },
+    {
+      "id": "ITE302C-SU26-41",
+      "type": "multi",
+      "prompt": "Which of the following describe important aspects in the role of an ethical AI engineer? (Chọn 2 đáp án)",
+      "options": [
+        "Cleaning and sorting data, and auditing for bias.",
+        "Building and maintaining computational hardware.",
+        "Writing new equations to express intelligence.",
+        "Keeping up with the latest developments and vulnerabilities."
+      ],
+      "correctSet": [
+        0,
+        3
+      ],
+      "explanation": "Kỹ sư AI có đạo đức cần làm sạch, sắp xếp dữ liệu và kiểm tra thiên lệch, đồng thời cập nhật các phát triển và lỗ hổng mới."
+    },
+    {
+      "id": "ITE302C-SU26-42",
+      "type": "choice",
+      "prompt": "What does \"privacy by design\" mean?",
+      "options": [
+        "Privacy features added after development",
+        "Privacy considerations integrated from the start",
+        "Privacy only for premium users",
+        "Privacy through legal compliance only"
+      ],
+      "correct": 1,
+      "explanation": "Privacy by design: tích hợp quyền riêng tư ngay từ đầu quá trình thiết kế, không phải thêm vào sau."
+    },
+    {
+      "id": "ITE302C-SU26-43",
+      "type": "choice",
+      "prompt": "Which ethical framework emphasizes the importance of moral duties and rules when addressing ethical dilemmas?",
+      "options": [
+        "Deontological Ethics",
+        "Ethical Relativism",
+        "Utilitarianism",
+        "Virtue Ethics"
+      ],
+      "correct": 0,
+      "explanation": "Đạo đức nghĩa vụ (deontological ethics) đề cao bổn phận và quy tắc đạo đức."
+    },
+    {
+      "id": "ITE302C-SU26-44",
+      "type": "choice",
+      "prompt": "At what point should ethical consideration ideally be applied to emerging technologies?",
+      "options": [
+        "Once an ethical issue has received negative feedback in public media.",
+        "Upon delivery, with appropriate warranties where necessary.",
+        "During periodic reviews, with ongoing customer feedback solicited.",
+        "From its inception, through maintenance, to applying foresight regarding its decommissioning."
+      ],
+      "correct": 3,
+      "explanation": "Cân nhắc đạo đức nên áp dụng xuyên suốt: từ khi khởi tạo, qua bảo trì, đến cả việc dự liệu lúc ngừng sử dụng."
+    },
+    {
+      "id": "ITE302C-SU26-45",
+      "type": "choice",
+      "prompt": "Which of the following is an adequate definition of a stakeholder?",
+      "options": [
+        "All internal employees.",
+        "All internal employees and external customers.",
+        "All people who have an impact or are impacted by the organization.",
+        "All people in the company."
+      ],
+      "correct": 2,
+      "explanation": "Stakeholder là mọi người có tác động tới hoặc chịu tác động từ tổ chức, cả trong lẫn ngoài."
+    },
+    {
+      "id": "ITE302C-SU26-46",
+      "type": "choice",
+      "prompt": "You have a dataset of customers that includes each customer's gender, location, and other personal attributes. The label you are trying to predict is how much sales revenue each customer is likely to generate for the business based on these attributes. What type of machine learning outcome is this problem suited for?",
+      "options": [
+        "Dimensionality reduction",
+        "Regression",
+        "Classification",
+        "Clustering"
+      ],
+      "correct": 1,
+      "explanation": "Dự đoán doanh thu (một giá trị số liên tục) là bài toán hồi quy (regression)."
+    },
+    {
+      "id": "ITE302C-SU26-47",
+      "type": "choice",
+      "prompt": "In which of the following could STRIDE or VAST classifications be applied?",
+      "options": [
+        "Black box mitigation methods",
+        "Network optimization tools",
+        "Bias mitigation techniques",
+        "Threat modeling or analysis tools"
+      ],
+      "correct": 3,
+      "explanation": "STRIDE và VAST là các phương pháp mô hình hóa mối đe dọa (threat modeling)."
+    },
+    {
+      "id": "ITE302C-SU26-48",
+      "type": "multi",
+      "prompt": "Which of the following are fundamental risk management tasks? (Chọn 2 đáp án)",
+      "options": [
+        "Mitigation",
+        "Authentication",
+        "Compliance",
+        "Identification"
+      ],
+      "correctSet": [
+        0,
+        3
+      ],
+      "explanation": "Hai nhiệm vụ cơ bản của quản lý rủi ro: nhận diện (identification) và giảm thiểu (mitigation)."
+    },
+    {
+      "id": "ITE302C-SU26-49",
+      "type": "choice",
+      "prompt": "What's the difference between a basic and learning algorithm?",
+      "options": [
+        "A basic algorithm takes an input, while a learning algorithm takes an input and gets an output",
+        "A basic algorithm takes an input and gets an output, while a learning algorithm takes multiple inputs and gets multiple outputs",
+        "A basic algorithm takes an input, gets an output, while a learning algorithm takes multiple inputs and gets multiple outputs",
+        "An basic algorithm takes an input and gets an output, while a learning algorithm uses the output on the next input"
+      ],
+      "correct": 3,
+      "explanation": "Thuật toán cơ bản: nhận đầu vào, trả đầu ra. Thuật toán học: dùng kết quả đầu ra để cải thiện xử lý cho các đầu vào tiếp theo."
+    },
+    {
+      "id": "ITE302C-SU26-50",
+      "type": "choice",
+      "prompt": "Which of the following is an important reason to have a policy owner for internal and external ethics policies ?",
+      "options": [
+        "They can help to prevent changes from taking place in the policies over time by justifying their choices.",
+        "The policy owner will write the policy, relying solely on their personal institutional knowledge.",
+        "They can help to bring the right internal and external stakeholders together to help draft these ethics policies.",
+        "It helps to have a single person that can be held accountable in case something goes wrong."
+      ],
+      "correct": 2,
+      "explanation": "Người phụ trách chính sách (policy owner) giúp tập hợp đúng các bên liên quan trong và ngoài tổ chức để cùng soạn chính sách đạo đức."
+    },
+    {
+      "id": "ITE302C-SU26-51",
+      "type": "choice",
+      "prompt": "Which international standard provides guidelines for AI governance?",
+      "options": [
+        "ISO 27001",
+        "IEEE Standards",
+        "ISO/IEC 42001",
+        "HIPAA"
+      ],
+      "correct": 2,
+      "explanation": "ISO/IEC 42001 là tiêu chuẩn về hệ thống quản lý AI. ISO 27001 là về an toàn thông tin; HIPAA là luật y tế của Mỹ."
+    },
+    {
+      "id": "ITE302C-SU26-52",
+      "type": "choice",
+      "prompt": "How does the ethical use of data influence organizational culture?",
+      "options": [
+        "Promotes trust and accountability",
+        "Encourages rapid data monetization",
+        "Focuses on competitive advantage only",
+        "Reduces compliance costs significantly"
+      ],
+      "correct": 0,
+      "explanation": "Sử dụng dữ liệu có đạo đức thúc đẩy lòng tin và trách nhiệm giải trình trong văn hóa tổ chức."
+    },
+    {
+      "id": "ITE302C-SU26-53",
+      "type": "choice",
+      "prompt": "Which approach best supports ethical decision-making in fast-paced tech environments?",
+      "options": [
+        "Slow down all processes",
+        "Establish clear ethical guidelines and rapid consultation processes",
+        "Make all decisions later",
+        "Ignore ethics during development"
+      ],
+      "correct": 1,
+      "explanation": "Trong môi trường công nghệ nhịp độ nhanh, cần hướng dẫn đạo đức rõ ràng và quy trình tham vấn nhanh."
+    },
+    {
+      "id": "ITE302C-SU26-54",
+      "type": "choice",
+      "prompt": "What are the duties of an ethics board for data-driven technology organizations?",
+      "options": [
+        "Response to rapid changes in the field, investigating the ethical implications.",
+        "Develop resources to be used in ethical decision-making processes.",
+        "Build a repository of institutional knowledge around ethical practices.",
+        "All of the others"
+      ],
+      "correct": 3,
+      "explanation": "Hội đồng đạo đức đảm nhiệm cả ba việc: phản ứng với thay đổi nhanh trong ngành, xây dựng tài nguyên hỗ trợ ra quyết định, và lưu giữ kiến thức về thực hành đạo đức."
+    },
+    {
+      "id": "ITE302C-SU26-55",
+      "type": "choice",
+      "prompt": "To which of the following groups would a code of ethics not be applicable?",
+      "options": [
+        "Developers of the data-driven technology system",
+        "Designers of the data-driven technology system",
+        "Business managers of the data-driven technology system",
+        "Data subjects of the data-driven technology system"
+      ],
+      "correct": 3,
+      "explanation": "Bộ quy tắc đạo đức áp dụng cho người xây dựng và vận hành hệ thống (lập trình viên, nhà thiết kế, quản lý), không áp dụng cho chủ thể dữ liệu (data subjects)."
+    },
+    {
+      "id": "ITE302C-SU26-56",
+      "type": "choice",
+      "prompt": "In organizational ethics, what is “ethics washing\"?",
+      "options": [
+        "Performing data audits",
+        "Superficial efforts to appear ethical without real action",
+        "Encrypting company emails",
+        "Applying for ethical certifications"
+      ],
+      "correct": 1,
+      "explanation": "Ethics washing: nỗ lực bề ngoài để trông có vẻ có đạo đức nhưng không có hành động thực chất."
+    },
+    {
+      "id": "ITE302C-SU26-57",
+      "type": "choice",
+      "prompt": "Your Vice President of Sales decides to add more sales representatives for the summer based on analyses of sales trends over the last five years. What level of information is she acting on?",
+      "options": [
+        "Information",
+        "Knowledge",
+        "Wisdom",
+        "Data"
+      ],
+      "correct": 1,
+      "explanation": "Thang DIKW: dữ liệu → thông tin → tri thức → minh triết. Phân tích xu hướng bán hàng 5 năm tạo ra tri thức (knowledge), và bà ấy hành động dựa trên tri thức đó."
+    },
+    {
+      "id": "ITE302C-SU26-58",
+      "type": "choice",
+      "prompt": "What percentage of frameworks include transparency?",
+      "options": [
+        "50%",
+        "75%",
+        "85%",
+        "95%"
+      ],
+      "correct": 2,
+      "explanation": "Theo khảo sát 84 bộ nguyên tắc đạo đức AI (Jobin và cộng sự, 2019), tính minh bạch xuất hiện ở khoảng 87% — gần nhất với 85%."
+    },
+    {
+      "id": "ITE302C-SU26-59",
+      "type": "choice",
+      "prompt": "Plausible deniability refers to the ability of the individual to",
+      "options": [
+        "express their participation in a study",
+        "remove themselves from a machine learning dataset",
+        "claim their score was randomized response",
+        "doubt the results of a study"
+      ],
+      "correct": 2,
+      "explanation": "Với randomized response, cá nhân có thể chối (plausible deniability) rằng câu trả lời của mình chỉ là kết quả ngẫu nhiên."
+    },
+    {
+      "id": "ITE302C-SU26-60",
+      "type": "choice",
+      "prompt": "Which ethical framework focuses on the greatest good for the greatest number of people?",
+      "options": [
+        "Utilitarianism",
+        "Deontology",
+        "Virtue Ethics",
+        "Ethical Relativism"
+      ],
+      "correct": 0,
+      "explanation": "Thuyết vị lợi (utilitarianism): điều tốt lớn nhất cho nhiều người nhất."
+    }
+  ]
+}
