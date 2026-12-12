@@ -69,6 +69,7 @@ import prm393Re from '../content/prm393/prm393-re.json';
 import prm393B5 from '../content/prm393/prm393-b5.json';
 import ite302cSu26 from '../content/ite302c/ite302c-su26.json';
 import ite302cSp26 from '../content/ite302c/ite302c-sp26.json';
+import ite302cSp26re from '../content/ite302c/ite302c-sp26re.json';
 import hcm202D1 from '../content/hcm202/hcm202-d1.json';
 import hcm202D2 from '../content/hcm202/hcm202-d2.json';
 import hcm202D3 from '../content/hcm202/hcm202-d3.json';
@@ -291,12 +292,13 @@ function buildHcm202Mix() {
 export const ite302cMap: Record<string, any> = {
   'su26': ite302cSu26,
   'sp26': ite302cSp26,
+  'sp26re': ite302cSp26re,
 };
 
-// Đề trộn ITE302c: gộp 2 đề, bỏ câu trùng (cùng đề bài), lấy ngẫu nhiên 50 câu — KHÔNG đảo vị trí đáp án.
+// Đề trộn ITE302c: gộp 3 đề, bỏ câu trùng (cùng đề bài), lấy ngẫu nhiên 50 câu — KHÔNG đảo vị trí đáp án.
 function buildIte302cMix() {
   const seen = new Set<string>();
-  const pool = [...ite302cSu26.questions, ...ite302cSp26.questions].filter((q: any) => {
+  const pool = [...ite302cSu26.questions, ...ite302cSp26.questions, ...ite302cSp26re.questions].filter((q: any) => {
     const key = q.prompt.trim().toLowerCase();
     if (seen.has(key)) return false;
     seen.add(key);
@@ -304,7 +306,7 @@ function buildIte302cMix() {
   });
   return {
     id: 'ITE302C-MIX',
-    title: 'ITE302c — Đề Trộn (50 câu từ 2 đề)',
+    title: 'ITE302c — Đề Trộn (50 câu từ 3 đề)',
     questions: shuffleArray(pool).slice(0, 50),
   };
 }

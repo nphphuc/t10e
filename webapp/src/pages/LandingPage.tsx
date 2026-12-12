@@ -20,7 +20,7 @@ type Subject = {
 
 const SUBJECTS: Subject[] = [
   { to: '/ite302c', code: 'ITE302c', name: 'Ethics in IT — AI & Data Ethics', icon: 'shield', mark: 2,
-    total: countOf(ite302cMap['su26']) + countOf(ite302cMap['sp26']) },
+    total: countOf(ite302cMap['su26']) + countOf(ite302cMap['sp26']) + countOf(ite302cMap['sp26re']) },
   { to: '/hcm202', code: 'HCM202', name: 'Tư tưởng Hồ Chí Minh', icon: 'star', mark: 0,
     total: ['d1', 'd2', 'd3', 'd4', 'd5', 'd6'].reduce((n, k) => n + countOf(hcm202Map[k]), 0) },
   { to: '/prm393', code: 'PRM393', name: 'Mobile — Flutter & Dart', icon: 'phone', mark: 3,
