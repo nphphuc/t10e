@@ -612,6 +612,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [answers, setAnswers] = useState<Record<string, any>>({});
   const [isFinished, setIsFinished] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  // Câu người học bấm "Bỏ qua" vì đã biết — không tính vào điểm
+  const [skipped, setSkipped] = useState<Set<string>>(() => new Set());
 
   const themeClass = (isVnr202 || isVnr202Mix) ? ' theme-vnr' : '';
   const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isVnr202 || isVnr202Mix) ? '/vnr202' : (isIte302c || isIte302cMix) ? '/ite302c' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
@@ -705,7 +707,22 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   };
 
   // Bước 2: người dùng đã xem feedback, bấm "Tiếp Tục" — sang câu kế hoặc nộp bài
-  const handleContinue = () => {
+  const handleContinue = () => advance(skipped);
+
+  // Bỏ qua câu đã biết: không chấm, không tính vào điểm, sang câu kế ngay
+  const handleSkip = () => {
+    const next = new Set(skipped);
+    next.add(currentQuestion.id);
+    setSkipped(next);
+    setAnswers((prev) => {
+      const copy = { ...prev };
+      delete copy[currentQuestion.id];
+      return copy;
+    });
+    advance(next);
+  };
+
+  const advance = (skippedNow: Set<string>) => {
     setSubmitted(false);
     if (currentIdx < questions.length - 1) {
       setCurrentIdx((prev) => prev + 1);
@@ -714,7 +731,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
       let correctCount = 0;
       const misconceptionsCount: Record<string, number> = {};
 
-      questions.forEach((q: any) => {
+      const graded = questions.filter((q: any) => !skippedNow.has(q.id));
+      graded.forEach((q: any) => {
         const ans = answers[q.id];
         const isCorrect = checkQuestionCorrect(q, ans);
         if (isCorrect) {
@@ -727,14 +745,15 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
         }
       });
 
-      const score = Math.round((correctCount / questions.length) * 100);
+      const score = graded.length ? Math.round((correctCount / graded.length) * 100) : 100;
       const passed = score >= 75;
 
       track('review_completed', {
         score,
         levelId: resolvedLevelId,
         correctCount,
-        totalQuestions: questions.length,
+        totalQuestions: graded.length,
+        skipped: skippedNow.size,
         passed,
       });
 
@@ -760,6 +779,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     setCurrentIdx(0);
     setIsFinished(false);
     setSubmitted(false);
+    setSkipped(new Set());
     // Đề thi thử: mỗi lần "Làm Lại" ra một bộ 60 câu random mới (giống bấm đề mới)
     if (isMockExam) {
       setMockExamData(buildMockExam());
@@ -803,7 +823,9 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     let correctCount = 0;
     const misconceptionsCount: Record<string, number> = {};
 
-    questions.forEach((q: any) => {
+    const graded = questions.filter((q: any) => !skipped.has(q.id));
+    const skipNote = skipped.size ? `, bỏ qua ${skipped.size} câu đã biết` : '';
+    graded.forEach((q: any) => {
       const ans = answers[q.id];
       const isCorrect = checkQuestionCorrect(q, ans);
       if (isCorrect) {
@@ -816,7 +838,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
       }
     });
 
-    const score = Math.round((correctCount / questions.length) * 100);
+    const score = graded.length ? Math.round((correctCount / graded.length) * 100) : 100;
     const passed = score >= 75;
 
     // Find the most frequent misconception
@@ -838,14 +860,14 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
             <div className="space-y-4">
               <div className="flex justify-center text-[#ffd23f]"><Icon name="trophy" size={64} strokeWidth={1.3} /></div>
               <h2 className="text-2xl font-extrabold text-white">Vượt Qua Thử Thách!</h2>
-              <p className="text-sm text-emerald-400 font-semibold">Bạn đã đạt {score}% ({correctCount}/{questions.length} câu đúng)</p>
+              <p className="text-sm text-emerald-400 font-semibold">Bạn đã đạt {score}% ({correctCount}/{graded.length} câu đúng{skipNote})</p>
               <p className="text-xs text-gray-400">Bạn đã nắm vững các khái niệm cốt lõi của chủ đề này.</p>
             </div>
           ) : (
             <div className="space-y-4">
               <div className="flex justify-center text-[#93a2bd]"><Icon name="bulb" size={64} strokeWidth={1.3} /></div>
               <h2 className="text-2xl font-extrabold text-white">Cần Luyện Tập Thêm</h2>
-              <p className="text-sm text-red-400 font-semibold">Bạn đạt {score}% ({correctCount}/{questions.length} câu đúng - Yêu cầu ≥ 75%)</p>
+              <p className="text-sm text-red-400 font-semibold">Bạn đạt {score}% ({correctCount}/{graded.length} câu đúng{skipNote} - Yêu cầu ≥ 75%)</p>
 
               {mInfo && (
                 <div className="mt-4 p-4 rounded-2xl bg-red-950/20 border border-red-900/30 text-left space-y-2">
@@ -890,6 +912,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
 
   // Render question UI
   const isAnswered = isUnsupportedQuestion || selectedAnswer !== null;
+  // Bài review trong lộ trình khóa học (mở khóa level) thì không cho bỏ qua
+  const canSkip = !reviewLessonId;
 
   return (
     <div className={`min-h-[100dvh] sheet-root flex flex-col${themeClass}`}>
@@ -1046,10 +1070,20 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
       <div className="fixed inset-x-0 bottom-0 z-30 bg-[#0f1a2e]/95 backdrop-blur border-t border-[#2a3d60] px-4 sm:px-6 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
         <div className="max-w-xl mx-auto">
           {!submitted ? (
+            <div className="flex gap-2">
+            {canSkip && !isUnsupportedQuestion && (
+              <button
+                onClick={handleSkip}
+                title="Đã biết câu này — bỏ qua, không tính điểm"
+                className="shrink-0 px-5 sm:px-6 py-3.5 sm:py-4 rounded-2xl font-semibold transition-all focus:outline-none bg-[#1b2c4a] hover:bg-[#22365a] text-[#e9eef7] focus-visible:ring-2 focus-visible:ring-[#ffd23f]"
+              >
+                Bỏ qua
+              </button>
+            )}
             <button
               disabled={!isAnswered}
               onClick={isUnsupportedQuestion ? handleContinue : handleCheck}
-              className={`w-full py-3.5 sm:py-4 rounded-2xl font-bold transition-all focus:outline-none flex items-center justify-center gap-2 ${
+              className={`flex-1 py-3.5 sm:py-4 rounded-2xl font-bold transition-all focus:outline-none flex items-center justify-center gap-2 ${
                 isAnswered
                   ? 'bg-[#ffd23f] hover:bg-[#ffdc66] text-[#2a2100] focus-visible:ring-2 focus-visible:ring-[#ffd23f] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1a2e]'
                   : 'bg-gray-800 text-gray-500 cursor-not-allowed'
@@ -1058,6 +1092,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
               <span>{isUnsupportedQuestion ? 'Bỏ Qua & Tiếp Tục' : 'Kiểm Tra'}</span>
               <Icon name="chevron" size={18} />
             </button>
+            </div>
           ) : (
             <button
               onClick={handleContinue}
