@@ -3,6 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import confetti from 'canvas-confetti';
 import Icon from '../ui/Icon';
 import '../ui/sheet.css';
+import '../ui/theme-vnr.css';
 import { track } from '../engine/analytics';
 import { useProgressStore } from '../store/progress';
 import { playCorrect, playWrong } from '../engine/sound';
@@ -612,11 +613,12 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [isFinished, setIsFinished] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
+  const themeClass = (isVnr202 || isVnr202Mix) ? ' theme-vnr' : '';
   const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isVnr202 || isVnr202Mix) ? '/vnr202' : (isIte302c || isIte302cMix) ? '/ite302c' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
 
   if (!reviewData) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center sheet-root p-6 text-center space-y-4">
+      <div className={`min-h-screen flex flex-col items-center justify-center sheet-root p-6 text-center space-y-4${themeClass}`}>
         <h2 className="text-2xl font-bold text-gray-200">Không Tìm Thấy Đánh Giá</h2>
         <p className="text-gray-400">Đánh giá "{levelId}" chưa có nội dung hoặc đang được sản xuất.</p>
         <button
@@ -830,7 +832,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     const mInfo = weakMisconception ? MISCONCEPTION_INFO[weakMisconception] : null;
 
     return (
-      <div className="min-h-screen sheet-root flex flex-col justify-center items-center p-6">
+      <div className={`min-h-screen sheet-root flex flex-col justify-center items-center p-6${themeClass}`}>
         <div className="max-w-md w-full bg-[#15233c] border border-[#2a3d60] rounded-md p-8 text-center space-y-6 shadow-xl backdrop-blur-md">
           {passed ? (
             <div className="space-y-4">
@@ -890,7 +892,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const isAnswered = isUnsupportedQuestion || selectedAnswer !== null;
 
   return (
-    <div className="min-h-[100dvh] sheet-root flex flex-col">
+    <div className={`min-h-[100dvh] sheet-root flex flex-col${themeClass}`}>
       {/* Header */}
       <header className="sticky top-0 z-30 bg-[#0f1a2e]/90 backdrop-blur border-b border-[#2a3d60] px-4 sm:px-6 py-3 sm:py-4">
         <div className="max-w-4xl mx-auto flex items-center justify-between gap-3">

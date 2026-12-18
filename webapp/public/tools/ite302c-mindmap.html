@@ -528,7 +528,10 @@ const G = [
 
 const ALL = [];
 G.forEach(g => g.t.forEach(([en, vi, note]) => ALL.push({en, vi, note, g})));
+const KNOWN_KEY = 'ite302c-known';
 const known = new Set();
+try{ const saved = JSON.parse(localStorage.getItem(KNOWN_KEY) || '[]'); ALL.forEach(x => { if(saved.includes(x.en)) known.add(x); }); }catch(e){}
+function saveKnown(){ try{ localStorage.setItem(KNOWN_KEY, JSON.stringify([...known].map(x => x.en))); }catch(e){} }
 
 /* ---------- speech ---------- */
 function speak(text){
@@ -603,7 +606,7 @@ document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
 });
 
 /* ---------- vocab ---------- */
-let filter = 'all', mode = 'flash', deck = [], idx = 0, score = 0, answered = false;
+let filter = 'all', mode = 'flash', deck = [], idx = 0, score = 0, skipped = 0, answered = false;
 const fbox = document.getElementById('filters');
 function renderFilters(){
   fbox.innerHTML = '';
@@ -626,20 +629,20 @@ function pool(){ return filter === 'all' ? ALL : ALL.filter(x => x.g.id === filt
 function startDeck(){
   let p = pool();
   if(mode === 'flash'){ const rest = p.filter(x => !known.has(x)); deck = shuffle(rest.length ? rest : p); }
-  else deck = shuffle(p).slice(0, Math.min(15, p.length));
-  idx = 0; score = 0; render();
+  else { const rest = p.filter(x => !known.has(x)); deck = shuffle(rest.length >= 4 ? rest : p).slice(0, 15); }
+  idx = 0; score = 0; skipped = 0; render();
 }
 const stage = document.getElementById('stage');
 function head(){
   const pct = deck.length ? (idx / deck.length) * 100 : 0;
-  const right = mode === 'flash' ? `Đã nhớ: ${known.size}/${ALL.length}` : `Đúng: ${score}`;
+  const right = mode === 'flash' ? `Đã nhớ: ${known.size}/${ALL.length}` : `Đúng: ${score}` + (skipped ? ` · Bỏ qua: ${skipped}` : '');
   return `<div class="progress"><span>Thẻ ${Math.min(idx+1, deck.length)} / ${deck.length}</span><span>${right}</span></div><div class="bar"><i style="width:${pct}%"></i></div>`;
 }
 function render(){
   if(idx >= deck.length){
     stage.innerHTML = mode === 'flash'
       ? `<div class="done"><b>${known.size}/${ALL.length}</b><p>thuật ngữ đã nhớ. Bấm để ôn tiếp những từ chưa nhớ.</p><div class="row"><button class="yes" id="again">Ôn tiếp</button></div></div>`
-      : `<div class="done"><b>${score}/${deck.length}</b><p>câu đúng. Làm lượt mới để gặp các từ khác.</p><div class="row"><button class="yes" id="again">Làm lượt mới</button></div></div>`;
+      : `<div class="done"><b>${score}/${deck.length - skipped}</b><p>câu đúng${skipped ? ` (bỏ qua ${skipped} từ đã biết)` : ''}. Đã biết ${known.size}/${ALL.length} từ — lượt mới sẽ ưu tiên các từ chưa biết.</p><div class="row"><button class="yes" id="again">Làm lượt mới</button></div></div>`;
     document.getElementById('again').onclick = startDeck; return;
   }
   const it = deck[idx];
@@ -655,8 +658,8 @@ function render(){
     card.onclick = e => { if(e.target.closest('[data-say]')) return; flip(); };
     card.onkeydown = e => { if(e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); flip(); } };
     stage.querySelector('[data-say]').onclick = e => { e.stopPropagation(); speak(it.en); };
-    document.getElementById('yes').onclick = () => { known.add(it); idx++; render(); };
-    document.getElementById('no').onclick = () => { known.delete(it); deck.push(it); idx++; render(); };
+    document.getElementById('yes').onclick = () => { known.add(it); saveKnown(); idx++; render(); };
+    document.getElementById('no').onclick = () => { known.delete(it); saveKnown(); deck.push(it); idx++; render(); };
   } else {
     const others = shuffle(ALL.filter(x => x !== it && x.vi !== it.vi)).slice(0, 3);
     const opts = shuffle([it, ...others]);
@@ -668,10 +671,11 @@ function render(){
         ${opts.map((o, i) => `<button class="opt" data-i="${i}">${o.vi}</button>`).join('')}
         <p class="fb" id="fb"></p>
       </div>
-      <div class="row"><button class="yes" id="next" disabled style="opacity:.4">Câu tiếp</button></div>`;
+      <div class="row"><button id="skip" title="Đánh dấu đã biết và chuyển câu (không tính điểm)">Đã biết, bỏ qua</button><button class="yes" id="next" disabled style="opacity:.4">Câu tiếp</button></div>`;
     stage.querySelector('[data-say]').onclick = () => speak(it.en);
     stage.querySelectorAll('.opt').forEach(b => b.onclick = () => {
       if(answered) return; answered = true;
+      document.getElementById('skip').style.display = 'none';
       const pick = opts[+b.dataset.i];
       stage.querySelectorAll('.opt').forEach(x => { if(opts[+x.dataset.i] === it) x.classList.add('ok'); });
       if(pick === it){ score++; document.getElementById('fb').textContent = 'Chính xác. ' + it.note; }
@@ -679,6 +683,7 @@ function render(){
       const n = document.getElementById('next'); n.disabled = false; n.style.opacity = 1; n.focus();
     });
     document.getElementById('next').onclick = () => { idx++; render(); };
+    document.getElementById('skip').onclick = () => { known.add(it); saveKnown(); skipped++; idx++; render(); };
   }
 }
 renderFilters();

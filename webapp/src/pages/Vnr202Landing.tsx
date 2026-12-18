@@ -41,12 +41,19 @@ export default function Vnr202Landing() {
       code="VNR202"
       name="Lịch sử Đảng Cộng sản Việt Nam"
       icon="book"
+      theme="theme-vnr"
       intro={`${TOTAL} câu từ file ôn tập, chia theo chương của giáo trình. Đáp án lấy theo file.`}
       sections={[
         {
           title: 'Luyện tổng hợp',
           decks: [
             { to: '/vnr202/mix', title: 'Đề trộn', desc: '50 câu ngẫu nhiên từ tất cả các chương. Mỗi lần làm lại là một bộ mới.', count: 50, icon: 'shuffle', featured: true },
+          ],
+        },
+        {
+          title: 'Ôn lý thuyết',
+          decks: [
+            { to: '/vnr202', href: 'tools/vnr202-timeline.html', title: 'Dòng thời gian 1858–1975', desc: 'Vuốt để đi qua 156 mốc lịch sử của Chương 1 và 2; lọc theo chương, mốc then chốt, tìm kiếm.', count: 156, unit: 'mốc', icon: 'calendar' },
           ],
         },
         ...CHAPTERS.map((c) => ({

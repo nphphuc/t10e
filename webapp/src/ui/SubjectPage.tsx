@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import Icon, { type IconName } from './Icon';
 import './sheet.css';
+import './theme-vnr.css';
 
 export type Deck = {
   to: string;
@@ -29,6 +30,8 @@ type Props = {
   icon: IconName;
   intro?: string;
   sections: Section[];
+  /** Class giao diện riêng của môn, vd. 'theme-vnr' */
+  theme?: string;
 };
 
 export function countOf(data: any): number {
@@ -75,9 +78,9 @@ function DeckRow({ deck }: { deck: Deck }) {
   );
 }
 
-export default function SubjectPage({ code, name, icon, intro, sections }: Props) {
+export default function SubjectPage({ code, name, icon, intro, sections, theme }: Props) {
   return (
-    <div className="sheet-root pb-20">
+    <div className={`sheet-root pb-20 ${theme ?? ''}`}>
       <div className="mx-auto max-w-3xl px-5 pt-6 sm:px-8">
         <Link to="/" className="sheet-back text-sm">
           <Icon name="back" size={18} />

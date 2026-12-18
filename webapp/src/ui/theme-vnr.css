@@ -1,0 +1,150 @@
+/* Giao diện riêng cho VNR202 — đồng bộ với "Dòng thời gian Lịch sử Đảng":
+   nền vũ trụ tối, tinh vân đỏ, chữ Chakra Petch, điểm nhấn vàng plasma.
+   Chỉ có tác dụng khi phần tử gốc có class "theme-vnr". */
+
+.sheet-root.theme-vnr {
+  --ink: #04050c;
+  --paper: #0f0a10;
+  --paper-hi: #1e0f13;
+  --rule: rgba(246, 181, 74, 0.22);
+  --text: #f1ebe6;
+  --muted: #a89f9c;
+  --mark: #f6b54a;
+  --mark-ink: #2a0f00;
+  --vnr-red: #e2552c;
+  --vnr-red2: #a3161d;
+  --vnr-pale: #ffe3a8;
+
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(55vw 50vh at 88% 6%, rgba(163, 22, 29, 0.26), transparent 70%),
+    radial-gradient(45vw 55vh at 4% 100%, rgba(226, 85, 44, 0.12), transparent 70%),
+    radial-gradient(30vw 20vh at 78% 34%, rgba(246, 181, 74, 0.07), transparent 70%),
+    var(--ink);
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-weight: 400;
+}
+
+/* Bầu trời sao: ba lớp chấm sáng lặp lại ở các cỡ ô khác nhau */
+.sheet-root.theme-vnr::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(255, 255, 255, 0.8), transparent 60%),
+    radial-gradient(1px 1px at 130px 90px, rgba(255, 227, 168, 0.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 70px 160px, rgba(255, 255, 255, 0.55), transparent 60%),
+    radial-gradient(1px 1px at 260px 210px, rgba(255, 255, 255, 0.6), transparent 60%),
+    radial-gradient(2px 2px at 340px 60px, rgba(246, 181, 74, 0.55), transparent 60%),
+    radial-gradient(1px 1px at 410px 300px, rgba(255, 255, 255, 0.5), transparent 60%);
+  background-size: 220px 220px, 290px 290px, 340px 340px, 470px 470px, 520px 520px, 610px 610px;
+  opacity: 0.7;
+  animation: vnr-twinkle 6s ease-in-out infinite alternate;
+}
+@keyframes vnr-twinkle {
+  from { opacity: 0.45; }
+  to { opacity: 0.85; }
+}
+
+/* Chữ hiển thị: Chakra Petch thay cho Fraunces */
+.theme-vnr .sheet-display {
+  font-family: 'Chakra Petch', 'Be Vietnam Pro', system-ui, sans-serif;
+  font-variation-settings: normal;
+  letter-spacing: 0;
+}
+.theme-vnr header h1.sheet-display {
+  font-weight: 700;
+  background: linear-gradient(180deg, #fff6e6 10%, #ffd58a 55%, var(--vnr-red));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 0 18px rgba(226, 85, 44, 0.35));
+}
+.theme-vnr h2.sheet-display { color: var(--vnr-pale); }
+
+/* Biểu tượng môn: quả cầu plasma giống logo timeline */
+.theme-vnr header > span:first-child {
+  border-color: transparent !important;
+  color: #fff8e8 !important;
+  background: radial-gradient(circle, rgba(255, 243, 214, 0.25), rgba(246, 181, 74, 0.25) 40%, rgba(226, 85, 44, 0.2) 65%, transparent 75%);
+  box-shadow: 0 0 26px rgba(226, 85, 44, 0.45), inset 0 0 0 1.5px rgba(246, 181, 74, 0.55);
+}
+
+/* Khung danh sách đề: kính tối viền vàng, dải mốc thời gian bên trái */
+.theme-vnr .sheet-panel {
+  border-radius: 18px;
+  background: radial-gradient(120% 140% at 0 0, rgba(163, 22, 29, 0.22), rgba(10, 7, 12, 0.88) 65%);
+  border-color: rgba(246, 181, 74, 0.28);
+  box-shadow: 0 0 40px rgba(163, 22, 29, 0.18);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.theme-vnr .sheet-panel::before {
+  width: 2px;
+  left: 10px;
+  background: linear-gradient(180deg, transparent, var(--vnr-red) 20%, var(--mark) 50%, var(--vnr-red) 80%, transparent);
+  box-shadow: 0 0 8px rgba(246, 181, 74, 0.6);
+  border-radius: 2px;
+}
+.theme-vnr .sheet-row:hover,
+.theme-vnr .sheet-row:focus-visible { background: rgba(226, 85, 44, 0.1); }
+.theme-vnr .sheet-featured {
+  background: linear-gradient(90deg, rgba(163, 22, 29, 0.45), rgba(226, 85, 44, 0.12) 70%, transparent);
+}
+.theme-vnr .sheet-count { color: var(--mark); font-family: 'Chakra Petch', system-ui, sans-serif; }
+
+/* ===== Trang làm bài: đổi các màu cố định sang bảng màu timeline ===== */
+.theme-vnr .bg-\[\#0f1a2e\]\/90,
+.theme-vnr .bg-\[\#0f1a2e\]\/95 { background-color: rgba(4, 5, 12, 0.82); }
+.theme-vnr .border-\[\#2a3d60\] { border-color: var(--rule); }
+.theme-vnr .bg-\[\#15233c\] { background-color: #1a0c10; }
+.theme-vnr .bg-\[\#1b2c4a\] { background-color: #1e0f13; }
+.theme-vnr .bg-\[\#22365a\],
+.theme-vnr .hover\:bg-\[\#22365a\]:hover { background-color: #2a1418; }
+.theme-vnr .text-\[\#e9eef7\] { color: var(--text); }
+.theme-vnr .text-\[\#93a2bd\] { color: var(--muted); }
+.theme-vnr .text-\[\#ffd23f\] { color: var(--mark); }
+.theme-vnr .text-gray-200 { color: #ece3de; }
+.theme-vnr .text-gray-400,
+.theme-vnr .text-gray-500 { color: var(--muted); }
+
+/* Thanh tiến độ và nút chính: dòng plasma đỏ – vàng */
+.theme-vnr .bg-\[\#ffd23f\] {
+  background-color: var(--mark);
+  background-image: linear-gradient(90deg, var(--vnr-red), var(--mark) 70%, var(--vnr-pale));
+}
+.theme-vnr .hover\:bg-\[\#ffdc66\]:hover { background-image: linear-gradient(90deg, #ec6a3c, #ffc66b 70%, #fff0c9); }
+.theme-vnr .text-\[\#2a2100\] { color: var(--mark-ink); }
+.theme-vnr .ring-\[\#ffd23f\],
+.theme-vnr .focus-visible\:ring-\[\#ffd23f\]:focus-visible { --tw-ring-color: var(--mark); }
+.theme-vnr .focus-visible\:ring-offset-\[\#0f1a2e\]:focus-visible { --tw-ring-offset-color: var(--ink); }
+
+/* Ô đáp án */
+.theme-vnr .bg-gray-800\/40 { background-color: rgba(30, 14, 18, 0.55); }
+.theme-vnr .hover\:bg-gray-800\/80:hover,
+.theme-vnr .bg-gray-800\/80 { background-color: rgba(60, 22, 24, 0.7); }
+.theme-vnr .bg-gray-800 { background-color: rgba(246, 181, 74, 0.08); }
+.theme-vnr .bg-gray-900,
+.theme-vnr .bg-gray-900\/40 { background-color: rgba(10, 7, 12, 0.6); }
+.theme-vnr .border-gray-700,
+.theme-vnr .border-gray-800 { border-color: rgba(246, 181, 74, 0.18); }
+.theme-vnr .hover\:border-gray-500:hover,
+.theme-vnr .border-gray-500 { border-color: rgba(246, 181, 74, 0.45); }
+.theme-vnr .border-blue-500 { border-color: var(--mark); }
+.theme-vnr .bg-blue-500\/10 { background-color: rgba(246, 181, 74, 0.12); }
+.theme-vnr .text-blue-400 { color: var(--mark); }
+.theme-vnr .bg-blue-500 { background-color: var(--vnr-red); }
+.theme-vnr .shadow-blue-500\/20 { --tw-shadow-color: rgba(226, 85, 44, 0.25); }
+.theme-vnr .ring-blue-500,
+.theme-vnr .focus\:ring-blue-500:focus { --tw-ring-color: var(--mark); }
+.theme-vnr .btn-3d { --btn-shadow: rgba(0, 0, 0, 0.6); }
+.theme-vnr .btn-3d-selected { --btn-shadow: rgba(226, 85, 44, 0.5); }
+.theme-vnr .btn-3d-primary { --btn-shadow: #6e1012; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet-root.theme-vnr::before { animation: none; }
+}
