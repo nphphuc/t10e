@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import confetti from 'canvas-confetti';
 import Icon from '../ui/Icon';
@@ -615,6 +615,22 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   // Câu người học bấm "Bỏ qua" vì đã biết — không tính vào điểm
   const [skipped, setSkipped] = useState<Set<string>>(() => new Set());
 
+  // Phím Enter: lần 1 = Kiểm Tra, lần 2 = Tiếp Tục. Hàm thật được gán lại mỗi lần render ở phần giao diện câu hỏi.
+  const enterRef = useRef<() => void>(() => {});
+  enterRef.current = () => {};
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Enter' || e.isComposing || e.repeat || e.altKey || e.ctrlKey || e.metaKey) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (t?.closest('[data-enter-self]')) return; // nút giữ hành vi Enter của riêng nó (vd. Bỏ qua)
+      e.preventDefault();
+      enterRef.current();
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  }, []);
+
   const themeClass = (isVnr202 || isVnr202Mix) ? ' theme-vnr' : '';
   const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isVnr202 || isVnr202Mix) ? '/vnr202' : (isIte302c || isIte302cMix) ? '/ite302c' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
 
@@ -914,6 +930,11 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const isAnswered = isUnsupportedQuestion || selectedAnswer !== null;
   // Bài review trong lộ trình khóa học (mở khóa level) thì không cho bỏ qua
   const canSkip = !reviewLessonId;
+  enterRef.current = () => {
+    if (submitted || isUnsupportedQuestion) handleContinue();
+    else if (isAnswered) handleCheck();
+  };
+  const enterHint = <kbd className="hidden sm:inline-block ml-1 rounded border border-current/30 px-1.5 py-0.5 text-[11px] font-medium opacity-60">Enter</kbd>;
 
   return (
     <div className={`min-h-[100dvh] sheet-root flex flex-col${themeClass}`}>
@@ -1074,6 +1095,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
             {canSkip && !isUnsupportedQuestion && (
               <button
                 onClick={handleSkip}
+                data-enter-self
                 title="Đã biết câu này — bỏ qua, không tính điểm"
                 className="shrink-0 px-5 sm:px-6 py-3.5 sm:py-4 rounded-2xl font-semibold transition-all focus:outline-none bg-[#1b2c4a] hover:bg-[#22365a] text-[#e9eef7] focus-visible:ring-2 focus-visible:ring-[#ffd23f]"
               >
@@ -1091,6 +1113,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
             >
               <span>{isUnsupportedQuestion ? 'Bỏ Qua & Tiếp Tục' : 'Kiểm Tra'}</span>
               <Icon name="chevron" size={18} />
+              {isAnswered && enterHint}
             </button>
             </div>
           ) : (
@@ -1100,6 +1123,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
             >
               <span>{currentIdx === questions.length - 1 ? 'Nộp Bài & Hoàn Thành' : 'Tiếp Tục'}</span>
               <Icon name="chevron" size={18} />
+              {enterHint}
             </button>
           )}
         </div>
