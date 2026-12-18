@@ -18,6 +18,12 @@ export default function Ite302cLanding() {
             { to: '/ite302c/sp26re', title: 'Đề SP26-RE', count: countOf(ite302cMap['sp26re']), icon: 'exam' },
           ],
         },
+        {
+          title: 'Ôn lý thuyết',
+          decks: [
+            { to: '/ite302c', href: 'tools/ite302c-mindmap.html', title: 'Sơ đồ tư duy & từ vựng', desc: 'Mindmap 7 nhánh kiến thức, tra từ, flashcard và quiz nghĩa từ (Anh – Việt).', count: 264, unit: 'từ', icon: 'compass' },
+          ],
+        },
       ]}
     />
   );

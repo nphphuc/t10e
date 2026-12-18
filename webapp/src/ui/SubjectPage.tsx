@@ -11,6 +11,10 @@ export type Deck = {
   /** Số thứ tự hiển thị thay cho icon — chỉ dùng khi bộ đề thật sự có thứ tự (chương 1, 2, 3…) */
   order?: number;
   featured?: boolean;
+  /** Mở trang tĩnh trong public/ (vd. 'tools/x.html') thay vì route của app */
+  href?: string;
+  /** Đơn vị hiển thị cạnh số lượng (mặc định "câu") */
+  unit?: string;
 };
 
 export type Section = {
@@ -32,11 +36,9 @@ export function countOf(data: any): number {
 }
 
 function DeckRow({ deck }: { deck: Deck }) {
-  return (
-    <Link
-      to={deck.to}
-      className={`sheet-row grid-cols-[2.5rem_1fr_auto] ${deck.featured ? 'sheet-featured' : ''}`}
-    >
+  const className = `sheet-row grid-cols-[2.5rem_1fr_auto] ${deck.featured ? 'sheet-featured' : ''}`;
+  const body = (
+    <>
       <span
         className={`flex h-10 w-10 items-center justify-center rounded-full ${
           deck.featured ? 'text-[color:var(--mark)]' : 'text-[color:var(--muted)]'
@@ -55,8 +57,20 @@ function DeckRow({ deck }: { deck: Deck }) {
       </span>
       <span className="flex items-baseline gap-1 pl-2 text-right">
         <span className="sheet-count text-2xl leading-none">{deck.count}</span>
-        <span className="sheet-muted text-xs">câu</span>
+        <span className="sheet-muted text-xs">{deck.unit ?? 'câu'}</span>
       </span>
+    </>
+  );
+  if (deck.href) {
+    return (
+      <a href={import.meta.env.BASE_URL + deck.href} className={className}>
+        {body}
+      </a>
+    );
+  }
+  return (
+    <Link to={deck.to} className={className}>
+      {body}
     </Link>
   );
 }

@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ITE302c — Sơ đồ tư duy & Từ vựng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1a2e; --paper:#15233c; --paper2:#1b2c4a; --rule:#2a3d60;
+    --mark:#ffd23f; --text:#e9eef7; --muted:#93a2bd;
+    --c1:#7cc4ff; --c2:#ff9f7a; --c3:#9be38c; --c4:#f6a8e0; --c5:#ffd23f; --c6:#a9b4ff; --c7:#6fe0d2;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ink);color:var(--text);font-family:Lexend,system-ui,sans-serif;font-weight:300;line-height:1.55}
+  button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+  .wrap{max-width:1180px;margin:0 auto;padding:20px 16px 120px}
+  .backlink{display:inline-block;margin-bottom:10px;font-size:14px;color:inherit;opacity:.7;text-decoration:none}.backlink:hover{opacity:1;text-decoration:underline}
+  header.top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+  h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(30px,6vw,48px);line-height:1.05;margin:0;letter-spacing:-.01em}
+  h1 small{display:block;font-family:Lexend,sans-serif;font-weight:400;font-size:15px;color:var(--muted);letter-spacing:0;margin-top:8px}
+  .tabs{display:flex;background:var(--paper);border:1px solid var(--rule);border-radius:999px;padding:4px}
+  .tabs button{border:0;background:transparent;padding:9px 16px;border-radius:999px;font-weight:500;font-size:14px;color:var(--muted)}
+  .tabs button[aria-selected=true]{background:var(--mark);color:#2a2100}
+  section[hidden]{display:none}
+  .search{position:relative;margin:0 0 18px}
+  .search input{width:100%;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:12px 44px 12px 42px;color:var(--text);font:inherit;font-size:15px}
+  .search input::placeholder{color:#6f7f9c}
+  .search input::-webkit-search-cancel-button{display:none;-webkit-appearance:none}
+  .search input:focus{outline:none;border-color:var(--mark)}
+  .search .ic{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+  .search .clr{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font-size:20px;width:32px;height:32px;border-radius:50%;display:none}
+  .search.has .clr{display:block}
+  .results{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#13203a;border:1px solid var(--rule);border-radius:14px;max-height:min(60vh,420px);overflow:auto;z-index:15;box-shadow:0 16px 40px rgba(0,0,0,.45);display:none}
+  .search.has .results{display:block}
+  .res{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #22324f;background:transparent;padding:10px 14px;border-left:4px solid var(--bc)}
+  .res:hover,.res:focus{background:var(--paper2)}
+  .res b{font-weight:500}
+  .res span{display:block;font-size:13px;color:var(--mark)}
+  .res small{display:block;font-size:12px;color:var(--muted)}
+  .res mark{background:rgba(255,210,63,.3);color:inherit;border-radius:3px}
+  .nores{padding:14px;color:var(--muted);font-size:14px}
+  .chip.dim{opacity:.25}
+  .chip.hit{border-color:var(--mark);color:var(--mark)}
+  .branch.none{display:none}
+
+  /* ---------- MINDMAP ---------- */
+  .map[hidden]{display:none}
+  .map{position:relative;display:grid;grid-template-columns:1fr minmax(200px,240px) 1fr;gap:26px 54px;align-items:start}
+  .map svg.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+  .col{display:flex;flex-direction:column;gap:22px}
+  .center{position:sticky;top:90px;align-self:start;margin-top:40px;text-align:center;padding:26px 18px;border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 35% 30%,#22365a,var(--paper));border:2px solid var(--mark);box-shadow:0 0 0 8px rgba(255,210,63,.07)}
+  .center b{font-family:Fraunces,serif;font-size:34px;font-weight:700;display:block}
+  .center span{font-size:13px;color:var(--muted)}
+  .branch{position:relative;background:var(--paper);border:1px solid var(--rule);border-radius:18px;padding:14px 16px 16px;border-top:4px solid var(--bc)}
+  .branch h2{margin:0;font-size:17px;font-weight:600;display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+  .branch h2 em{font-style:normal;font-size:12px;font-weight:400;color:var(--muted);white-space:nowrap}
+  .branch .en{font-size:12.5px;color:var(--bc);margin:2px 0 8px;font-weight:500}
+  .branch p.tip{font-size:13px;color:var(--muted);margin:0 0 10px}
+  .branch p.tip strong{color:var(--text);font-weight:500}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{border:1px solid var(--rule);background:var(--paper2);border-radius:10px;padding:5px 10px;font-size:13px;text-align:left}
+  .chip:hover{border-color:var(--bc)}
+  .chip.known::after{content:" ✓";color:var(--c3)}
+
+  /* radial mindmap */
+  .viewbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:-4px 0 12px}
+  .seg{display:flex;background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:3px}
+  .seg button{border:0;background:transparent;border-radius:9px;padding:7px 14px;font-size:13.5px;font-weight:500;color:var(--muted)}
+  .seg button[aria-pressed=true]{background:var(--paper2);color:var(--text);box-shadow:inset 0 -2px 0 var(--mark)}
+  .radial{position:relative;height:min(78vh,760px);min-height:460px;border:1px solid var(--rule);border-radius:22px;overflow:hidden;
+    background:radial-gradient(circle at 50% 50%,#1a2b4b 0,#111d33 55%,#0d1729 100%);touch-action:none;user-select:none;-webkit-user-select:none}
+  .radial::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(147,162,189,.13) 1px,transparent 1.4px);background-size:26px 26px;pointer-events:none}
+  .radial svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+  .radial svg.drag{cursor:grabbing}
+  .radial .cam{transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+  .radial .cam.now{transition:none}
+  .rtools{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;gap:6px;z-index:2}
+  .rtools button{width:38px;height:38px;border-radius:12px;border:1px solid var(--rule);background:rgba(21,35,60,.92);font-size:18px;display:grid;place-items:center}
+  .rhint{position:absolute;left:14px;bottom:12px;right:64px;font-size:12.5px;color:var(--muted);pointer-events:none;z-index:2}
+  .rcrumb{position:absolute;left:14px;top:12px;z-index:2;display:none;align-items:center;gap:8px;background:rgba(21,35,60,.92);border:1px solid var(--rule);border-radius:999px;padding:6px 8px 6px 14px;font-size:13px}
+  .rcrumb.on{display:flex}
+  .rcrumb button{border:0;background:var(--paper2);border-radius:999px;padding:4px 10px;font-size:12.5px}
+  .rlink{fill:none;stroke-width:2.2;stroke-linecap:round;opacity:.65}
+  .rlink.grow{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw .7s ease forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .rnode{cursor:pointer}
+  .rnode .pop{transform-box:fill-box;transform-origin:center;transition:transform .2s}
+  .rnode:hover .pop,.rnode:focus .pop{transform:scale(1.06)}
+  .rnode:focus{outline:none}
+  .rnode:focus-visible .ring{stroke:var(--mark);stroke-width:3}
+  .rbranch{transition:transform .9s cubic-bezier(.34,1.56,.64,1),opacity .4s}
+  .rbranch.faded{opacity:.38}
+  .rbranch .badge{font-size:11px;font-weight:600}
+  .rleaf{transition:transform .6s cubic-bezier(.34,1.4,.64,1),opacity .4s}
+  .rleaf rect{transition:stroke .2s,fill .2s}
+  .rleaf:hover rect,.rleaf:focus rect{fill:#22365a}
+  .rleaf.hit rect{stroke:var(--mark);stroke-width:2;fill:#2c3a2a}
+  .rleaf.dimmed{opacity:.28}
+  .rleaf.focus rect{stroke:var(--mark);stroke-width:3;fill:#3a3418}
+  .rleaf.focus .pop{animation:pulse 1s ease-in-out 3}
+  @keyframes pulse{50%{transform:scale(1.18)}}
+  .rleaf.known text{fill:#9be38c}
+  .rcenter .halo{transform-box:fill-box;transform-origin:center;animation:halo 3.2s ease-in-out infinite}
+  @keyframes halo{0%,100%{transform:scale(1);opacity:.35}50%{transform:scale(1.12);opacity:.1}}
+  .rbranch .orbit{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.rcenter .halo,.rbranch .orbit,.rlink.grow{animation:none;stroke-dashoffset:0}}
+
+  /* detail sheet */
+  .sheet{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);width:min(560px,calc(100% - 24px));background:#13203a;border:1px solid var(--rule);border-left:5px solid var(--bc,var(--mark));border-radius:18px;padding:18px 18px 16px;box-shadow:0 20px 60px rgba(0,0,0,.5);transition:transform .25s ease;z-index:20}
+  .sheet.open{transform:translate(-50%,0)}
+  .sheet .term{font-family:Fraunces,serif;font-size:24px;font-weight:600;display:flex;align-items:center;gap:10px}
+  .sheet .grp{font-size:12px;color:var(--muted);margin-bottom:4px}
+  .sheet .vi{font-size:17px;font-weight:500;color:var(--mark);margin:6px 0}
+  .sheet .note{font-size:14.5px;color:#cfd8e8;margin:0}
+  .sheet .close{position:absolute;top:10px;right:10px;border:0;background:transparent;color:var(--muted);font-size:22px;width:36px;height:36px;border-radius:50%}
+  .speak{border:1px solid var(--rule);background:var(--paper2);border-radius:50%;width:34px;height:34px;display:inline-grid;place-items:center;flex:none}
+  .speak svg{width:17px;height:17px}
+
+  /* ---------- VOCAB ---------- */
+  .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+  .filter{border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--muted)}
+  .filter[aria-pressed=true]{color:var(--ink);background:var(--fc,var(--mark));border-color:transparent;font-weight:500}
+  .modes{display:flex;gap:8px;margin:0 0 18px}
+  .modes button{flex:1;max-width:220px;border:1px solid var(--rule);background:var(--paper);border-radius:12px;padding:10px;font-weight:500;font-size:14px;color:var(--muted)}
+  .modes button[aria-pressed=true]{border-color:var(--mark);color:var(--text);box-shadow:inset 0 -3px 0 var(--mark)}
+  .stage{max-width:620px;margin:0 auto}
+  .progress{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:8px}
+  .bar{height:4px;background:var(--paper);border-radius:4px;margin-bottom:16px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--mark);width:0;transition:width .3s}
+  .card{perspective:1200px;height:300px;cursor:pointer}
+  .card .in{position:relative;width:100%;height:100%;transition:transform .45s;transform-style:preserve-3d}
+  .card.flip .in{transform:rotateY(180deg)}
+  .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;border:1px solid var(--rule);background:var(--paper);padding:26px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-top:5px solid var(--bc)}
+  .face.back{transform:rotateY(180deg);background:#182946}
+  .face .g{position:absolute;top:14px;left:18px;font-size:12px;color:var(--bc)}
+  .face .hint{position:absolute;bottom:14px;font-size:12px;color:var(--muted)}
+  .face .t{font-family:Fraunces,serif;font-size:clamp(26px,6vw,36px);font-weight:600;line-height:1.15}
+  .face .v{font-size:20px;font-weight:500;color:var(--mark);margin-bottom:10px}
+  .face .n{font-size:14.5px;color:#cfd8e8;max-width:460px}
+  .face .speak{position:absolute;top:10px;right:12px}
+  .row{display:flex;gap:10px;margin-top:16px}
+  .row button{flex:1;border-radius:14px;padding:13px;font-weight:600;border:1px solid var(--rule);background:var(--paper)}
+  .row .yes{background:var(--mark);color:#2a2100;border-color:transparent}
+  .q{background:var(--paper);border:1px solid var(--rule);border-radius:22px;padding:22px;border-top:5px solid var(--bc)}
+  .q .ask{font-size:13px;color:var(--muted);margin-bottom:6px}
+  .q .t{font-family:Fraunces,serif;font-size:28px;font-weight:600;display:flex;gap:10px;align-items:center;margin-bottom:16px}
+  .opt{display:block;width:100%;text-align:left;border:1px solid var(--rule);background:var(--paper2);border-radius:14px;padding:12px 14px;margin-bottom:8px;font-size:15px}
+  .opt.ok{border-color:#3ecf72;background:rgba(62,207,114,.12)}
+  .opt.bad{border-color:#ff6b6b;background:rgba(255,107,107,.1)}
+  .fb{font-size:14px;color:#cfd8e8;margin:8px 0 0;min-height:20px}
+  .done{text-align:center;padding:40px 20px;background:var(--paper);border:1px solid var(--rule);border-radius:22px}
+  .done b{font-family:Fraunces,serif;font-size:44px;display:block}
+  .legend{font-size:13px;color:var(--muted);margin:-6px 0 18px}
+
+  @media (max-width:860px){
+    .map{grid-template-columns:1fr;gap:16px}
+    .map svg.links{display:none}
+    .center{position:static;border-radius:22px;aspect-ratio:auto;margin:0;padding:18px;order:-1}
+    .col{gap:16px}
+    .card{height:340px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="backlink" href="../ite302c">← Về trang ITE302c</a>
+  <header class="top">
+    <h1>ITE302c<small>Ethics in IT — sơ đồ tư duy và 264 từ vựng tiếng Anh hay gặp trong đề</small></h1>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="map">Sơ đồ tư duy</button>
+      <button role="tab" aria-selected="false" data-tab="vocab">Ôn từ vựng</button>
+    </div>
+  </header>
+
+  <div class="search" id="search">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" autocomplete="off" placeholder="Tìm thuật ngữ — gõ tiếng Anh hoặc tiếng Việt (vd: bias, quyền riêng tư)" aria-label="Tìm thuật ngữ">
+    <button class="clr" id="qClr" aria-label="Xóa tìm kiếm">×</button>
+    <div class="results" id="results" role="listbox"></div>
+  </div>
+
+  <section id="tab-map">
+    <div class="viewbar">
+      <div class="seg" role="group" aria-label="Kiểu hiển thị">
+        <button aria-pressed="true" data-view="radial">Sơ đồ toả tròn</button>
+        <button aria-pressed="false" data-view="cards">Dạng thẻ</button>
+      </div>
+      <p class="legend" style="margin:0">Bấm thuật ngữ để xem nghĩa, nghe phát âm.</p>
+    </div>
+    <div class="radial" id="radial">
+      <svg id="rsvg" role="img" aria-label="Sơ đồ tư duy ITE302c"><g class="cam" id="rcam"><g id="rlinks"></g><g id="rleaves"></g><g id="rnodes"></g></g></svg>
+      <div class="rcrumb" id="rcrumb"><span id="rcrumbT"></span><button id="rback">Thu nhánh</button></div>
+      <div class="rhint" id="rhint">Bấm vào một nhánh để bung các thuật ngữ. Kéo để di chuyển, cuộn hoặc chụm 2 ngón để phóng to.</div>
+      <div class="rtools">
+        <button id="rzin" aria-label="Phóng to">+</button>
+        <button id="rzout" aria-label="Thu nhỏ">−</button>
+        <button id="rfit" aria-label="Xem toàn bộ"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+    </div>
+    <div class="map" id="map" hidden>
+      <svg class="links" id="links"></svg>
+      <div class="col" id="colL"></div>
+      <div class="center" id="center"><b>ITE302c</b><span>Đạo đức khi làm công nghệ, AI & dữ liệu</span></div>
+      <div class="col" id="colR"></div>
+    </div>
+  </section>
+
+  <section id="tab-vocab" hidden>
+    <div class="modes">
+      <button aria-pressed="true" data-mode="flash">Flashcard</button>
+      <button aria-pressed="false" data-mode="quiz">Trắc nghiệm nghĩa</button>
+    </div>
+    <div class="toolbar" id="filters"></div>
+    <div class="stage" id="stage"></div>
+  </section>
+</div>
+
+<div class="sheet" id="sheet" role="dialog" aria-live="polite">
+  <button class="close" aria-label="Đóng">×</button>
+  <div class="grp" id="sGrp"></div>
+  <div class="term"><span id="sTerm"></span><button class="speak" id="sSpeak" aria-label="Nghe phát âm"></button></div>
+  <div class="vi" id="sVi"></div>
+  <p class="note" id="sNote"></p>
+</div>
+
+<script>
+const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+
+const G = [
+ {id:'ethics', vi:'Lý thuyết đạo đức', en:'Ethical theories', c:'var(--c1)', side:'L',
+  tip:'<strong>Mẹo:</strong> "greatest good" → Utilitarianism; "duty / rules" → Deontology; "treat people as ends" → Kant.',
+  t:[
+   ['Utilitarianism','Thuyết vị lợi','Hành động đúng là hành động mang lại điều tốt lớn nhất cho nhiều người nhất.'],
+   ['Deontology','Đạo đức nghĩa vụ','Đúng/sai dựa trên bổn phận và quy tắc đạo đức, không dựa vào kết quả.'],
+   ['Consequentialism','Thuyết hệ quả','Đánh giá hành động qua kết quả của nó (vị lợi là một dạng).'],
+   ['Virtue ethics','Đạo đức đức hạnh','Chú trọng phẩm chất, tính cách của người hành động (trung thực, can đảm…).'],
+   ['Ethical relativism','Thuyết tương đối đạo đức','Đúng/sai tùy theo văn hóa, xã hội — không có chuẩn chung tuyệt đối.'],
+   ['Categorical imperative','Mệnh lệnh tuyệt đối (Kant)','Hành động sao cho có thể thành luật phổ quát; luôn coi con người là mục đích, không chỉ là phương tiện.'],
+   ['Social contract theory','Thuyết khế ước xã hội','Đạo đức là những thỏa thuận mà mọi người chấp nhận để sống chung.'],
+   ['Beneficence','Làm điều thiện','Thúc đẩy phúc lợi cho con người, động vật, môi trường và xã hội.'],
+   ['Non-maleficence','Không gây hại','Nguyên tắc "do no harm" — trước hết đừng gây hại.'],
+   ['Equity','Công bằng (thực chất)','Bảo đảm công bằng trong khả năng tiếp cận và kết quả, không chỉ đối xử như nhau.'],
+   ['Moral reasoning','Lập luận đạo đức','Dùng lý trí để quyết định đúng/sai; thực tế con người hay bị cảm xúc chi phối.'],
+   ['Ethical framework','Khung đạo đức','Biến nguyên tắc đạo đức thành các bước hành động cụ thể.'],
+   ['Ethical dilemma','Tình huống khó xử về đạo đức','Tình huống mà lựa chọn nào cũng có mặt trái; cần phân tích có hệ thống và hỏi ý kiến các bên.'],
+   ['Normative ethics','Đạo đức chuẩn tắc','Nhánh nghiên cứu "nên làm gì": vị lợi, nghĩa vụ, đức hạnh đều thuộc nhánh này.'],
+   ['Meta-ethics','Siêu đạo đức','Nghiên cứu bản chất của đạo đức: "đúng" và "tốt" nghĩa là gì.'],
+   ['Moral agent','Chủ thể đạo đức','Người có khả năng phân biệt đúng sai và chịu trách nhiệm (con người).'],
+   ['Moral duty','Bổn phận đạo đức','Việc phải làm vì nó đúng, theo đạo đức nghĩa vụ.'],
+   ['Universal law','Luật phổ quát','Quy tắc mà ai cũng nên làm theo — một phần của mệnh lệnh tuyệt đối của Kant.'],
+   ['Means to an end','Phương tiện để đạt mục đích','Kant: không được chỉ coi con người là công cụ để đạt mục đích.'],
+   ['Autonomy','Quyền tự chủ','Quyền của mỗi người được tự quyết định về bản thân và dữ liệu của mình.'],
+   ['Justice','Công lý, công bằng','Phân chia lợi ích và rủi ro một cách công bằng giữa mọi người.'],
+   ['Integrity','Sự chính trực','Hành động trung thực, nhất quán với giá trị đạo đức.'],
+   ['Human dignity','Phẩm giá con người','Mọi người đều có giá trị và cần được tôn trọng.'],
+   ['Well-being','Phúc lợi, sự an lành','Mục tiêu mà nguyên tắc làm điều thiện (beneficence) hướng tới.'],
+   ['Harm','Sự tổn hại','Điều mà nguyên tắc không gây hại (non-maleficence) muốn tránh.'],
+   ['Greatest good','Điều tốt lớn nhất','Cụm từ khóa nhận biết thuyết vị lợi: "greatest good for the greatest number".'],
+   ['Sentient','Có tri giác','Có cảm nhận, ý thức; robot chỉ có thể đòi quyền khi trở thành thực thể có tri giác, điều hiện chưa khả thi.'],
+   ['Robot rights','Quyền của robot','Chưa cấp thiết bằng thiên lệch, quyền riêng tư, minh bạch vì robot chưa có tri giác.'],
+   ['Anthropocentric','Lấy con người làm trung tâm','Quan điểm coi con người là trung tâm khi xét quyền và đạo đức.'],
+   ['Human autonomy','Quyền tự chủ của con người','AI hạn chế nó khi con người mất quyền quyết định (vũ khí tự động) hoặc với nhóm dễ tổn thương.'],
+   ['Vulnerable groups','Nhóm dễ tổn thương','Người già, trẻ em… có thể bị AI tác động khác biệt so với số đông.']
+  ]},
+ {id:'bias', vi:'Thiên lệch & Công bằng', en:'Bias & Fairness', c:'var(--c2)', side:'L',
+  tip:'<strong>Mẹo:</strong> tin máy hơn người → Automation bias; dữ liệu không đại diện → Selection bias.',
+  t:[
+   ['Bias','Thiên lệch, định kiến','Sai lệch có hệ thống khiến kết quả nghiêng về một phía.'],
+   ['Cognitive bias','Thiên lệch nhận thức','Lối tắt của não do bị quá tải thông tin; vd tự lấp chỗ trống bằng kiến thức có sẵn.'],
+   ['Automation bias','Thiên lệch tự động hóa','Tin quyết định của máy/hệ thống tự động hơn quyết định của con người.'],
+   ['Selection bias','Thiên lệch chọn mẫu','Dữ liệu huấn luyện không đại diện cho tổng thể.'],
+   ['Confirmation bias','Thiên lệch xác nhận','Chỉ tìm và tin thông tin khớp với niềm tin sẵn có.'],
+   ['Reinforcement bias','Thiên lệch tự củng cố','Cùng một dữ liệu bị lấy mẫu lặp lại, khiến mô hình nhìn vấn đề quá hẹp.'],
+   ['Implicit bias','Thiên lệch ngầm','Định kiến vô thức mà người ta không nhận ra mình có.'],
+   ['Temporal bias','Thiên lệch thời gian','Dữ liệu cũ hoặc chỉ ở một giai đoạn nên không còn đúng với hiện tại.'],
+   ['Fairness','Tính công bằng','Mô hình không đối xử bất lợi với một nhóm người nào.'],
+   ['Explainability','Khả năng giải thích','Giải thích được vì sao mô hình đưa ra kết quả đó.'],
+   ['Black box model','Mô hình hộp đen','Không nhìn được bên trong; chỉ có thể đổi đầu vào rồi quan sát đầu ra.'],
+   ['Accurate, fair, explainable','Chính xác, công bằng, giải thích được','Ba mục tiêu của một mô hình dự đoán có đạo đức.'],
+   ['False negative','Âm tính giả','Dự đoán âm tính nhưng thực tế là dương tính (bỏ sót).'],
+   ['False positive','Dương tính giả','Dự đoán dương tính nhưng thực tế là âm tính (báo nhầm).'],
+   ['Unknown unknowns','Những điều chưa biết là mình chưa biết','Ở đây chỉ việc không biết mô hình thực sự dựa vào đâu để dự đoán.'],
+   ['Collaborative filtering','Lọc cộng tác','Gợi ý dựa trên người dùng giống mình — dễ khuếch đại thiên lệch (vd app hẹn hò).'],
+   ['Skew','Làm lệch','Nhóm chiếm đa số làm lệch dữ liệu, khiến mô hình tự tin hơn về nhóm đó.'],
+   ['Anchoring bias','Thiên lệch mỏ neo','Quá phụ thuộc vào thông tin đầu tiên nhận được.'],
+   ['Availability bias','Thiên lệch sẵn có','Đánh giá theo những gì dễ nhớ ra nhất, không theo dữ liệu thực.'],
+   ['Complacency bias','Thiên lệch tự mãn','Chủ quan, ít kiểm tra lại vì tin hệ thống luôn đúng.'],
+   ['Recency bias','Thiên lệch gần đây','Quá coi trọng dữ liệu mới nhất, bỏ qua dữ liệu cũ.'],
+   ['Discrimination','Sự phân biệt đối xử','Đối xử bất lợi với một nhóm người — hậu quả của thuật toán thiên lệch.'],
+   ['Representative data','Dữ liệu đại diện','Dữ liệu phản ánh đúng tổng thể; thiếu nó sẽ gây selection bias.'],
+   ['Underrepresented group','Nhóm bị thiếu đại diện','Nhóm có ít dữ liệu nên mô hình dự đoán kém chính xác cho họ.'],
+   ['Diverse training data','Dữ liệu huấn luyện đa dạng','Cùng với bias testing, giúp tăng tính công bằng của thuật toán.'],
+   ['Bias testing','Kiểm thử thiên lệch','Kiểm tra mô hình có đối xử khác nhau giữa các nhóm hay không.'],
+   ['Audit for bias','Rà soát thiên lệch','Việc của kỹ sư AI có đạo đức, cùng với làm sạch dữ liệu.'],
+   ['Interpretability','Khả năng diễn giải','Con người hiểu được cách mô hình hoạt động bên trong; gần nghĩa explainability.'],
+   ['Impartial','Khách quan, không thiên vị','Mô hình khách quan cần có danh sách kiểm thử thiên lệch để điều chỉnh.'],
+   ['Confidence','Độ tự tin (của mô hình)','Nhóm có nhiều dữ liệu thì mô hình tự tin hơn khi dự đoán về nhóm đó.'],
+   ['Perspective','Góc nhìn','Dữ liệu lặp lại khiến mô hình bị giới hạn góc nhìn (reinforcement bias).'],
+   ['Proxy variable','Biến thay thế','Biến tưởng trung lập nhưng gián tiếp phản ánh thuộc tính nhạy cảm (vd mã vùng → chủng tộc).'],
+   ['Groupthink','Tư duy bầy đàn','Hệ quả xã hội của thiên lệch xác nhận, làm ngưng trệ tiến bộ.'],
+   ['Counter-stereotypical example','Ví dụ ngược khuôn mẫu','Tiếp xúc với chúng giúp giảm thiên lệch ngầm.'],
+   ['Equality of false negatives','Cân bằng âm tính giả','Mô hình cân bằng số lỗi bỏ sót giữa các nhóm để giảm thiệt hại.'],
+   ['No correlating data','Không dùng dữ liệu tương quan','Không đưa hai đầu vào tương quan chặt (vd City và State) vào riêng rẽ.'],
+   ['Biased algorithm','Thuật toán thiên lệch','Có thể dẫn tới kết quả bất công, phân biệt đối xử.']
+  ]},
+ {id:'privacy', vi:'Quyền riêng tư & Dữ liệu', en:'Privacy & Data', c:'var(--c3)', side:'L',
+  tip:'<strong>Mẹo:</strong> opt-in = phải đồng ý mới thu; opt-out = mặc định thu, trừ khi từ chối.',
+  t:[
+   ['Privacy by design','Quyền riêng tư ngay từ thiết kế','Tính đến quyền riêng tư từ đầu, không đợi làm xong mới thêm vào.'],
+   ['Informed consent','Đồng ý có hiểu biết','Nói rõ dữ liệu được dùng thế nào và xin phép người dùng.'],
+   ['Opt-in','Chủ động đồng ý','Chỉ thu thập khi người dùng nói rõ là cho phép.'],
+   ['Opt-out','Chủ động từ chối','Mặc định thu thập, trừ khi người dùng nói không.'],
+   ['Anonymization','Ẩn danh hóa','Xóa thông tin định danh; nhưng vẫn có thể bị tái định danh khi ghép với bộ dữ liệu khác.'],
+   ['Re-identification','Tái định danh','Lần ra danh tính thật từ dữ liệu đã ẩn danh.'],
+   ['K-anonymity','K-ẩn danh','Mỗi người không thể phân biệt với ít nhất K người khác trong bộ dữ liệu.'],
+   ['Quasi-identifier','Định danh gián tiếp','Thông tin không trực tiếp nhưng ghép lại có thể nhận ra người (mã bưu chính, ngày sinh…).'],
+   ['Randomized response','Trả lời ngẫu nhiên hóa','Kỹ thuật khảo sát thêm yếu tố ngẫu nhiên để bảo vệ người trả lời.'],
+   ['Plausible deniability','Khả năng chối hợp lý','Người trả lời có thể nói kết quả của mình chỉ là do ngẫu nhiên.'],
+   ['Differential privacy','Quyền riêng tư vi sai','Kết quả học được không đổi dù dữ liệu của một cá nhân có hay không có trong tập dữ liệu.'],
+   ['Data subject','Chủ thể dữ liệu','Người mà dữ liệu nói về; bộ quy tắc đạo đức không áp dụng cho họ.'],
+   ['Data breach','Rò rỉ dữ liệu','Dữ liệu bị lộ; hậu quả: mất lòng tin và bị phạt.'],
+   ['GDPR / PIPEDA','Luật bảo vệ dữ liệu (EU / Canada)','PIPEDA là luật Canada, áp dụng trên toàn quốc.'],
+   ['Open data — FAIR','Dữ liệu mở — FAIR','Findable, Accessible, Interoperable, Reusable: dễ tìm, dễ truy cập, tương thích, tái sử dụng được.'],
+   ['Ambient intelligence','Trí tuệ môi trường xung quanh','Mạng IoT luôn bật, cá nhân hóa trải nghiệm — rủi ro chính là truy cập trái phép.'],
+   ['Ethical integrity of data','Tính toàn vẹn đạo đức của dữ liệu','Người giữ dữ liệu có đáng tin không, và dữ liệu có được thu thập có đạo đức không.'],
+   ['Personal data (PII)','Dữ liệu cá nhân','Thông tin nhận diện được một người: tên, email, số điện thoại…'],
+   ['Sensitive data','Dữ liệu nhạy cảm','Sức khỏe, tôn giáo, tài chính… cần bảo vệ chặt hơn.'],
+   ['Consent','Sự đồng ý','Người dùng cho phép thu thập và sử dụng dữ liệu.'],
+   ['Data minimization','Tối thiểu hóa dữ liệu','Chỉ thu thập đúng lượng dữ liệu cần thiết.'],
+   ['Data retention','Lưu giữ dữ liệu','Giữ dữ liệu bao lâu; không nên giữ lâu hơn mức cần.'],
+   ['Surveillance','Sự giám sát','Theo dõi liên tục; mối lo lớn với ambient intelligence và spyware.'],
+   ['Tracking','Theo dõi (hành vi)','Ghi lại hoạt động của người dùng trên app hay web.'],
+   ['Third party','Bên thứ ba','Đối tác bên ngoài; bán dữ liệu cho họ là vi phạm đạo đức.'],
+   ['Data monetization','Kiếm tiền từ dữ liệu','Biến dữ liệu thành doanh thu — không phải mục tiêu của dùng dữ liệu có đạo đức.'],
+   ['Linkage attack','Tấn công liên kết','Ghép nhiều bộ dữ liệu để tái định danh người trong dữ liệu ẩn danh.'],
+   ['Hash key','Khóa băm','Dùng để mã hóa định danh; không phải lý do chính khiến dữ liệu ẩn danh bị lộ.'],
+   ['Sensitive class','Nhóm thuộc tính nhạy cảm','Cột chứa thông tin nhạy cảm cần bảo vệ trong bộ dữ liệu.'],
+   ['Privacy risk','Rủi ro quyền riêng tư','Quản lý tốt để giữ lòng tin và tuân thủ pháp luật.'],
+   ['Unauthorized access','Truy cập trái phép','Rủi ro phổ biến nhất khi dữ liệu bị giám sát liên tục.'],
+   ['Trustworthy','Đáng tin cậy','Người nắm giữ dữ liệu cần đáng tin — một mặt của tính toàn vẹn dữ liệu.'],
+   ['CCPA','Luật quyền riêng tư người tiêu dùng California','Cho cư dân California quyền yêu cầu doanh nghiệp xóa dữ liệu của mình.'],
+   ['COPPA','Luật bảo vệ quyền riêng tư trẻ em (Mỹ)','Áp dụng cho dữ liệu trẻ em dưới 13 tuổi.'],
+   ['PCI DSS','Tiêu chuẩn bảo mật dữ liệu thẻ thanh toán','Áp dụng cho việc xử lý thông tin thẻ, không phải quyền xóa dữ liệu.'],
+   ['OECD Privacy Guidelines','Hướng dẫn quyền riêng tư của OECD','Bộ nguyên tắc quốc tế về bảo vệ dữ liệu cá nhân.'],
+   ['Homomorphic encryption','Mã hóa đồng cấu','Cho phép tính toán trực tiếp trên dữ liệu đã mã hóa mà không cần giải mã.'],
+   ['Noise','Nhiễu','Differential privacy thêm nhiễu ngẫu nhiên vào dữ liệu để bảo vệ từng cá nhân.'],
+   ['Algorithmic privacy violation','Vi phạm quyền riêng tư do thuật toán','Thuật toán suy ra thông tin riêng từ dữ liệu công khai (vd ảnh Google Street View).'],
+   ['Root cause','Nguyên nhân gốc','Vd lưu dữ liệu không an toàn là nguyên nhân gốc; rò rỉ lên mạng chỉ là hậu quả.'],
+   ['Intention & consent','Mục đích và sự đồng ý','Hai điều cần nói rõ với người dùng khi xin quyền truy cập dữ liệu.']
+  ]},
+ {id:'risk', vi:'Rủi ro & Bảo mật', en:'Risk & Security', c:'var(--c4)', side:'R',
+  tip:'<strong>Mẹo:</strong> 2 việc cơ bản của risk management là Identification + Mitigation. STRIDE/VAST → threat modeling.',
+  t:[
+   ['Risk identification','Nhận diện rủi ro','Bước đầu tiên: tìm ra các rủi ro có thể xảy ra.'],
+   ['Risk mitigation','Giảm thiểu rủi ro','Lên biện pháp hạn chế khả năng xảy ra và tác động của rủi ro.'],
+   ['Business impact assessment (BIA)','Đánh giá tác động kinh doanh','Đánh giá hậu quả khi hoạt động bị gián đoạn để lập kế hoạch phục hồi.'],
+   ['Threat modeling','Mô hình hóa mối đe dọa','Phân tích hệ thống có thể bị tấn công thế nào; STRIDE và VAST là hai phương pháp.'],
+   ['Accountability','Trách nhiệm giải trình','Phân rõ ai chịu trách nhiệm việc gì khi tạo và dùng công nghệ.'],
+   ['Transparency','Tính minh bạch','Công khai cách hệ thống hoạt động, dữ liệu dùng gì; có trong khoảng 85% bộ nguyên tắc.'],
+   ['Liability','Trách nhiệm pháp lý','Luật thường đi sau công nghệ nên cần chủ động xử lý từ trước.'],
+   ['Compliance','Tuân thủ','Làm đúng luật và quy định.'],
+   ['Service-level agreement (SLA)','Thỏa thuận mức dịch vụ','Hợp đồng nêu mục tiêu của hai bên và cách đạt được.'],
+   ['Encryption — SSH / TLS','Mã hóa đường truyền','SSH và TLS mã hóa; FTP và HTTP thì không.'],
+   ['Spyware','Phần mềm gián điệp','Theo dõi hành vi người dùng mà họ không biết.'],
+   ['Ransomware','Mã độc tống tiền','Khóa dữ liệu rồi đòi tiền chuộc.'],
+   ['Trojan horse','Ngựa thành Troy','Mã độc giả dạng phần mềm hợp lệ.'],
+   ['Hacktivism','Tin tặc vì lý tưởng','Tấn công mạng vì mục tiêu thay đổi xã hội/chính trị.'],
+   ['NIST','Viện Tiêu chuẩn & Công nghệ Mỹ','Cung cấp vật liệu tham chiếu chuẩn, tiêu chuẩn và hướng dẫn.'],
+   ['ISO/IEC 42001','Tiêu chuẩn quản trị AI','Tiêu chuẩn quốc tế về hệ thống quản lý AI (ISO 27001 là về an toàn thông tin).'],
+   ['Low likelihood, high impact','Ít khả năng, tác động lớn','Khủng hoảng hiếm xảy ra thường lại có tác động rất lớn.'],
+   ['Risk management','Quản lý rủi ro','Quy trình nhận diện, đánh giá và giảm thiểu rủi ro.'],
+   ['Risk mitigation plan','Kế hoạch giảm thiểu rủi ro','Với AI: cần nâng cao nhận thức người dùng và kiểm thử hệ thống.'],
+   ['Likelihood','Khả năng xảy ra','Một chiều để đánh giá rủi ro, bên cạnh mức độ tác động.'],
+   ['Impact','Mức độ tác động','Hậu quả nếu rủi ro xảy ra.'],
+   ['Disruption','Sự gián đoạn','Hoạt động bị dừng; BIA đánh giá hậu quả của nó.'],
+   ['Recovery strategy','Chiến lược phục hồi','Kế hoạch đưa hoạt động trở lại bình thường sau sự cố.'],
+   ['Threat','Mối đe dọa','Thứ có thể khai thác điểm yếu để gây hại.'],
+   ['Vulnerability','Lỗ hổng','Điểm yếu của hệ thống; kỹ sư AI cần cập nhật các lỗ hổng mới.'],
+   ['Malware','Phần mềm độc hại','Gồm virus, spyware, ransomware, trojan.'],
+   ['Virus','Virus máy tính','Mã độc tự lây lan bằng cách gắn vào file hay chương trình khác.'],
+   ['Security posture','Tình trạng an ninh','Mức độ bảo mật tổng thể của sản phẩm hay tổ chức.'],
+   ['Transport encryption','Mã hóa đường truyền','Bảo vệ dữ liệu khi gửi qua mạng (SSH, TLS).'],
+   ['Regulatory scrutiny','Sự giám sát của cơ quan quản lý','Bộ quy tắc đạo đức không giúp "né" được việc này.'],
+   ['Legal penalty','Hình phạt pháp lý','Hậu quả của vi phạm quyền riêng tư hay luật.'],
+   ['Governance','Quản trị','Cách tổ chức đặt quy tắc, giám sát và chịu trách nhiệm.'],
+   ['Ethical risk','Rủi ro đạo đức','Phân loại các rủi ro đạo đức giúp dễ nhận diện, quản lý và hiểu độ phức tạp của chúng.'],
+   ['RACI','Ma trận phân vai RACI','Responsible (làm), Accountable (chịu trách nhiệm cuối), Consulted (được hỏi ý kiến), Informed (được thông báo).'],
+   ['Responsibility','Trách nhiệm (bổn phận làm việc)','Bổn phận hoàn thành một nhiệm vụ.'],
+   ['Responsibility vs Accountability vs Liability','Phân biệt 3 loại trách nhiệm','Bổn phận làm việc, sở hữu kết quả, và nghĩa vụ pháp lý bồi thường.'],
+   ['Pilot testing','Chạy thử nghiệm','Giảm tác động của vấn đề đạo đức và lộ ra chỗ hổng về trách nhiệm hay khả năng kiểm toán.'],
+   ['Auditability','Khả năng kiểm toán','Có thể kiểm tra, truy vết lại hệ thống đã làm gì và vì sao.'],
+   ['Data governance','Quản trị dữ liệu','Thực hành bảo mật được khuyến nghị cho dataset ML.'],
+   ['Adversarial examples','Mẫu đối kháng','Đầu vào bị chỉnh để đánh lừa mô hình; xe tự lái phải bền vững trước chúng.'],
+   ['Robustness','Tính bền vững','Mô hình vẫn hoạt động đúng khi gặp nhiễu hay tấn công.'],
+   ['Extrajudicial judgment','Phán xét ngoài tòa án','Quyết định hay chấm điểm được đưa ra bên ngoài tòa án (vd thuật toán chấm điểm).']
+  ]},
+ {id:'org', vi:'Đạo đức trong tổ chức', en:'Organizational ethics', c:'var(--c5)', side:'R',
+  tip:'<strong>Mẹo:</strong> chọn phương án minh bạch, có hệ thống, tham vấn stakeholder. "Copy y nguyên", "làm sau" gần như luôn sai.',
+  t:[
+   ['Code of ethics','Bộ quy tắc đạo đức','Đưa ra giá trị và kỳ vọng về hành vi; tạo sự nhất quán và cho bên ngoài thấy cam kết của công ty.'],
+   ['Ethics board','Hội đồng đạo đức','Theo dõi thay đổi trong ngành, xây tài nguyên hỗ trợ quyết định, lưu giữ kiến thức.'],
+   ['Stakeholder','Bên liên quan','Mọi người có tác động tới hoặc chịu tác động từ tổ chức.'],
+   ['Internal / external stakeholder','Bên liên quan nội bộ / bên ngoài','Nội bộ: quản lý, lập trình viên, nhà thiết kế. Bên ngoài: khách hàng, regulators.'],
+   ['Regulator','Cơ quan quản lý','Bên ngoài, giám sát việc tuân thủ luật.'],
+   ['Policy owner','Người phụ trách chính sách','Tập hợp đúng các bên để cùng soạn chính sách đạo đức.'],
+   ['Ethics washing','"Tẩy trắng" đạo đức','Làm bề ngoài để trông có đạo đức nhưng không hành động thực chất.'],
+   ['Change management','Quản lý thay đổi','Giúp chuyển sang văn hóa đạo đức một cách suôn sẻ.'],
+   ['Organizational culture','Văn hóa tổ chức','Dùng dữ liệu có đạo đức giúp tăng lòng tin và trách nhiệm giải trình.'],
+   ['Incentive system','Hệ thống khuyến khích','Tiếp cận có hệ thống kèm khuyến khích giúp tạo văn hóa đạo đức.'],
+   ['Intellectual property (IP)','Sở hữu trí tuệ','Lạm dụng: dùng IP làm "lá chắn" để né yêu cầu minh bạch.'],
+   ['Focus group','Nhóm thảo luận tập trung','Trao đổi sâu với nhóm đối tượng; khảo sát (survey) thì dễ mở rộng hơn nhưng nông hơn.'],
+   ['Best practices','Thực tiễn tốt nhất','Học từ các tổ chức cùng ngành trước khi soạn chính sách.'],
+   ['Compliance check','Kiểm tra tuân thủ','Bước quan trọng để giám sát chính sách đạo đức định kỳ.'],
+   ['Corporate governance','Quản trị doanh nghiệp','Cách tiếp cận có hệ thống kèm khuyến khích dễ tạo văn hóa đạo đức.'],
+   ['Oversight committee','Ủy ban giám sát','Nhóm giám sát việc thực hiện quy tắc, chính sách.'],
+   ['Ethics policy','Chính sách đạo đức','Có internal (cho nhân viên) và external (cho bên ngoài).'],
+   ['Ethics training','Đào tạo đạo đức','Chìa khóa xây dựng văn hóa tổ chức có đạo đức.'],
+   ['Institutional knowledge','Kiến thức tích lũy của tổ chức','Hiểu biết thực tế trong tổ chức; nhân viên tuyến đầu thường nắm nhiều.'],
+   ['Information gathering','Thu thập thông tin','Bước trước khi soạn chính sách, để học best practices.'],
+   ['Clarity','Sự rõ ràng','Bộ quy tắc thiếu rõ ràng sẽ ít được áp dụng.'],
+   ['Awareness','Nhận thức, sự biết đến','Nhân viên không biết bộ quy tắc thì không áp dụng được.'],
+   ['Consistency','Sự nhất quán','Bộ quy tắc giúp thực hành đạo đức đồng đều khắp tổ chức.'],
+   ['Prescriptive','Mang tính quy định chặt','Ngôn ngữ ra lệnh, liệt kê cứng nhắc.'],
+   ['Simple examples','Ví dụ đơn giản','Yếu tố then chốt khi trao đổi chính sách đạo đức với các bên.'],
+   ['Continuous improvement','Cải tiến liên tục','Đánh giá định kỳ, nhận phản hồi, điều chỉnh.'],
+   ['Whistleblower','Người tố giác','Người báo cáo hành vi sai trái trong tổ chức.'],
+   ['Conflict of interest','Xung đột lợi ích','Lợi ích cá nhân ảnh hưởng tới quyết định công việc.'],
+   ['Accountable','Chịu trách nhiệm','Có người cụ thể chịu trách nhiệm khi có sai sót.'],
+   ['Ethical leadership','Lãnh đạo có đạo đức','Làm gương, khuyến khích đối thoại cởi mở, xây dựng văn hóa và lòng tin.'],
+   ['Top-down','Từ trên xuống','Lãnh đạo chủ động làm gương để lan tỏa văn hóa đạo đức.'],
+   ['Cognitive dissonance','Bất hòa nhận thức','Biết đúng nhưng phải làm sai — rủi ro khi tổ chức thiếu văn hóa đạo đức.'],
+   ['"How things are done around here"','"Cách mọi việc được làm ở đây"','Câu mô tả đúng nhất văn hóa tổ chức.'],
+   ['Interdisciplinary collaboration','Hợp tác liên ngành','Đem lại chuyên môn đa dạng cho các thách thức đạo đức.'],
+   ['Fair competition','Cạnh tranh công bằng','Xây dựng lòng tin của người dùng và khuyến khích ý tưởng đa dạng.'],
+   ['Predatory pricing','Định giá hủy diệt','Hạ giá bất thường để loại bỏ đối thủ.'],
+   ['Buy-in','Sự ủng hộ, đồng thuận','Pilot bộ quy tắc giúp tạo nhận thức và sự ủng hộ từ các bên.'],
+   ['Persona','Chân dung khách hàng giả định','Các bước: xác định đối tượng, nghiên cứu, dựng persona, kiểm chứng.'],
+   ['Stakeholder feedback','Phản hồi của các bên liên quan','Kết hợp với theo dõi sự cố và đánh giá kết quả để đo hiệu quả triển khai đạo đức.']
+  ]},
+ {id:'crisis', vi:'Truyền thông khủng hoảng', en:'Crisis communication', c:'var(--c6)', side:'R',
+  tip:'<strong>Mẹo:</strong> đáp án đúng gần như luôn là minh bạch, phản hồi nhanh, cập nhật đều đặn.',
+  t:[
+   ['Crisis communication','Truyền thông khủng hoảng','Chủ yếu quản lý nhận thức của công chúng về khủng hoảng.'],
+   ['Public perception','Nhận thức của công chúng','Điều quan trọng nhất cần quản lý khi có khủng hoảng.'],
+   ['Public trust','Lòng tin của công chúng','Một khi mất thì rất khó lấy lại.'],
+   ['Holding statement','Thông cáo soạn sẵn','Viết trước để dùng ngay khi khủng hoảng xảy ra.'],
+   ['Press release','Thông cáo báo chí','Công cụ của kế hoạch truyền thông với báo chí.'],
+   ['Video briefing','Họp báo/thông tin qua video','Công cụ truyền thông với báo chí.'],
+   ['Transparency & prompt response','Minh bạch và phản hồi kịp thời','Yếu tố then chốt khi có khủng hoảng đạo đức.'],
+   ['Regular updates','Cập nhật thường xuyên','Cách làm việc đúng với báo chí khi có khủng hoảng.'],
+   ['Sentiment analysis','Phân tích cảm xúc','AI tự động đo dư luận để theo dõi phản hồi.'],
+   ['Clear, concise, coherent','Rõ ràng, súc tích, mạch lạc','Cách truyền thông về công nghệ dữ liệu.'],
+   ['Crisis','Khủng hoảng','Sự cố nghiêm trọng ảnh hưởng uy tín hay hoạt động.'],
+   ['Media','Truyền thông, báo chí','Cần cập nhật đều đặn, không né tránh câu hỏi của báo chí.'],
+   ['Media inquiry','Câu hỏi từ báo chí','Không nên lờ đi cho tới khi khủng hoảng qua.'],
+   ['Press conference','Họp báo','Họp báo VR giúp tương tác mà không cần cùng địa điểm.'],
+   ['Spokesperson','Người phát ngôn','Người đại diện tổ chức trả lời báo chí.'],
+   ['Reputation','Danh tiếng, uy tín','Thứ dễ bị tổn hại nhất khi xử lý khủng hoảng kém.'],
+   ['Public backlash','Phản ứng dữ dội từ công chúng','Hậu quả khi bỏ qua đạo đức trong thiết kế AI.'],
+   ['Public opinion','Dư luận','Có thể đo bằng sentiment analysis.'],
+   ['Media communication plan','Kế hoạch truyền thông báo chí','Công cụ: press release, video briefing.'],
+   ['Premature','Quá sớm, vội vàng','Holding statement giúp không phải phát ngôn vội khi chưa đủ thông tin.'],
+   ['Inclusive communication','Truyền thông hòa nhập','Tính đến khác biệt văn hóa và nhu cầu tiếp cận của mọi người.'],
+   ['Accessibility','Khả năng tiếp cận','Thông tin dùng được cho cả người khuyết tật.'],
+   ['Multiple formats','Nhiều định dạng','Truyền đạt rủi ro bằng nhiều dạng để ai cũng tiếp cận được.'],
+   ['Real time','Theo thời gian thực','Cập nhật thông tin ngay khi có, không đợi người ta hỏi.'],
+   ['White paper','Sách trắng (tài liệu chuyên sâu)','Quá chuyên sâu, không phải cách giúp khách hàng dễ hiểu.'],
+   ['Direct engagement','Tương tác trực tiếp','Vai trò của mạng xã hội với người tiêu dùng.']
+  ]},
+ {id:'ai', vi:'Khái niệm AI & ML', en:'AI & Machine Learning', c:'var(--c7)', side:'R',
+  tip:'<strong>Mẹo:</strong> dự đoán con số (doanh thu) → Regression; dự đoán nhãn → Classification.',
+  t:[
+   ['Narrow AI','AI hẹp','Chỉ giỏi một việc cụ thể (nhận diện ảnh, dịch…).'],
+   ['General AI (AGI)','AI tổng quát','Làm được mọi việc trí tuệ như con người.'],
+   ['Superintelligence','Siêu trí tuệ','Vượt xa con người ở mọi lĩnh vực.'],
+   ['Basic vs learning algorithm','Thuật toán cơ bản và thuật toán học','Thuật toán cơ bản: vào → ra. Thuật toán học: dùng kết quả để làm tốt hơn với đầu vào sau.'],
+   ['Pseudocode','Mã giả','Mô tả thuật toán cho con người đọc, không phải cho máy chạy.'],
+   ['Regression','Hồi quy','Dự đoán một giá trị số liên tục.'],
+   ['Classification','Phân loại','Dự đoán một nhãn/lớp.'],
+   ['Clustering','Phân cụm','Gom nhóm dữ liệu không có nhãn.'],
+   ['Dimensionality reduction','Giảm chiều dữ liệu','Giảm số đặc trưng mà vẫn giữ thông tin chính.'],
+   ['Predictive model','Mô hình dự đoán','Có thể làm lộ dữ liệu mà nó được huấn luyện.'],
+   ['Training data','Dữ liệu huấn luyện','Nên báo cho người dùng thiên lệch đã biết và các giá trị bị thiếu.'],
+   ['Probability as belief','Xác suất như niềm tin','AI dùng xác suất làm mô hình niềm tin về khả năng xảy ra, không phải sự chắc chắn.'],
+   ['Asilomar AI Principles','Nguyên tắc AI Asilomar','Bộ nguyên tắc phát triển AI an toàn, có lợi.'],
+   ['Capability caution','Thận trọng về năng lực','Đừng giả định chắc chắn về giới hạn năng lực AI tương lai.'],
+   ['DIKW','Dữ liệu → Thông tin → Tri thức → Minh triết','Data → Information → Knowledge → Wisdom; phân tích xu hướng 5 năm rồi hành động = Knowledge.'],
+   ['Anchor explanations (Alibi)','Giải thích bằng "mỏ neo"','Tìm tập điều kiện mà khi thỏa thì mô hình gần như luôn cho cùng dự đoán.'],
+   ['Strong positive correlation','Tương quan dương mạnh','Hai biến cùng tăng và bám sát một xu hướng.'],
+   ['Algorithm','Thuật toán','Chuỗi bước để giải một bài toán.'],
+   ['Machine learning','Học máy','Máy học quy luật từ dữ liệu thay vì được lập trình từng bước.'],
+   ['Model','Mô hình','Kết quả của quá trình huấn luyện, dùng để dự đoán.'],
+   ['Dataset','Bộ dữ liệu','Tập dữ liệu dùng để huấn luyện hay kiểm thử.'],
+   ['Feature','Đặc trưng','Thuộc tính đầu vào (giới tính, vị trí…).'],
+   ['Label','Nhãn','Giá trị mô hình cần dự đoán (vd doanh thu).'],
+   ['Input / Output','Đầu vào / Đầu ra','Black box: chỉ thấy đầu vào và đầu ra.'],
+   ['Prediction','Dự đoán','Kết quả mô hình đưa ra.'],
+   ['Generalization','Khả năng tổng quát hóa','Mô hình chạy tốt ở bối cảnh mới; train một bối cảnh có thể kém ở bối cảnh khác.'],
+   ['Overfitting','Quá khớp','Mô hình học thuộc dữ liệu huấn luyện, dự đoán kém với dữ liệu mới.'],
+   ['Emerging technology','Công nghệ mới nổi','AI, IoT…; cần cân nhắc đạo đức từ khi khởi tạo tới lúc ngừng dùng.'],
+   ['Decommissioning','Ngừng vận hành','Giai đoạn cuối vòng đời công nghệ, cũng cần tính trước về mặt đạo đức.'],
+   ['IoT (Internet of Things)','Internet vạn vật','Thiết bị kết nối mạng; nền tảng của ambient intelligence.'],
+   ['Extinction event','Sự kiện tuyệt chủng','Góc nhìn bi quan về AI tổng quát.'],
+   ['Scatter plot','Biểu đồ phân tán','Mỗi điểm là một cặp giá trị của hai biến; dùng để xem tương quan.'],
+   ['Correlation','Tương quan','Mức độ hai biến thay đổi cùng nhau (dương/âm, mạnh/yếu).'],
+   ['Data → Information','Dữ liệu → Thông tin','Dữ liệu thô sau khi được xử lý, có ngữ cảnh thì thành thông tin.'],
+   ['Cross-validation','Kiểm định chéo','Chia dữ liệu nhiều lần để đánh giá mô hình ổn định hơn.'],
+   ['Training / Validation / Test set','Tập huấn luyện / kiểm định / kiểm thử','Training để học; validation để tinh chỉnh; test để đánh giá cuối cùng.'],
+   ['Accuracy','Độ chính xác tổng thể','Tỉ lệ dự đoán đúng; vô nghĩa khi dữ liệu mất cân bằng.'],
+   ['Precision','Độ chuẩn xác','Trong các ca dự đoán dương tính, bao nhiêu là đúng.'],
+   ['Recall','Độ phủ, độ nhạy','Bắt được bao nhiêu ca dương tính thật; quan trọng khi bỏ sót rất nguy hiểm (vd cầu sập).'],
+   ['Confusion matrix','Ma trận nhầm lẫn','Bảng đếm TP, FP, TN, FN.'],
+   ['Imbalanced dataset','Dữ liệu mất cân bằng','Một lớp rất hiếm (vd ít cầu sập), khiến accuracy dễ đánh lừa.'],
+   ['Goodhart’s law','Định luật Goodhart','Khi chỉ số thành mục tiêu thì nó hết là chỉ số tốt; mô hình tối ưu một metric mà bỏ quên metric khác.'],
+   ['IEEE 7000 series','Bộ tiêu chuẩn IEEE 7000','Gồm các chủ đề như emulated empathy và machine-readable privacy terms.'],
+   ['Beijing AI Principles','Nguyên tắc AI Bắc Kinh','Chia nhóm rõ: R&D, sử dụng, quản trị.'],
+   ['Montreal Declaration','Tuyên bố Montreal','Về phát triển AI có trách nhiệm.'],
+   ['G20 AI Principles','Nguyên tắc AI của G20','Dựa trên nguyên tắc AI của OECD.'],
+   ['AI as a utility','AI như một tiện ích','Góc nhìn lạc quan về AI tổng quát.'],
+   ['Complex learning function','Hàm học phức tạp','Ta biết đầu vào/đầu ra nhưng không hiểu thuật toán bên trong.']
+  ]}
+];
+
+const ALL = [];
+G.forEach(g => g.t.forEach(([en, vi, note]) => ALL.push({en, vi, note, g})));
+const known = new Set();
+
+/* ---------- speech ---------- */
+function speak(text){
+  try{
+    if(!('speechSynthesis' in window)) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text.replace(/—.*$/,'').replace(/\(.*?\)/g,''));
+    u.lang = 'en-US'; u.rate = .9; speechSynthesis.speak(u);
+  }catch(e){}
+}
+
+/* ---------- mindmap ---------- */
+const colL = document.getElementById('colL'), colR = document.getElementById('colR');
+G.forEach(g => {
+  const el = document.createElement('article');
+  el.className = 'branch'; el.style.setProperty('--bc', g.c); el.dataset.id = g.id;
+  el.innerHTML = `<h2>${g.vi}<em>${g.t.length} thuật ngữ</em></h2><div class="en">${g.en}</div><p class="tip">${g.tip}</p><div class="chips"></div>`;
+  const chips = el.querySelector('.chips');
+  g.t.forEach((t, i) => {
+    const b = document.createElement('button');
+    b.className = 'chip'; b.textContent = t[0];
+    b.onclick = () => openSheet(ALL.find(x => x.en === t[0] && x.g === g), b);
+    chips.appendChild(b);
+  });
+  (g.side === 'L' ? colL : colR).appendChild(el);
+});
+
+const sheet = document.getElementById('sheet');
+let current = null;
+function openSheet(item){
+  current = item;
+  sheet.style.setProperty('--bc', item.g.c);
+  document.getElementById('sGrp').textContent = item.g.vi + ' · ' + item.g.en;
+  document.getElementById('sTerm').textContent = item.en;
+  document.getElementById('sVi').textContent = item.vi;
+  document.getElementById('sNote').textContent = item.note;
+  sheet.classList.add('open');
+}
+document.getElementById('sSpeak').innerHTML = SPK;
+document.getElementById('sSpeak').onclick = () => current && speak(current.en);
+sheet.querySelector('.close').onclick = () => sheet.classList.remove('open');
+document.addEventListener('keydown', e => { if(e.key === 'Escape') sheet.classList.remove('open'); });
+
+function drawLinks(){
+  const svg = document.getElementById('links'), map = document.getElementById('map');
+  if(getComputedStyle(svg).display === 'none'){ svg.innerHTML=''; return; }
+  const mr = map.getBoundingClientRect(), cr = document.getElementById('center').getBoundingClientRect();
+  const cx = cr.left + cr.width/2 - mr.left, cy = cr.top + cr.height/2 - mr.top;
+  let html = '';
+  document.querySelectorAll('.branch:not(.none)').forEach(b => {
+    const r = b.getBoundingClientRect(), left = r.left - mr.left < cx;
+    const bx = left ? r.right - mr.left : r.left - mr.left, by = r.top - mr.top + 28;
+    const sx = left ? cx - cr.width/2 : cx + cr.width/2;
+    const mx = (sx + bx)/2;
+    html += `<path d="M${sx},${cy} C${mx},${cy} ${mx},${by} ${bx},${by}" fill="none" stroke="${getComputedStyle(b).getPropertyValue('--bc')}" stroke-width="2" stroke-opacity=".55"/>`;
+    html += `<circle cx="${bx}" cy="${by}" r="4" fill="${getComputedStyle(b).getPropertyValue('--bc')}"/>`;
+  });
+  svg.innerHTML = html;
+}
+window.addEventListener('resize', drawLinks);
+window.addEventListener('scroll', () => requestAnimationFrame(drawLinks), {passive:true});
+document.fonts && document.fonts.ready.then(drawLinks);
+setTimeout(drawLinks, 300);
+
+/* ---------- tabs ---------- */
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-selected', x === b));
+  document.getElementById('tab-map').hidden = b.dataset.tab !== 'map';
+  document.getElementById('tab-vocab').hidden = b.dataset.tab !== 'vocab';
+  sheet.classList.remove('open');
+  if(b.dataset.tab === 'map'){ setTimeout(drawLinks, 30); setTimeout(() => applyCam(true), 30); } else startDeck();
+});
+
+/* ---------- vocab ---------- */
+let filter = 'all', mode = 'flash', deck = [], idx = 0, score = 0, answered = false;
+const fbox = document.getElementById('filters');
+function renderFilters(){
+  fbox.innerHTML = '';
+  [{id:'all', vi:'Tất cả', c:'var(--mark)'}].concat(G).forEach(g => {
+    const b = document.createElement('button');
+    b.className = 'filter'; b.style.setProperty('--fc', g.c);
+    b.textContent = g.vi + (g.t ? ` (${g.t.length})` : ` (${ALL.length})`);
+    b.setAttribute('aria-pressed', filter === g.id);
+    b.onclick = () => { filter = g.id; renderFilters(); startDeck(); };
+    fbox.appendChild(b);
+  });
+}
+document.querySelectorAll('.modes button').forEach(b => b.onclick = () => {
+  mode = b.dataset.mode;
+  document.querySelectorAll('.modes button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  startDeck();
+});
+const shuffle = a => { a = a.slice(); for(let i = a.length-1; i > 0; i--){ const j = Math.floor(Math.random()*(i+1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function pool(){ return filter === 'all' ? ALL : ALL.filter(x => x.g.id === filter); }
+function startDeck(){
+  let p = pool();
+  if(mode === 'flash'){ const rest = p.filter(x => !known.has(x)); deck = shuffle(rest.length ? rest : p); }
+  else deck = shuffle(p).slice(0, Math.min(15, p.length));
+  idx = 0; score = 0; render();
+}
+const stage = document.getElementById('stage');
+function head(){
+  const pct = deck.length ? (idx / deck.length) * 100 : 0;
+  const right = mode === 'flash' ? `Đã nhớ: ${known.size}/${ALL.length}` : `Đúng: ${score}`;
+  return `<div class="progress"><span>Thẻ ${Math.min(idx+1, deck.length)} / ${deck.length}</span><span>${right}</span></div><div class="bar"><i style="width:${pct}%"></i></div>`;
+}
+function render(){
+  if(idx >= deck.length){
+    stage.innerHTML = mode === 'flash'
+      ? `<div class="done"><b>${known.size}/${ALL.length}</b><p>thuật ngữ đã nhớ. Bấm để ôn tiếp những từ chưa nhớ.</p><div class="row"><button class="yes" id="again">Ôn tiếp</button></div></div>`
+      : `<div class="done"><b>${score}/${deck.length}</b><p>câu đúng. Làm lượt mới để gặp các từ khác.</p><div class="row"><button class="yes" id="again">Làm lượt mới</button></div></div>`;
+    document.getElementById('again').onclick = startDeck; return;
+  }
+  const it = deck[idx];
+  if(mode === 'flash'){
+    stage.innerHTML = head() + `
+      <div class="card" id="card" tabindex="0" role="button" aria-label="Lật thẻ" style="--bc:${it.g.c}"><div class="in">
+        <div class="face"><span class="g">${it.g.vi}</span><button class="speak" data-say aria-label="Nghe phát âm">${SPK}</button><div class="t">${it.en}</div><span class="hint">Bấm để lật thẻ</span></div>
+        <div class="face back"><span class="g">${it.en}</span><div class="v">${it.vi}</div><div class="n">${it.note}</div></div>
+      </div></div>
+      <div class="row"><button id="no">Chưa nhớ</button><button class="yes" id="yes">Đã nhớ</button></div>`;
+    const card = document.getElementById('card');
+    const flip = () => card.classList.toggle('flip');
+    card.onclick = e => { if(e.target.closest('[data-say]')) return; flip(); };
+    card.onkeydown = e => { if(e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); flip(); } };
+    stage.querySelector('[data-say]').onclick = e => { e.stopPropagation(); speak(it.en); };
+    document.getElementById('yes').onclick = () => { known.add(it); idx++; render(); };
+    document.getElementById('no').onclick = () => { known.delete(it); deck.push(it); idx++; render(); };
+  } else {
+    const others = shuffle(ALL.filter(x => x !== it && x.vi !== it.vi)).slice(0, 3);
+    const opts = shuffle([it, ...others]);
+    answered = false;
+    stage.innerHTML = head() + `
+      <div class="q" style="--bc:${it.g.c}">
+        <div class="ask">Nghĩa tiếng Việt của thuật ngữ này là gì?</div>
+        <div class="t">${it.en}<button class="speak" data-say aria-label="Nghe phát âm">${SPK}</button></div>
+        ${opts.map((o, i) => `<button class="opt" data-i="${i}">${o.vi}</button>`).join('')}
+        <p class="fb" id="fb"></p>
+      </div>
+      <div class="row"><button class="yes" id="next" disabled style="opacity:.4">Câu tiếp</button></div>`;
+    stage.querySelector('[data-say]').onclick = () => speak(it.en);
+    stage.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+      if(answered) return; answered = true;
+      const pick = opts[+b.dataset.i];
+      stage.querySelectorAll('.opt').forEach(x => { if(opts[+x.dataset.i] === it) x.classList.add('ok'); });
+      if(pick === it){ score++; document.getElementById('fb').textContent = 'Chính xác. ' + it.note; }
+      else { b.classList.add('bad'); document.getElementById('fb').textContent = `Chưa đúng — "${it.en}" nghĩa là "${it.vi}". ${it.note}`; }
+      const n = document.getElementById('next'); n.disabled = false; n.style.opacity = 1; n.focus();
+    });
+    document.getElementById('next').onclick = () => { idx++; render(); };
+  }
+}
+renderFilters();
+
+/* ---------- radial mindmap ---------- */
+const NS = 'http://www.w3.org/2000/svg';
+const rsvg = document.getElementById('rsvg'), rcam = document.getElementById('rcam');
+const rL = document.getElementById('rlinks'), rLeaf = document.getElementById('rleaves'), rN = document.getElementById('rnodes');
+const cssVar = v => getComputedStyle(document.documentElement).getPropertyValue(v.replace(/^var\((.*)\)$/, '$1')).trim();
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cam = {x: 0, y: 0, k: 1};
+let openG = null, view = 'radial';
+const R0 = 250;
+const mk = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for(const a in attrs) e.setAttribute(a, attrs[a]); if(parent) parent.appendChild(e); return e; };
+const ctx = document.createElement('canvas').getContext('2d');
+const textW = (t, size = 13) => { ctx.font = `400 ${size}px Lexend, system-ui, sans-serif`; return ctx.measureText(t).width; };
+G.forEach((g, i) => { g.ang = -Math.PI / 2 + i * 2 * Math.PI / G.length; g.bx = Math.cos(g.ang) * R0; g.by = Math.sin(g.ang) * R0; g.col = cssVar(g.c); });
+
+function applyCam(instant){
+  rcam.classList.toggle('now', !!instant || RM);
+  const W = rsvg.clientWidth, H = rsvg.clientHeight;
+  rcam.style.transform = `translate(${W / 2 + cam.x}px, ${H / 2 + cam.y}px) scale(${cam.k})`;
+}
+function fitBox(minX, minY, maxX, maxY, pad = 40){
+  const W = rsvg.clientWidth, H = rsvg.clientHeight;
+  const k = Math.min(W / (maxX - minX + pad * 2), H / (maxY - minY + pad * 2), 1.5);
+  cam.k = k; cam.x = -((minX + maxX) / 2) * k; cam.y = -((minY + maxY) / 2) * k;
+  applyCam();
+}
+function fitAll(){ fitBox(-R0 - 80, -R0 - 80, R0 + 80, R0 + 80, 20); }
+
+function wrap2(t){
+  const w = t.split(' '); if(w.length < 3) return [t];
+  let best = 1, diff = 1e9;
+  for(let i = 1; i < w.length; i++){ const d = Math.abs(w.slice(0, i).join(' ').length - w.slice(i).join(' ').length); if(d < diff){ diff = d; best = i; } }
+  return [w.slice(0, best).join(' '), w.slice(best).join(' ')];
+}
+function curve(x1, y1, x2, y2, bend = .18){
+  const mx = (x1 + x2) / 2, my = (y1 + y2) / 2, dx = x2 - x1, dy = y2 - y1;
+  return `M${x1},${y1} Q${mx - dy * bend},${my + dx * bend} ${x2},${y2}`;
+}
+/* --- đường nối dạng cành: thon dần, uốn mềm, đung đưa nhẹ --- */
+let LINKS = [];
+const ease = t => 1 - Math.pow(1 - t, 3);
+function addLink(o){
+  o.el = mk('path', {class: 'rib' + (o.leaf ? ' leafln' : ''), fill: o.col, opacity: o.op}, rL);
+  o.born = performance.now() + (o.delay || 0) * 1000; o.ph = o.ph ?? Math.random() * 6.28;
+  LINKS.push(o);
+}
+function clearLeafLinks(){ LINKS = LINKS.filter(o => { if(o.leaf){ o.el.remove(); return false; } return true; }); }
+function bz(a, b, c, d, t){ const u = 1 - t; return [u*u*u*a[0] + 3*u*u*t*b[0] + 3*u*t*t*c[0] + t*t*t*d[0], u*u*u*a[1] + 3*u*u*t*b[1] + 3*u*t*t*c[1] + t*t*t*d[1]]; }
+function ribbon(o, now){
+  const g = RM ? 1 : ease(Math.min(1, Math.max(0, (now - o.born) / 700)));
+  if(g <= 0) return '';
+  const sw = RM ? 0 : Math.sin(now / 1600 + o.ph);
+  const [p0, c1, c2, p3] = o.ctrl(sw), N = o.leaf ? 16 : 26;
+  const L = [], R = [];
+  for(let i = 0; i <= N; i++){
+    const t = (i / N) * g, p = bz(p0, c1, c2, p3, t), q = bz(p0, c1, c2, p3, Math.min(1, t + .01));
+    let dx = q[0] - p[0], dy = q[1] - p[1]; const l = Math.hypot(dx, dy) || 1; dx /= l; dy /= l;
+    const w = (o.w0 + (o.w1 - o.w0) * (i / N)) / 2;
+    L.push([p[0] - dy * w, p[1] + dx * w]); R.push([p[0] + dy * w, p[1] - dx * w]);
+  }
+  const f = v => v[0].toFixed(1) + ',' + v[1].toFixed(1);
+  return 'M' + L.map(f).join('L') + 'L' + R.reverse().map(f).join('L') + 'Z';
+}
+function frame(now){
+  if(view === 'radial' && !document.hidden && !document.getElementById('tab-map').hidden)
+    for(const o of LINKS) o.el.setAttribute('d', ribbon(o, now));
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+function buildRadial(){
+  rN.innerHTML = ''; rL.innerHTML = ''; LINKS = [];
+  // center
+  const c = mk('g', {class: 'rcenter'}, rN);
+  mk('circle', {r: 96, fill: 'none', stroke: cssVar('--mark'), 'stroke-width': 2, class: 'halo'}, c);
+  mk('circle', {r: 82, fill: '#1c2f52', stroke: cssVar('--mark'), 'stroke-width': 2.5}, c);
+  const t1 = mk('text', {y: -4, 'text-anchor': 'middle', fill: cssVar('--text'), 'font-family': 'Fraunces, Georgia, serif', 'font-size': 30, 'font-weight': 700}, c); t1.textContent = 'ITE302c';
+  const t2 = mk('text', {y: 22, 'text-anchor': 'middle', fill: cssVar('--muted'), 'font-size': 12}, c); t2.textContent = 'Ethics in IT';
+  // branches
+  G.forEach((g, i) => {
+    const len = Math.hypot(g.bx, g.by), dx = g.bx / len, dy = g.by / len, nx = -dy, ny = dx, bend = (i % 2 ? 1 : -1) * len * .16;
+    addLink({col: g.col, op: .8, w0: 9, w1: 3, delay: .12 + i * .07, ctrl: sw => [
+      [dx * 70, dy * 70],
+      [dx * len * .42 + nx * (bend + sw * 12), dy * len * .42 + ny * (bend + sw * 12)],
+      [dx * len * .72 + nx * (bend * .55 - sw * 9), dy * len * .72 + ny * (bend * .55 - sw * 9)],
+      [g.bx - dx * 56, g.by - dy * 56]]});
+    const n = mk('g', {class: 'rnode rbranch', tabindex: 0, role: 'button', 'aria-label': `${g.vi}, ${g.t.length} thuật ngữ`, 'data-id': g.id}, rN);
+    n.style.transform = RM ? `translate(${g.bx}px,${g.by}px)` : 'translate(0px,0px)';
+    if(!RM){ n.style.transitionDelay = (.1 + i * .07) + 's'; requestAnimationFrame(() => requestAnimationFrame(() => { n.style.transform = `translate(${g.bx}px,${g.by}px)`; })); }
+    const pop = mk('g', {class: 'pop'}, n);
+    mk('circle', {r: 70, fill: 'none', stroke: g.col, 'stroke-width': 1.5, 'stroke-dasharray': '3 9', opacity: .6, class: 'orbit'}, pop);
+    mk('circle', {r: 60, fill: '#162745', stroke: g.col, 'stroke-width': 3, class: 'ring'}, pop);
+    const lines = wrap2(g.vi);
+    lines.forEach((l, j) => { const tx = mk('text', {y: (j - (lines.length - 1) / 2) * 17 - 4, 'text-anchor': 'middle', fill: cssVar('--text'), 'font-size': 14, 'font-weight': 600}, pop); tx.textContent = l; });
+    const by = (lines.length - 1) * 8.5 + 16;
+    mk('rect', {x: -24, y: by, width: 48, height: 20, rx: 10, fill: g.col}, pop);
+    const bt = mk('text', {y: by + 14, 'text-anchor': 'middle', fill: '#0f1a2e', class: 'badge'}, pop); bt.textContent = g.t.length;
+    n.addEventListener('click', e => { e.stopPropagation(); if(moved) return; toggleBranch(g); });
+    n.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggleBranch(g); } });
+    g.node = n;
+  });
+  fitAll(); applyCam(true);
+}
+
+function layoutLeaves(g){
+  const items = ALL.filter(x => x.g === g).sort((a, b) => a.en.localeCompare(b.en, 'en', {sensitivity: 'base'}));
+  items.forEach(it => it.w = textW(it.en) + 28);
+  const narrow = rsvg.clientWidth < 700;
+  const ux = Math.cos(g.ang), uy = Math.sin(g.ang);
+  const side = Math.abs(ux) > 0.35;              // trái / phải → xếp cột; trên / dưới → xếp hàng ngang
+  const ROW = 40, COLGAP = 26, OFF = 110;
+  const perCol = side ? (narrow ? 17 : 11) : (narrow ? 12 : 8);
+  const cols = [];
+  for(let k = 0; k < items.length; k += perCol) cols.push(items.slice(k, k + perCol));
+  const widths = cols.map(c => Math.max(...c.map(it => it.w)));
+  const blockW = widths.reduce((a, b) => a + b, 0) + COLGAP * (cols.length - 1);
+  const maxRows = Math.max(...cols.map(c => c.length)), blockH = maxRows * ROW;
+  let x0, y0;
+  if(side){
+    x0 = ux > 0 ? g.bx + OFF : g.bx - OFF - blockW;
+    y0 = g.by - blockH / 2;
+  } else {
+    x0 = g.bx - blockW / 2;
+    y0 = uy > 0 ? g.by + OFF : g.by - OFF - blockH;
+  }
+  let cx = x0;
+  const order = cols.map((c, k) => k);
+  order.forEach(k => {
+    const col = cols[k], w = widths[k];
+    const yStart = y0 + (blockH - col.length * ROW) / 2;
+    col.forEach((it, r) => {
+      it.lx = cx + w / 2; it.ly = yStart + r * ROW + ROW / 2;
+      // điểm nối: mép gần nhánh của viên thuốc
+      if(side) { it.ax = ux > 0 ? it.lx - it.w / 2 : it.lx + it.w / 2; it.ay = it.ly; }
+      else { it.ax = it.lx; it.ay = uy > 0 ? it.ly - 15 : it.ly + 15; }
+    });
+    cx += w + COLGAP;
+  });
+  return items;
+}
+function toggleBranch(g, opts = {}){
+  if(openG === g && !opts.keep){ collapse(); return; }
+  rLeaf.innerHTML = ''; clearLeafLinks();
+  openG = g;
+  G.forEach(o => o.node.classList.toggle('faded', o !== g));
+  const items = layoutLeaves(g);
+  let minX = g.bx - 70, maxX = g.bx + 70, minY = g.by - 70, maxY = g.by + 70;
+  items.forEach((it, i) => {
+    const sideL = Math.abs(Math.cos(g.ang)) > 0.35;
+    const va = Math.atan2(it.ay - g.by, it.ax - g.bx);
+    const sx = g.bx + Math.cos(va) * 62, sy = g.by + Math.sin(va) * 62;
+    addLink({leaf: true, col: g.col, op: .5, w0: 3.2, w1: 1, delay: i * .018, ctrl: sw => sideL ? [
+      [sx, sy],
+      [sx + (it.ax - sx) * .5, sy + sw * 5],
+      [sx + (it.ax - sx) * .45, it.ay - sw * 4],
+      [it.ax, it.ay]] : [
+      [sx, sy],
+      [sx + sw * 5, sy + (it.ay - sy) * .5],
+      [it.ax - sw * 4, sy + (it.ay - sy) * .45],
+      [it.ax, it.ay]]});
+    const n = mk('g', {class: 'rnode rleaf' + (known.has(it) ? ' known' : ''), tabindex: 0, role: 'button', 'aria-label': `${it.en} — ${it.vi}`}, rLeaf);
+    n.style.transform = RM ? `translate(${it.lx}px,${it.ly}px)` : `translate(${g.bx}px,${g.by}px)`;
+    n.style.opacity = RM ? 1 : 0;
+    if(!RM){ n.style.transitionDelay = (i * .018) + 's'; requestAnimationFrame(() => requestAnimationFrame(() => { n.style.transform = `translate(${it.lx}px,${it.ly}px)`; n.style.opacity = 1; })); }
+    const pop = mk('g', {class: 'pop'}, n);
+    mk('rect', {x: -it.w / 2, y: -15, width: it.w, height: 30, rx: 15, fill: '#182946', stroke: g.col, 'stroke-width': 1.3}, pop);
+    const tx = mk('text', {y: 5, 'text-anchor': 'middle', fill: cssVar('--text'), 'font-size': 13}, pop); tx.textContent = it.en;
+    n.addEventListener('click', e => { e.stopPropagation(); if(moved) return; openSheet(it); });
+    n.addEventListener('keydown', e => { if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openSheet(it); } });
+    it.leaf = n;
+    minX = Math.min(minX, it.lx - it.w / 2); maxX = Math.max(maxX, it.lx + it.w / 2); minY = Math.min(minY, it.ly - 15); maxY = Math.max(maxY, it.ly + 15);
+  });
+  document.getElementById('rcrumbT').textContent = `${g.vi} · ${items.length} thuật ngữ`;
+  document.getElementById('rcrumb').classList.add('on');
+  document.getElementById('rhint').textContent = 'Thuật ngữ xếp theo A–Z: đọc từ trên xuống, cột trái sang cột phải. Bấm để xem nghĩa; bấm "Thu nhánh" để quay về.';
+  if(!opts.noFit) fitBox(minX, minY, maxX, maxY, 30);
+  highlightRadial();
+}
+function focusLeaf(it){
+  if(view !== 'radial') return;
+  if(openG !== it.g) toggleBranch(it.g, {noFit: true});
+  ALL.forEach(x => x.leaf && x.leaf.classList.remove('focus'));
+  const k = Math.max(cam.k, rsvg.clientWidth < 700 ? 1.35 : 1.2);
+  const H = rsvg.clientHeight;
+  cam.k = k; cam.x = -it.lx * k; cam.y = -it.ly * k - H * (rsvg.clientWidth < 700 ? 0.3 : 0.18); applyCam();
+  setTimeout(() => { if(it.leaf){ it.leaf.classList.remove('focus'); void it.leaf.getBBox(); it.leaf.classList.add('focus'); } }, RM ? 0 : 450);
+}
+function collapse(){
+  openG = null; rLeaf.innerHTML = ''; clearLeafLinks();
+  G.forEach(o => o.node.classList.remove('faded'));
+  document.getElementById('rcrumb').classList.remove('on');
+  document.getElementById('rhint').textContent = 'Bấm vào một nhánh để bung các thuật ngữ. Kéo để di chuyển, cuộn hoặc chụm 2 ngón để phóng to.';
+  fitAll();
+}
+document.getElementById('rback').onclick = collapse;
+document.getElementById('rfit').onclick = () => { if(openG) toggleBranch(openG, {keep: true}); else fitAll(); };
+const zoom = (f, px, py) => {
+  const W = rsvg.clientWidth, H = rsvg.clientHeight;
+  px = px ?? W / 2; py = py ?? H / 2;
+  const nk = Math.max(.25, Math.min(3, cam.k * f)), r = nk / cam.k;
+  cam.x = (cam.x + W / 2 - px) * r + px - W / 2; cam.y = (cam.y + H / 2 - py) * r + py - H / 2; cam.k = nk;
+};
+document.getElementById('rzin').onclick = () => { zoom(1.25); applyCam(); };
+document.getElementById('rzout').onclick = () => { zoom(.8); applyCam(); };
+rsvg.addEventListener('wheel', e => { e.preventDefault(); const r = rsvg.getBoundingClientRect(); zoom(e.deltaY < 0 ? 1.12 : .89, e.clientX - r.left, e.clientY - r.top); applyCam(true); }, {passive: false});
+const ptrs = new Map(); let moved = false, start = null, pinch = null;
+rsvg.addEventListener('pointerdown', e => {
+  ptrs.set(e.pointerId, {x: e.clientX, y: e.clientY}); moved = false;
+  if(ptrs.size === 1) start = {x: e.clientX, y: e.clientY, cx: cam.x, cy: cam.y};
+  if(ptrs.size === 2){ const [a, b] = [...ptrs.values()]; pinch = {d: Math.hypot(a.x - b.x, a.y - b.y), k: cam.k}; }
+});
+rsvg.addEventListener('pointermove', e => {
+  if(!ptrs.has(e.pointerId)) return;
+  ptrs.set(e.pointerId, {x: e.clientX, y: e.clientY});
+  if(ptrs.size === 2 && pinch){
+    const [a, b] = [...ptrs.values()], r = rsvg.getBoundingClientRect();
+    const f = (Math.hypot(a.x - b.x, a.y - b.y) / pinch.d) * pinch.k / cam.k;
+    zoom(f, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top); applyCam(true); moved = true; return;
+  }
+  if(start){
+    const dx = e.clientX - start.x, dy = e.clientY - start.y;
+    if(Math.hypot(dx, dy) > 6){ moved = true; rsvg.classList.add('drag'); if(!rsvg.hasPointerCapture(e.pointerId)) rsvg.setPointerCapture(e.pointerId); }
+    if(moved){ cam.x = start.cx + dx; cam.y = start.cy + dy; applyCam(true); }
+  }
+});
+const endPtr = e => { ptrs.delete(e.pointerId); if(ptrs.size < 2) pinch = null; if(!ptrs.size){ start = null; rsvg.classList.remove('drag'); setTimeout(() => moved = false, 0); } };
+rsvg.addEventListener('pointerup', endPtr); rsvg.addEventListener('pointercancel', endPtr);
+rsvg.addEventListener('click', () => { if(!moved && openG) collapse(); });
+window.addEventListener('resize', () => applyCam(true));
+
+function highlightRadial(){
+  const q = typeof norm === 'function' ? norm((document.getElementById('q') || {}).value || '') .trim() : '';
+  ALL.forEach(it => { if(!it.leaf) return; const on = q && it.key && it.key.includes(q); it.leaf.classList.toggle('hit', !!on); it.leaf.classList.toggle('dimmed', !!q && !on); });
+}
+
+document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
+  view = b.dataset.view;
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.getElementById('radial').hidden = view !== 'radial';
+  document.getElementById('map').hidden = view !== 'cards';
+  if(view === 'cards') setTimeout(drawLinks, 30); else applyCam(true);
+});
+const origOpen = openSheet;
+openSheet = function(item){ origOpen(item); if(item.leaf) return; };
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(buildRadial);
+
+/* ---------- search ---------- */
+const norm = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+ALL.forEach(x => x.key = norm(x.en + ' | ' + x.vi + ' | ' + x.note));
+const qEl = document.getElementById('q'), sBox = document.getElementById('search'), rBox = document.getElementById('results');
+const esc = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function hl(text, q){
+  const n = norm(text), i = n.indexOf(q);
+  if(i < 0 || !q) return esc(text);
+  return esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + q.length)) + '</mark>' + esc(text.slice(i + q.length));
+}
+function runSearch(){
+  const q = norm(qEl.value.trim());
+  sBox.classList.toggle('has', !!q);
+  const chips = document.querySelectorAll('.chip');
+  if(!q){
+    chips.forEach(c => c.classList.remove('dim', 'hit'));
+    document.querySelectorAll('.branch').forEach(b => b.classList.remove('none'));
+    rBox.innerHTML = ''; setTimeout(drawLinks, 20); highlightRadial(); return;
+  }
+  const hits = ALL.filter(x => x.key.includes(q));
+  hits.sort((a, b) => (norm(a.en).startsWith(q) ? 0 : norm(a.en).includes(q) ? 1 : norm(a.vi).includes(q) ? 2 : 3) - (norm(b.en).startsWith(q) ? 0 : norm(b.en).includes(q) ? 1 : norm(b.vi).includes(q) ? 2 : 3));
+  rBox.innerHTML = hits.length
+    ? hits.map((x, i) => `<button class="res" role="option" data-i="${ALL.indexOf(x)}" style="--bc:${x.g.c}"><b>${hl(x.en, q)}</b><span>${hl(x.vi, q)}</span><small>${x.g.vi}</small></button>`).join('')
+    : '<div class="nores">Không tìm thấy thuật ngữ nào. Thử gõ từ khác hoặc gõ không dấu.</div>';
+  rBox.querySelectorAll('.res').forEach(b => b.onclick = () => { const it = ALL[+b.dataset.i]; focusLeaf(it); openSheet(it); sBox.classList.remove('has'); qEl.blur(); });
+  const hitSet = new Set(hits);
+  document.querySelectorAll('.branch').forEach(br => {
+    let any = false;
+    br.querySelectorAll('.chip').forEach(c => {
+      const it = ALL.find(x => x.en === c.textContent && x.g.id === br.dataset.id);
+      const on = hitSet.has(it); any = any || on;
+      c.classList.toggle('hit', on); c.classList.toggle('dim', !on);
+    });
+    br.classList.toggle('none', !any);
+  });
+  setTimeout(drawLinks, 20);
+  if(view === 'radial' && hits.length){
+    const cnt = {}; hits.forEach(h => cnt[h.g.id] = (cnt[h.g.id] || 0) + 1);
+    const best = G.find(g => g.id === Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0]);
+    if(openG !== best) toggleBranch(best); else highlightRadial();
+  } else highlightRadial();
+}
+qEl.addEventListener('input', runSearch);
+qEl.addEventListener('focus', () => { if(qEl.value.trim()) sBox.classList.add('has'); });
+qEl.addEventListener('keydown', e => {
+  if(e.key === 'Enter'){ const f = rBox.querySelector('.res'); if(f) f.click(); }
+  if(e.key === 'Escape'){ qEl.value = ''; runSearch(); qEl.blur(); }
+});
+document.getElementById('qClr').onclick = () => { qEl.value = ''; runSearch(); qEl.focus(); };
+document.addEventListener('click', e => { if(!sBox.contains(e.target)) sBox.classList.remove('has'); });
+</script>
+</body>
+</html>
