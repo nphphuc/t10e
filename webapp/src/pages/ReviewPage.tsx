@@ -618,11 +618,21 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   // Phím Enter: lần 1 = Kiểm Tra, lần 2 = Tiếp Tục. Hàm thật được gán lại mỗi lần render ở phần giao diện câu hỏi.
   const enterRef = useRef<() => void>(() => {});
   enterRef.current = () => {};
+  // Phím 1–9 hoặc A–Z: chọn đáp án thứ n (câu nhiều đáp án thì bật/tắt)
+  const pickRef = useRef<(n: number) => void>(() => {});
+  pickRef.current = () => {};
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Enter' || e.isComposing || e.repeat || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.isComposing || e.altKey || e.ctrlKey || e.metaKey) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (/^[1-9]$/.test(e.key) || /^[a-zA-Z]$/.test(e.key)) {
+        if (e.repeat) return;
+        const n = /^[1-9]$/.test(e.key) ? Number(e.key) - 1 : e.key.toLowerCase().charCodeAt(0) - 97;
+        pickRef.current(n);
+        return;
+      }
+      if (e.key !== 'Enter' || e.repeat) return;
       if (t?.closest('[data-enter-self]')) return; // nút giữ hành vi Enter của riêng nó (vd. Bỏ qua)
       e.preventDefault();
       enterRef.current();
@@ -933,6 +943,21 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   enterRef.current = () => {
     if (submitted || isUnsupportedQuestion) handleContinue();
     else if (isAnswered) handleCheck();
+  };
+  pickRef.current = (n: number) => {
+    if (submitted || !currentQuestion) return;
+    const type = currentQuestion.type;
+    if (type === 'truefalse') {
+      if (n === 0 || n === 1) handleAnswerSelect(n === 0);
+      return;
+    }
+    const count = (currentQuestion.options || []).length;
+    if (n < 0 || n >= count) return;
+    if (type === 'choice') handleAnswerSelect(n);
+    else if (type === 'multi') {
+      const cur: number[] = Array.isArray(selectedAnswer) ? selectedAnswer : [];
+      handleAnswerSelect(cur.includes(n) ? cur.filter((x) => x !== n) : [...cur, n]);
+    }
   };
   const enterHint = <kbd className="hidden sm:inline-block ml-1 rounded border border-current/30 px-1.5 py-0.5 text-[11px] font-medium opacity-60">Enter</kbd>;
 
