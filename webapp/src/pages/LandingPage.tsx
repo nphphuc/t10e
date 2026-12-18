@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import Icon, { type IconName } from '../ui/Icon';
 import { countOf } from '../ui/SubjectPage';
 import '../ui/sheet.css';
-import { pru213Map, prn222Map, prn232Map, prm393Map, hcm202Map, ite302cMap, pmg201cMap, mln111Map, mln122Map } from './ReviewPage';
+import { pru213Map, prn222Map, prn232Map, prm393Map, hcm202Map, vnr202Map, ite302cMap, pmg201cMap, mln111Map, mln122Map } from './ReviewPage';
 
 // Ẩn khu SWD392 (Bài học / Ôn thi PE / Ôn thi FE). Đổi thành true để hiện lại —
 // các route /home, /pe-review, /term-bank vẫn hoạt động bình thường.
@@ -19,6 +19,8 @@ type Subject = {
 };
 
 const SUBJECTS: Subject[] = [
+  { to: '/vnr202', code: 'VNR202', name: 'Lịch sử Đảng Cộng sản Việt Nam', icon: 'book', mark: 0,
+    total: Object.values(vnr202Map).reduce((n: number, d: any) => n + countOf(d), 0) },
   { to: '/ite302c', code: 'ITE302c', name: 'Ethics in IT — AI & Data Ethics', icon: 'shield', mark: 2,
     total: countOf(ite302cMap['su26']) + countOf(ite302cMap['sp26']) + countOf(ite302cMap['sp26re']) },
   { to: '/hcm202', code: 'HCM202', name: 'Tư tưởng Hồ Chí Minh', icon: 'star', mark: 0,

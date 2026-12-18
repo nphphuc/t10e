@@ -1,0 +1,279 @@
+{
+  "id": "VNR202-KL",
+  "title": "VNR202 — Kết luận — Thắng lợi & bài học",
+  "questions": [
+    {
+      "id": "VNR202-KL-001",
+      "type": "choice",
+      "prompt": "Nhân tố hàng đầu quyết định thắng lợi cho cách mạng Việt Nam là?",
+      "options": [
+        "Sự lãnh đạo đúng đắn của ĐCSVN.",
+        "Sự đoàn kết toàn dân tộc.",
+        "Sự ủng hộ quốc tế.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 0,
+      "explanation": "Sự lãnh đạo đúng đắn của Đảng là nhân tố hàng đầu quyết định mọi thắng lợi của cách mạng Việt Nam."
+    },
+    {
+      "id": "VNR202-KL-002",
+      "type": "choice",
+      "prompt": "Cơ sở lý luận của bài học: Sự nghiệp cách mạng là của dân, do dân và vì dân là gì?",
+      "options": [
+        "Lý luận CNMLN là cách mạng là sự nghiệp của quần chúng.",
+        "Cương lĩnh chính trị đầu tiên của Đảng.",
+        "Tư tưởng HCM về quyền làm chủ của nhân dân.",
+        "Phương án a và c."
+      ],
+      "correct": 3,
+      "explanation": "Bài học \"cách mạng là sự nghiệp của dân\" dựa trên lý luận Mác – Lênin về vai trò quần chúng và tư tưởng Hồ Chí Minh về quyền làm chủ của nhân dân."
+    },
+    {
+      "id": "VNR202-KL-003",
+      "type": "choice",
+      "prompt": "Những thắng lợi lịch sử có ý nghĩa trọng đại đối với dân tộc và mang tầm vóc thời đại của CMVN dưới sự lãnh đạo của Đảng là?",
+      "options": [
+        "Cách mạng Tháng 8/1945.",
+        "Thắng lợi chiến dịch Biên giới 1950.",
+        "Tổng tiến công tết Mậu Thân 1968.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 3,
+      "explanation": "Cách mạng Tháng Tám, Biên giới 1950, Mậu Thân 1968 đều là những thắng lợi lịch sử dưới sự lãnh đạo của Đảng."
+    },
+    {
+      "id": "VNR202-KL-004",
+      "type": "choice",
+      "prompt": "Trong các nguyên tắc xây dựng Đảng của Đảng Cộng sản Việt Nam, nguyên tắc nào được coi là nguyên tắc tổ chức cơ bản nhất?",
+      "options": [
+        "Tập thể lãnh đạo, cá nhân phụ trách.",
+        "Tự phê bình và phê bình.",
+        "Tập trung dân chủ.",
+        "Đoàn kết thống nhất trong Đảng."
+      ],
+      "correct": 2,
+      "explanation": "Tập trung dân chủ là nguyên tắc tổ chức cơ bản của Đảng."
+    },
+    {
+      "id": "VNR202-KL-005",
+      "type": "choice",
+      "prompt": "Bài học kinh nghiệm lớn nhất xuyên suốt quá trình lãnh đạo cách mạng Việt Nam của Đảng là gì?",
+      "options": [
+        "Nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội.",
+        "Sự nghiệp cách mạng là của nhân dân, do nhân dân và vì nhân dân.",
+        "Không ngừng củng cố, tăng cường đoàn kết toàn Đảng, đoàn kết toàn dân, đoàn kết dân tộc, đoàn kết quốc tế.",
+        "Kết hợp sức mạnh dân tộc với sức mạnh thời đại, sức mạnh trong nước với sức mạnh quốc tế."
+      ],
+      "correct": 0,
+      "explanation": "Bài học lớn nhất xuyên suốt là nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội."
+    },
+    {
+      "id": "VNR202-KL-006",
+      "type": "choice",
+      "prompt": "Trong tư tưởng Hồ Chí Minh và đường lối của Đảng ta, động lực chủ yếu để phát triển đất nước là gì?",
+      "options": [
+        "Nguồn vốn đầu tư từ nước ngoài.",
+        "Sự giúp đỡ của các nước anh em.",
+        "Đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí thức dưới sự lãnh đạo của Đảng.",
+        "Tài nguyên thiên nhiên phong phú của đất nước."
+      ],
+      "correct": 2,
+      "explanation": "Động lực chủ yếu là đại đoàn kết toàn dân tộc trên nền tảng liên minh công – nông – trí thức do Đảng lãnh đạo."
+    },
+    {
+      "id": "VNR202-KL-007",
+      "type": "choice",
+      "prompt": "Nền tảng tư tưởng và kim chỉ nam cho mọi hành động của Đảng Cộng sản Việt Nam là gì?",
+      "options": [
+        "Chủ nghĩa Mác - Lênin.",
+        "Tư tưởng Hồ Chí Minh.",
+        "Chủ nghĩa Mác - Lênin và Tư tưởng Hồ Chí Minh.",
+        "Truyền thống yêu nước của dân tộc Việt Nam."
+      ],
+      "correct": 2,
+      "explanation": "Chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam của Đảng."
+    },
+    {
+      "id": "VNR202-KL-008",
+      "type": "choice",
+      "prompt": "Trong công tác xây dựng Đảng, Đảng ta xác định nhiệm vụ nào là then chốt?",
+      "options": [
+        "Phát triển kinh tế.",
+        "Xây dựng, chỉnh đốn Đảng.",
+        "Phát triển văn hóa.",
+        "Mở rộng quan hệ đối ngoại."
+      ],
+      "correct": 1,
+      "explanation": "Xây dựng, chỉnh đốn Đảng là nhiệm vụ then chốt."
+    },
+    {
+      "id": "VNR202-KL-009",
+      "type": "choice",
+      "prompt": "Mối quan hệ giữa Đảng Cộng sản Việt Nam với nhân dân được xác định như thế nào?",
+      "options": [
+        "Đảng vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành của nhân dân.",
+        "Đảng đứng trên nhân dân để quản lý và điều hành xã hội.",
+        "Đảng chỉ đại diện cho quyền lợi của riêng giai cấp công nhân.",
+        "Nhân dân phục tùng vô điều kiện mọi quyết định của cán bộ địa phương."
+      ],
+      "correct": 0,
+      "explanation": "Đảng vừa là người lãnh đạo, vừa là người đầy tớ trung thành của nhân dân."
+    },
+    {
+      "id": "VNR202-KL-010",
+      "type": "choice",
+      "prompt": "Nguyên tắc \"Tự phê bình và phê bình\" trong Đảng được coi là gì?",
+      "options": [
+        "Quy luật phát triển của Đảng.",
+        "Hình thức xử lý kỷ luật hành chính.",
+        "Biện pháp để loại bỏ những người có ý kiến khác biệt.",
+        "Thủ tục hình thức trong các kỳ sinh hoạt chi bộ."
+      ],
+      "correct": 0,
+      "explanation": "Tự phê bình và phê bình được coi là quy luật phát triển của Đảng."
+    },
+    {
+      "id": "VNR202-KL-011",
+      "type": "choice",
+      "prompt": "Nhân tố quyết định hàng đầu bảo đảm mọi thắng lợi của cách mạng Việt Nam từ năm 1930 đến nay là gì?",
+      "options": [
+        "Sự lãnh đạo đúng đắn, sáng suốt của Đảng Cộng sản Việt Nam.",
+        "Điều kiện địa lý và tài nguyên thiên nhiên thuận lợi của đất nước.",
+        "Sự suy yếu của các thế lực đế quốc, thực dân.",
+        "Sự viện trợ không hoàn lại của cộng đồng quốc tế."
+      ],
+      "correct": 0,
+      "explanation": "Sự lãnh đạo đúng đắn của Đảng là nhân tố quyết định hàng đầu mọi thắng lợi."
+    },
+    {
+      "id": "VNR202-KL-012",
+      "type": "choice",
+      "prompt": "Giá trị cốt lõi làm nên sức sống trường tồn và uy tín của Đảng Cộng sản Việt Nam qua hơn 90 năm lãnh đạo cách mạng là gì?",
+      "options": [
+        "Đảng không có lợi ích nào khác ngoài lợi ích của Tổ quốc, của giai cấp công nhân và của nhân dân lao động; luôn gắn bó máu thịt với nhân dân và không ngừng tự đổi mới, tự chỉnh đốn.",
+        "Đảng nắm giữ toàn bộ quyền lực kinh tế và quân sự tuyệt đối.",
+        "Đảng chỉ kết nạp những người có trình độ học vấn cao nhất trong xã hội.",
+        "Đảng duy trì cơ chế quản lý tập trung không thay đổi qua mọi thời kỳ."
+      ],
+      "correct": 0,
+      "explanation": "Đảng không có lợi ích nào khác ngoài lợi ích của Tổ quốc và nhân dân."
+    },
+    {
+      "id": "VNR202-KL-013",
+      "type": "choice",
+      "prompt": "Theo quan điểm của Đảng Cộng sản Việt Nam, thực chất của việc kết hợp sức mạnh dân tộc với sức mạnh thời đại trong giai đoạn hiện nay là gì?",
+      "options": [
+        "Kết hợp nội lực của đất nước với ngoại lực từ bên ngoài, trong đó nội lực giữ vai trò quyết định, ngoại lực giữ vai trò quan trọng.",
+        "Dựa hoàn toàn vào ngoại lực để rút ngắn thời gian phát triển.",
+        "Đóng cửa bảo vệ nội lực, từ chối mọi sự hợp tác từ bên ngoài.",
+        "Đánh đồng vai trò của nội lực và ngoại lực trong mọi hoàn cảnh."
+      ],
+      "correct": 0,
+      "explanation": "Kết hợp sức mạnh dân tộc với thời đại là kết hợp nội lực với ngoại lực, trong đó nội lực quyết định."
+    },
+    {
+      "id": "VNR202-KL-014",
+      "type": "choice",
+      "prompt": "Trong sự nghiệp cách mạng Việt Nam, khối liên minh nào giữ vai trò làm nền tảng của khối đại đoàn kết toàn dân tộc?",
+      "options": [
+        "Liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.",
+        "Liên minh giữa giai cấp công nhân với giai cấp tư sản dân tộc.",
+        "Liên minh giữa giai cấp nông dân với tầng lớp tiểu thương.",
+        "Liên minh giữa đội ngũ trí thức với các nhà doanh nghiệp."
+      ],
+      "correct": 0,
+      "explanation": "Liên minh công nhân – nông dân – trí thức là nền tảng của khối đại đoàn kết toàn dân tộc."
+    },
+    {
+      "id": "VNR202-KL-015",
+      "type": "choice",
+      "prompt": "Tổ chức nào giữ vai trò là cơ sở chính trị của chính quyền nhân dân, nơi tập hợp, phát huy sức mạnh đại đoàn kết toàn dân tộc ở nước ta hiện nay?",
+      "options": [
+        "Mặt trận Tổ quốc Việt Nam.",
+        "Tổng Liên đoàn Lao động Việt Nam.",
+        "Đoàn Thanh niên Cộng sản Hồ Chí Minh.",
+        "Hội Liên hiệp Phụ nữ Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "Mặt trận Tổ quốc Việt Nam là cơ sở chính trị của chính quyền nhân dân."
+    },
+    {
+      "id": "VNR202-KL-016",
+      "type": "choice",
+      "prompt": "Mục tiêu cao nhất, xuyên suốt mọi đường lối, chủ trương của Đảng Cộng sản Việt Nam từ ngày thành lập đến nay là gì?",
+      "options": [
+        "Độc lập dân tộc gắn liền với chủ nghĩa xã hội, vì hạnh phúc của nhân dân.",
+        "Phát triển kinh tế đơn thuần để tăng thu ngân sách nhà nước.",
+        "Mở rộng lãnh thổ và ảnh hưởng quân sự ra khu vực.",
+        "Duy trì quyền lực của một bộ phận cán bộ lãnh đạo."
+      ],
+      "correct": 0,
+      "explanation": "Mục tiêu xuyên suốt là độc lập dân tộc gắn liền với CNXH, vì hạnh phúc của nhân dân."
+    },
+    {
+      "id": "VNR202-KL-017",
+      "type": "choice",
+      "prompt": "Trong công tác xây dựng Đảng, nguyên tắc nào bảo đảm cho Đảng luôn giữ vững bản chất cách mạng, khoa học, thống nhất ý chí và hành động?",
+      "options": [
+        "Nguyên tắc tập trung dân chủ.",
+        "Nguyên tắc thỏa hiệp nội bộ.",
+        "Nguyên tắc phân quyền tuyệt đối cho các địa phương.",
+        "Nguyên tắc tự do ngôn luận vô giới hạn trong tổ chức Đảng."
+      ],
+      "correct": 0,
+      "explanation": "Tập trung dân chủ bảo đảm Đảng thống nhất ý chí và hành động."
+    },
+    {
+      "id": "VNR202-KL-018",
+      "type": "choice",
+      "prompt": "Tại sao nói công tác cán bộ là \"then chốt của then chốt\" trong công tác xây dựng, chỉnh đốn Đảng hiện nay?",
+      "options": [
+        "Vì cán bộ là cái gốc của mọi công việc, muôn việc thành công hay thất bại đều do cán bộ tốt hoặc kém; chất lượng đội ngũ cán bộ quyết định năng lực lãnh đạo và sức chiến đấu của Đảng.",
+        "Vì cán bộ chiếm tỷ lệ đông đảo nhất trong tổng dân số cả nước.",
+        "Vì công tác cán bộ có thể thay thế cho toàn bộ các mặt công tác xây dựng Đảng về tư tưởng và chính trị.",
+        "Vì chỉ cần xây dựng đội ngũ cán bộ tốt thì không cần hoàn thiện thể chế pháp luật."
+      ],
+      "correct": 0,
+      "explanation": "Công tác cán bộ là \"then chốt của then chốt\" vì cán bộ quyết định thành bại của mọi công việc."
+    },
+    {
+      "id": "VNR202-KL-019",
+      "type": "choice",
+      "prompt": "Trong lịch sử hơn 90 năm lãnh đạo cách mạng Việt Nam, Đảng Cộng sản Việt Nam luôn lấy mục tiêu nào làm lý tưởng chiến đấu cao đẹp nhất?",
+      "options": [
+        "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+        "Xây dựng chế độ dân chủ tư sản kiểu mới.",
+        "Khôi phục chế độ quân chủ chuyên chế truyền thống.",
+        "Phát triển kinh tế thị trường tự do tuyệt đối."
+      ],
+      "correct": 0,
+      "explanation": "Lý tưởng xuyên suốt của Đảng là độc lập dân tộc gắn liền với CNXH."
+    },
+    {
+      "id": "VNR202-KL-020",
+      "type": "choice",
+      "prompt": "Bài học lịch sử nào khẳng định vai trò quyết định của quần chúng nhân dân trong toàn bộ sự nghiệp cách mạng của Đảng?",
+      "options": [
+        "Sự nghiệp cách mạng là của nhân dân, do nhân dân và vì nhân dân; chính nhân dân là người làm nên những thắng lợi lịch sử.",
+        "Quần chúng nhân dân chỉ là lực lượng hỗ trợ cho đội ngũ cán bộ lãnh đạo.",
+        "Mọi thắng lợi của cách mạng đều do một số cá nhân kiệt xuất quyết định hoàn toàn.",
+        "Vai trò của nhân dân chỉ thể hiện rõ nét trong thời kỳ chiến tranh giải phóng dân tộc."
+      ],
+      "correct": 0,
+      "explanation": "Bài học \"cách mạng là sự nghiệp của nhân dân, do nhân dân và vì nhân dân\"."
+    },
+    {
+      "id": "VNR202-KL-021",
+      "type": "choice",
+      "prompt": "Sự kết hợp giữa sức mạnh dân tộc với sức mạnh thời đại trong giai đoạn hiện nay đòi hỏi Việt Nam phải xử lý tốt mối quan hệ nào?",
+      "options": [
+        "Mối quan hệ giữa độc lập, tự chủ và hội nhập quốc tế; phát huy cao độ nội lực đồng thời tranh thủ hiệu quả ngoại lực.",
+        "Mối quan hệ giữa phát triển công nghiệp nặng và công nghiệp nhẹ.",
+        "Mối quan hệ giữa kinh tế nhà nước và kinh tế tập thể.",
+        "Mối quan hệ giữa các vùng kinh tế trọng điểm trong nước."
+      ],
+      "correct": 0,
+      "explanation": "Phải xử lý tốt quan hệ giữa độc lập, tự chủ và hội nhập quốc tế; phát huy nội lực, tranh thủ ngoại lực."
+    }
+  ]
+}

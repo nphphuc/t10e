@@ -1,0 +1,1097 @@
+{
+  "id": "VNR202-C2A",
+  "title": "VNR202 — Chương 2.1 — Kháng chiến chống Pháp (1945–1954)",
+  "questions": [
+    {
+      "id": "VNR202-C2A-001",
+      "type": "choice",
+      "prompt": "Tháng 2/1951, ai làm Tổng bí thư của Đảng?",
+      "options": [
+        "Hồ Chí Minh.",
+        "Trường Chinh.",
+        "Hà Huy Tập.",
+        "Nguyễn Văn Cừ."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội II (2/1951) bầu Trường Chinh làm Tổng Bí thư, Hồ Chí Minh làm Chủ tịch Đảng."
+    },
+    {
+      "id": "VNR202-C2A-002",
+      "type": "choice",
+      "prompt": "Nhằm khắc phục tình trạng trống rỗng về ngân sách của chính phủ sau CMT8, nhân dân Việt Nam đã hưởng ứng phong trào nào?",
+      "options": [
+        "Tuần lễ vàng.",
+        "Ngày đồng tâm.",
+        "Tấc đất tấc vàng.",
+        "Nhường cơm xẻ áo."
+      ],
+      "correct": 0,
+      "explanation": "\"Tuần lễ vàng\" (9/1945) vận động nhân dân góp vàng, tiền để giải quyết ngân quỹ trống rỗng của Chính phủ mới."
+    },
+    {
+      "id": "VNR202-C2A-003",
+      "type": "choice",
+      "prompt": "Tại sao Việt Nam phát động cuộc kháng chiến chống Pháp trên toàn quốc?",
+      "options": [
+        "Do Mặt trận chống Pháp của nhân dân miền Nam thất bại.",
+        "Pháp mở rộng tấn công ra miền Bắc.",
+        "Thực dân Pháp bội ước.",
+        "Pháp rút quân khỏi miền Bắc nước ta."
+      ],
+      "correct": 2,
+      "explanation": "Pháp bội ước Hiệp định Sơ bộ và Tạm ước, liên tiếp gây hấn rồi gửi tối hậu thư, buộc ta phát động toàn quốc kháng chiến 19/12/1946."
+    },
+    {
+      "id": "VNR202-C2A-004",
+      "type": "choice",
+      "prompt": "Nhân dân Việt Nam đánh thực dân Pháp được gọi là?",
+      "options": [
+        "Kháng chiến chống thực dân Pháp.",
+        "Đấu tranh chống thực dân Pháp.",
+        "Đánh đuổi thực dân Pháp."
+      ],
+      "correct": 0,
+      "explanation": "Cuộc chiến đấu của nhân dân ta chống thực dân Pháp xâm lược được gọi là kháng chiến chống thực dân Pháp."
+    },
+    {
+      "id": "VNR202-C2A-005",
+      "type": "choice",
+      "prompt": "Phong trào bình dân học vụ trong kháng chiến chống Pháp là:",
+      "options": [
+        "Cuộc vận động cải cách giáo dục xóa bỏ nền giáo dục thực dân phong kiến để xây dựng nền giáo dục dân tộc dân chủ.",
+        "Cuộc vận động toàn dân tăng gia sản xuất thực hành tiết kiệm.",
+        "Cuộc vận động toàn dân tham gia các lớp học để xóa mù chữ.",
+        "Cuộc vận động nhân dân tham gia nếp sống mới."
+      ],
+      "correct": 2,
+      "explanation": "Bình dân học vụ là cuộc vận động toàn dân đi học để xóa nạn mù chữ (\"diệt giặc dốt\")."
+    },
+    {
+      "id": "VNR202-C2A-006",
+      "type": "choice",
+      "prompt": "Kẻ thù nào dọn đường tiếp tay cho thực dân Pháp quay trở lại xâm lược Việt Nam?",
+      "options": [
+        "Quân Việt quốc, Việt cách.",
+        "Quân Anh.",
+        "Các lực lượng phản cách mạng trong nước.",
+        "Quân Nhật."
+      ],
+      "correct": 1,
+      "explanation": "Quân Anh vào Nam Bộ giải giáp quân Nhật nhưng đã dọn đường, giúp Pháp nổ súng xâm lược Sài Gòn (23/9/1945)."
+    },
+    {
+      "id": "VNR202-C2A-007",
+      "type": "choice",
+      "prompt": "Thủ đô Hà Nội giải phóng vào:",
+      "options": [
+        "Ngày 10/10/1954.",
+        "Ngày 12/12/1954.",
+        "Ngày 7/5/1954.",
+        "Ngày 18/10/1954."
+      ],
+      "correct": 0,
+      "explanation": "Ngày 10/10/1954, bộ đội ta vào tiếp quản, Thủ đô Hà Nội được giải phóng."
+    },
+    {
+      "id": "VNR202-C2A-008",
+      "type": "choice",
+      "prompt": "Khi thực dân Pháp quay lại xâm lược Việt Nam lần thứ 2, mở đầu là cuộc chiến đấu của quân và dân ta diễn ra ở đâu?",
+      "options": [
+        "Đà Nẵng.",
+        "Nam Bộ.",
+        "Trung Bộ.",
+        "Hà Nội."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 23/9/1945 Pháp đánh Sài Gòn, nhân dân Nam Bộ đứng lên kháng chiến đầu tiên."
+    },
+    {
+      "id": "VNR202-C2A-009",
+      "type": "choice",
+      "prompt": "Những lực lượng quân đội nước ngoài nào có mặt trên đất nước Việt Nam sau CMT8/1945?",
+      "options": [
+        "Anh, Pháp, Mỹ, Nhật.",
+        "Anh, Pháp, Mỹ, Tưởng.",
+        "Anh, Pháp, Nhật, Tưởng.",
+        "Anh, Pháp, Mỹ, Nhật, Tưởng."
+      ],
+      "correct": 2,
+      "explanation": "Sau Cách mạng Tháng Tám, quân Anh (vào Nam), Tưởng (ra Bắc), quân Pháp và quân Nhật chưa giải giáp đều có mặt trên đất nước ta."
+    },
+    {
+      "id": "VNR202-C2A-010",
+      "type": "choice",
+      "prompt": "Lý do nào là quan trọng nhất để Đảng ta chủ trương khi thì tạm thời hòa hoãn với Tưởng để chống Pháp, khi thì hòa hoãn với Pháp để chống Tưởng?",
+      "options": [
+        "Tưởng dùng tay sai Việt quốc, Việt Cách để phá ta từ bên trong.",
+        "Thực dân Pháp được sự giúp đỡ, hậu thuẫn của Anh.",
+        "Chính quyền của ta còn yếu không thể một lúc chống 2 kẻ thù mạnh.",
+        "Tưởng có nhiều âm mưu chống phá cách mạng."
+      ],
+      "correct": 2,
+      "explanation": "Chính quyền cách mạng còn non yếu nên không thể cùng lúc đối đầu hai kẻ thù mạnh là Tưởng và Pháp."
+    },
+    {
+      "id": "VNR202-C2A-011",
+      "type": "choice",
+      "prompt": "Kẻ thù chính của cách mạng Việt Nam sau tháng 8/1945 là?",
+      "options": [
+        "Phát xít Nhật.",
+        "Quân đội Tưởng và tay sai.",
+        "Thực dân Pháp.",
+        "Thực dân Anh."
+      ],
+      "correct": 2,
+      "explanation": "Sau Cách mạng Tháng Tám, thực dân Pháp âm mưu quay lại xâm lược nên là kẻ thù chính."
+    },
+    {
+      "id": "VNR202-C2A-012",
+      "type": "choice",
+      "prompt": "Cuộc bầu cử Quốc hội đầu tiên ở Việt Nam vào thời gian nào?",
+      "options": [
+        "Ngày 25/11/1946.",
+        "Ngày 6/1/1946.",
+        "Ngày 2/3/1946.",
+        "Ngày 25/4/1976."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 6/1/1946 cả nước tổng tuyển cử bầu Quốc hội khóa I."
+    },
+    {
+      "id": "VNR202-C2A-013",
+      "type": "choice",
+      "prompt": "Chính sách dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh của Pháp thực hiện ở Việt Nam từ sau năm 1947 là:",
+      "options": [
+        "Thực hiện chiến lược đánh lâu dài với ta.",
+        "Thực hiện đánh nhanh, thắng nhanh.",
+        "Chuyển hình thức xâm lược thực dân kiểu mới.",
+        "Tiến hành chiến tranh tổng lực."
+      ],
+      "correct": 0,
+      "explanation": "Sau thất bại ở Việt Bắc 1947, Pháp chuyển sang đánh lâu dài, thực hiện \"dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh\"."
+    },
+    {
+      "id": "VNR202-C2A-014",
+      "type": "choice",
+      "prompt": "Sau CMT8 năm 1945, bọn nội phản phản động là?",
+      "options": [
+        "Việt Nam quốc dân đảng.",
+        "Chính phủ Trần Trọng Kim.",
+        "Việt Nam cách mạng đồng minh hội (Việt quốc và Việt cách).",
+        "Phương án a và c."
+      ],
+      "correct": 3,
+      "explanation": "Sau Cách mạng Tháng Tám, các đảng phản động Việt Quốc (VN Quốc dân đảng), Việt Cách theo đuôi quân Tưởng chống phá cách mạng."
+    },
+    {
+      "id": "VNR202-C2A-015",
+      "type": "choice",
+      "prompt": "Yếu tố nào không phải là khó khăn thách thức với CM Việt Nam sau CMT8/1945?",
+      "options": [
+        "Chế độ phong kiến câu kết với đế quốc.",
+        "Kinh tế kiệt quệ và nạn đói hoành hành.",
+        "Hơn 90% dân số mù chữ.",
+        "Các thế lực đế quốc, phản động bao vây chống phá."
+      ],
+      "correct": 0,
+      "explanation": "Chế độ phong kiến đã bị lật đổ trong Cách mạng Tháng Tám, nên không còn là khó khăn sau 1945; giặc đói, giặc dốt, thù trong giặc ngoài mới là thách thức."
+    },
+    {
+      "id": "VNR202-C2A-016",
+      "type": "choice",
+      "prompt": "Phong trào mà Đảng vận động nhân dân thực hiện để xóa nạn đói sau CMT8/1945 là gì?",
+      "options": [
+        "Tranh thủ sự ủng hộ quốc tế.",
+        "Lấy lại ruộng đất từ tay địa chủ phong kiến.",
+        "Tăng gia sản xuất thực hành tiết kiệm.",
+        "Xây dựng nền kinh tế tài chính vững mạnh."
+      ],
+      "correct": 2,
+      "explanation": "Để chống giặc đói, Đảng phát động phong trào tăng gia sản xuất, thực hành tiết kiệm."
+    },
+    {
+      "id": "VNR202-C2A-017",
+      "type": "choice",
+      "prompt": "Để hòa hoãn với Tưởng và tay sai thì nước ta đã nhân nhượng cho chúng những quyền lợi gì?",
+      "options": [
+        "Cắt toàn miền Bắc cho Tưởng.",
+        "Cắt toàn miền Nam cho Tưởng.",
+        "Nhân nhượng 1 số quyền lợi về kinh tế và chính trị.",
+        "Đáp ứng mọi yêu cầu của quân Tưởng."
+      ],
+      "correct": 2,
+      "explanation": "Ta nhân nhượng cho Tưởng một số quyền lợi kinh tế, chính trị nhưng giữ vững nguyên tắc độc lập."
+    },
+    {
+      "id": "VNR202-C2A-018",
+      "type": "choice",
+      "prompt": "Trong các nội dung dưới đây, nội dung nào không nằm trong Hiệp định Giơnevơ?",
+      "options": [
+        "Các nước tham dự Hội nghị cam kết tôn trọng các quyền cơ bản của Việt Nam.",
+        "Việt Nam sẽ thực hiện thống nhất bằng tổng tuyển cử tự do tháng 7/1956.",
+        "Trách nhiệm thi hành hiệp định thuộc về những người đã ký kết và những người kế tục nhiệm vụ của họ.",
+        "Hai bên ngừng bắn ở Nam Bộ giải quyết vấn đề Đông Dương bằng con đường hòa bình."
+      ],
+      "correct": 3,
+      "explanation": "Hiệp định Giơnevơ quy định ngừng bắn trên toàn Đông Dương, không riêng Nam Bộ, nên phương án này không đúng nội dung hiệp định."
+    },
+    {
+      "id": "VNR202-C2A-019",
+      "type": "choice",
+      "prompt": "Đổi tên ĐCS Đông Dương thành Đảng Lao động Việt Nam là ở Đại hội Đảng nào?",
+      "options": [
+        "Đại hội I tháng 3/1935.",
+        "Đại hội III tháng 9/1960.",
+        "Đại hội II tháng 2/1951.",
+        "Đại hội IV tháng 12/1976."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội II (2/1951) đưa Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam."
+    },
+    {
+      "id": "VNR202-C2A-020",
+      "type": "choice",
+      "prompt": "Sau khi Tưởng và Pháp ký bản Hiệp định Hoa - Pháp tháng 2/1946 Việt Nam đã lựa chọn giải pháp gì trong mối quan hệ với kẻ thù chính lúc này là?",
+      "options": [
+        "Nhân nhượng với quân đội Tưởng.",
+        "Kháng chiến chống thực dân Pháp.",
+        "Chống cả Tưởng và Pháp.",
+        "Thương lượng hòa hoãn với Pháp."
+      ],
+      "correct": 3,
+      "explanation": "Sau Hiệp ước Hoa – Pháp (28/2/1946), ta chọn hòa hoãn với Pháp để đuổi Tưởng về nước."
+    },
+    {
+      "id": "VNR202-C2A-021",
+      "type": "choice",
+      "prompt": "Sự kiện nào mở đầu cho sự hòa hoãn giữa Việt Nam với Pháp?",
+      "options": [
+        "Pháp ngừng bắn ở miền Nam.",
+        "Pháp - Tưởng ký Hiệp ước Hoa - Pháp ngày 28/2/1946.",
+        "Việt Nam và Pháp nhân nhượng quyền lợi ở miền Bắc.",
+        "Pháp và Việt Nam ký Hiệp định sơ bộ ngày 6/3/1946."
+      ],
+      "correct": 3,
+      "explanation": "Hiệp định Sơ bộ 6/3/1946 mở đầu thời kỳ hòa hoãn với Pháp."
+    },
+    {
+      "id": "VNR202-C2A-022",
+      "type": "choice",
+      "prompt": "Ai làm trưởng đoàn đại biểu Việt Nam dự Hội nghị Giơnevơ?",
+      "options": [
+        "Phạm Văn Đồng.",
+        "Nguyễn Thị Bình.",
+        "Nguyễn Duy Trinh.",
+        "Lê Duẩn."
+      ],
+      "correct": 0,
+      "explanation": "Phạm Văn Đồng làm trưởng đoàn Việt Nam Dân chủ Cộng hòa tại Hội nghị Giơnevơ (1954)."
+    },
+    {
+      "id": "VNR202-C2A-023",
+      "type": "choice",
+      "prompt": "Hiệp định Giơnevơ về chấm dứt chiến tranh lập lại hòa bình ở Đông Dương được ký kết thời gian nào?",
+      "options": [
+        "Ngày 6/12/1953.",
+        "Ngày 7/5/1954.",
+        "Ngày 21/7/1954.",
+        "Ngày 10/10/1954."
+      ],
+      "correct": 2,
+      "explanation": "Hiệp định Giơnevơ về Đông Dương được ký ngày 21/7/1954."
+    },
+    {
+      "id": "VNR202-C2A-024",
+      "type": "choice",
+      "prompt": "Lý do nào là cơ bản nhất để Việt Nam chủ trương hòa hoãn nhân nhượng với Tưởng một số quyền lợi về kinh tế và chính trị?",
+      "options": [
+        "Việt Nam chưa đủ sức đánh 2 vạn quân Tưởng.",
+        "Tưởng có bọn tay sai Việt quốc, Việt cách hỗ trợ từ bên trong.",
+        "Tránh tình trạng một lúc đối phó với nhiều kẻ thù mạnh.",
+        "Hạn chế việc Pháp và Tưởng cấu kết với nhau."
+      ],
+      "correct": 2,
+      "explanation": "Hòa hoãn với Tưởng để tránh cùng lúc đối phó nhiều kẻ thù mạnh, tập trung chống Pháp ở miền Nam."
+    },
+    {
+      "id": "VNR202-C2A-025",
+      "type": "choice",
+      "prompt": "Theo Hiệp định Giơnevơ 1954 về Đông Dương, ở Việt Nam quân đội nhân dân Việt Nam và quân đội viễn chinh Pháp tập kết ở 2 miền Nam - Bắc lấy giới tuyến quân sự tạm thời theo:",
+      "options": [
+        "Vĩ tuyến 15.",
+        "Vĩ tuyến 16.",
+        "Vĩ tuyến 17.",
+        "Vĩ tuyến 18."
+      ],
+      "correct": 2,
+      "explanation": "Hiệp định Giơnevơ lấy vĩ tuyến 17 làm giới tuyến quân sự tạm thời."
+    },
+    {
+      "id": "VNR202-C2A-026",
+      "type": "choice",
+      "prompt": "Hiệp định Giơnevơ không quy định điều khoản nào dưới đây?",
+      "options": [
+        "Pháp rút quân khỏi 3 nước Đông Dương.",
+        "Vĩ tuyến 17 là giới tuyến quân sự tạm thời ở Việt Nam.",
+        "Việt Nam tổ chức tổng tuyển cử tự do và thống nhất đất nước 2 năm sau khi ký Hiệp định.",
+        "Mỹ đưa quân vào miền Nam Việt Nam thay chân Pháp."
+      ],
+      "correct": 3,
+      "explanation": "Việc Mỹ đưa quân vào miền Nam là hành động vi phạm hiệp định, không phải điều khoản của Hiệp định Giơnevơ."
+    },
+    {
+      "id": "VNR202-C2A-027",
+      "type": "choice",
+      "prompt": "Việt Nam đã nhân nhượng với Tưởng Giới Thạch như thế nào?",
+      "options": [
+        "Đồng ý tiêu tiền Trung Quốc, cung cấp 1 phần lương thực thực phẩm cho quân Tưởng.",
+        "Chấp nhận mọi yêu cầu theo ý quân Tưởng.",
+        "Cung cấp mọi phương tiện đi lại cho quân Tưởng.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 0,
+      "explanation": "Ta cho quân Tưởng tiêu tiền Trung Quốc và cung cấp một phần lương thực, thực phẩm."
+    },
+    {
+      "id": "VNR202-C2A-028",
+      "type": "choice",
+      "prompt": "Kết quả lớn nhất trong chiến thắng Điện Biên Phủ 1954 là:",
+      "options": [
+        "Làm thất bại hoàn toàn âm mưu kéo dài chiến tranh của Pháp - Mỹ.",
+        "Tiêu diệt và bắt sống 16.200 tên địch, hạ 62 máy bay thu nhiều phương tiện chiến tranh hiện đại.",
+        "Giải phóng 4000 km đất đai và 40 vạn dân.",
+        "Đập tan hoàn toàn kế hoạch Nava làm xoay chuyển cục diện chiến tranh tạo điều kiện thuận lợi cho cuộc đấu tranh ngoại giao."
+      ],
+      "correct": 3,
+      "explanation": "Điện Biên Phủ đập tan kế hoạch Nava, xoay chuyển cục diện chiến tranh, tạo thế cho thắng lợi ngoại giao ở Giơnevơ."
+    },
+    {
+      "id": "VNR202-C2A-029",
+      "type": "choice",
+      "prompt": "Ngay khi chiến dịch ĐBP 1954 kết thúc, Hội nghị quốc tế về chấm dứt chiến tranh tại Đông Dương đã họp ở:",
+      "options": [
+        "Pari.",
+        "Giơnevơ.",
+        "Postdam.",
+        "London."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 8/5/1954, một ngày sau chiến thắng Điện Biên Phủ, Hội nghị Giơnevơ bàn về Đông Dương khai mạc."
+    },
+    {
+      "id": "VNR202-C2A-030",
+      "type": "choice",
+      "prompt": "Từ tháng 2/1946 Việt Nam chủ trương hòa hoãn với Pháp, vì sao?",
+      "options": [
+        "Thực dân Pháp đã thương lượng cho Anh và Tưởng giao quyền giải giáp lực lượng phát xít ở Việt Nam cho chúng.",
+        "Hòa hoãn với Pháp để đẩy nhanh 20 vạn quân Tưởng về nước.",
+        "Pháp đang có ý định thương lượng với chính phủ cách mạng.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 1,
+      "explanation": "Hòa hoãn với Pháp nhằm đẩy nhanh 20 vạn quân Tưởng về nước."
+    },
+    {
+      "id": "VNR202-C2A-031",
+      "type": "choice",
+      "prompt": "Trưởng đoàn đàm phán của Việt Nam tại hội nghị Phôngtennơblô năm 1946 là ai?",
+      "options": [
+        "Hồ Chí Minh.",
+        "Phạm Văn Đồng.",
+        "Võ Nguyên Giáp.",
+        "Nguyễn Tường Tam."
+      ],
+      "correct": 1,
+      "explanation": "Phạm Văn Đồng dẫn đầu đoàn Việt Nam tại Hội nghị Phôngtennơblô (1946)."
+    },
+    {
+      "id": "VNR202-C2A-032",
+      "type": "choice",
+      "prompt": "Hiệp định sơ bộ ngày 6/3/1946 quy định điều nào dưới đây:",
+      "options": [
+        "Việt Nam là quốc gia độc lập trong khối Liên hợp Pháp.",
+        "Việt Nam là quốc gia tự do trong khối Liên hợp Pháp.",
+        "Việt Nam là quốc gia tự trị trong khối Liên hợp Pháp.",
+        "Việt Nam là quốc gia tự chủ trong khối Liên hợp Pháp."
+      ],
+      "correct": 1,
+      "explanation": "Hiệp định Sơ bộ công nhận Việt Nam là quốc gia tự do, có chính phủ, nghị viện, quân đội, tài chính riêng, nằm trong khối Liên hiệp Pháp."
+    },
+    {
+      "id": "VNR202-C2A-033",
+      "type": "choice",
+      "prompt": "Mặt trận dân tộc thống nhất được Đảng thành lập và lãnh đạo trong kháng chiến chống Pháp là gì?",
+      "options": [
+        "Mặt trận Liên Việt.",
+        "Mặt trận dân chủ Việt Nam.",
+        "Mặt trận dân tộc giải phóng miền Nam.",
+        "Mặt trận đoàn kết Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "Mặt trận Liên Việt (hợp nhất với Việt Minh năm 1951) là mặt trận dân tộc thống nhất trong kháng chiến chống Pháp."
+    },
+    {
+      "id": "VNR202-C2A-034",
+      "type": "choice",
+      "prompt": "Một hình thức vận tải độc đáo của dân công phục vụ trong chiến dịch Điện Biên Phủ đó là:",
+      "options": [
+        "Bằng xe đạp thồ.",
+        "Bằng ngựa thồ.",
+        "Bằng voi thồ.",
+        "Bằng bè mảng."
+      ],
+      "correct": 0,
+      "explanation": "Xe đạp thồ là phương tiện vận tải độc đáo của dân công Điện Biên Phủ."
+    },
+    {
+      "id": "VNR202-C2A-035",
+      "type": "choice",
+      "prompt": "Nhận xét chung về thái độ của Chính phủ Việt Nam dân chủ cộng hòa với quân đội Tưởng Giới Thạch là:",
+      "options": [
+        "Việt Nam nhân nhượng tuyệt đối.",
+        "Việt Nam nhân nhượng từng bước.",
+        "Việt Nam nhân nhượng có nguyên tắc.",
+        "Việt Nam không nhân nhượng."
+      ],
+      "correct": 2,
+      "explanation": "Ta nhân nhượng Tưởng có nguyên tắc: giữ vững độc lập, chủ quyền, chỉ nhượng bộ những quyền lợi không cơ bản."
+    },
+    {
+      "id": "VNR202-C2A-036",
+      "type": "choice",
+      "prompt": "Vì sao Việt Nam ký với Pháp hiệp định sơ bộ ngày 6/3/1946?",
+      "options": [
+        "Lực lượng nước ta còn yếu, tránh đụng độ nhiều kẻ thù cùng 1 lúc.",
+        "Để quân Pháp rút về nước.",
+        "Để quân Tưởng ở lại miền Bắc.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 0,
+      "explanation": "Lực lượng ta còn yếu, ký Hiệp định Sơ bộ để tránh phải đụng độ cùng lúc với nhiều kẻ thù."
+    },
+    {
+      "id": "VNR202-C2A-037",
+      "type": "choice",
+      "prompt": "Ai đại diện Chính phủ Việt Nam ký với đại diện Chính phủ Pháp bản Hiệp định sơ bộ ngày 6/3/1946?",
+      "options": [
+        "Hồ Chí Minh.",
+        "Võ Nguyên Giáp.",
+        "Phạm Văn Đồng.",
+        "Trường Chinh."
+      ],
+      "correct": 0,
+      "explanation": "Hồ Chí Minh thay mặt Chính phủ ký Hiệp định Sơ bộ với J. Sainteny."
+    },
+    {
+      "id": "VNR202-C2A-038",
+      "type": "choice",
+      "prompt": "Phương án đúng nhất: Việc ký Hiệp định sơ bộ ngày 6/3/1946 chứng tỏ:",
+      "options": [
+        "Sự mềm dẻo của Việt Nam trong việc phân hóa kẻ thù.",
+        "Đường lối chủ trương đúng đắn kịp thời của Đảng.",
+        "Sự thỏa hiệp của Đảng và Chính phủ nước ta.",
+        "Phương án a và b đúng."
+      ],
+      "correct": 3,
+      "explanation": "Hiệp định Sơ bộ thể hiện sự mềm dẻo trong phân hóa kẻ thù và chủ trương đúng đắn, kịp thời của Đảng."
+    },
+    {
+      "id": "VNR202-C2A-039",
+      "type": "choice",
+      "prompt": "Nguyên nhân trực tiếp dẫn đến bùng nổ cuộc kháng chiến toàn quốc của nhân dân Việt Nam chống Pháp 19/12/1946?",
+      "options": [
+        "Thực dân Pháp gửi tối hậu thư đòi tước vũ khí tự vệ của Hà Nội.",
+        "Chính phủ Pháp không công nhận nền độc lập của Việt Nam.",
+        "Thực dân Pháp đánh chiếm Nam Bộ và Nam Trung Bộ.",
+        "Quân Pháp không thực hiện những điều đã ký trong Hiệp định Sơ bộ 6/3/1946."
+      ],
+      "correct": 0,
+      "explanation": "Tối hậu thư của Pháp (18/12/1946) đòi tước vũ khí tự vệ Hà Nội là nguyên nhân trực tiếp dẫn đến toàn quốc kháng chiến."
+    },
+    {
+      "id": "VNR202-C2A-040",
+      "type": "choice",
+      "prompt": "Cuộc kháng chiến chống thực dân Pháp của nhân dân Việt Nam trong thời kỳ 1946 - 1954 mang tính chất gì?",
+      "options": [
+        "Chính nghĩa.",
+        "Phi nghĩa.",
+        "Thỏa hiệp.",
+        "Dễ dãi."
+      ],
+      "correct": 0,
+      "explanation": "Kháng chiến chống Pháp là cuộc chiến tranh chính nghĩa, bảo vệ độc lập dân tộc."
+    },
+    {
+      "id": "VNR202-C2A-041",
+      "type": "choice",
+      "prompt": "Chiến thắng Việt Bắc thu đông năm 1947 của quân và dân ta đã làm phá sản âm mưu gì của thực dân Pháp?",
+      "options": [
+        "Đánh nhanh thắng nhanh.",
+        "Khóa chặt biên giới Việt - Trung.",
+        "Lập hành lang Đông - Tây.",
+        "Chuyển sang đánh lâu dài."
+      ],
+      "correct": 0,
+      "explanation": "Chiến thắng Việt Bắc 1947 làm phá sản chiến lược \"đánh nhanh thắng nhanh\" của Pháp."
+    },
+    {
+      "id": "VNR202-C2A-042",
+      "type": "choice",
+      "prompt": "Thắng lợi của chiến dịch Biên giới năm 1950 có ý nghĩa như thế nào đối với cuộc kháng chiến của nhân dân ta?",
+      "options": [
+        "Khai thông đường sang Trung Quốc và thế giới, mở ra bước phát triển mới của cuộc kháng chiến.",
+        "Làm phá sản âm mưu đánh nhanh thắng nhanh của thực dân Pháp.",
+        "Ta giành thế chủ động chiến lược trên chiến trường chính Bắc Bộ.",
+        "Phương án a và c đúng."
+      ],
+      "correct": 3,
+      "explanation": "Biên giới 1950 khai thông đường liên lạc với Trung Quốc và thế giới, ta giành thế chủ động trên chiến trường chính Bắc Bộ."
+    },
+    {
+      "id": "VNR202-C2A-043",
+      "type": "choice",
+      "prompt": "Nguyên nhân quyết định thắng lợi của cuộc kháng chiến chống Pháp 1945 - 1954 là?",
+      "options": [
+        "Sự ủng hộ của các nước XHCN và nhân dân tiến bộ trên thế giới.",
+        "Có hậu phương vững chắc mọi mặt.",
+        "Tinh thần chiến đấu dũng cảm của toàn quân toàn dân.",
+        "Sự lãnh đạo sáng suốt của Đảng với đường lối kháng chiến đúng đắn, sáng tạo."
+      ],
+      "correct": 3,
+      "explanation": "Nguyên nhân quyết định là sự lãnh đạo đúng đắn của Đảng với đường lối kháng chiến sáng tạo."
+    },
+    {
+      "id": "VNR202-C2A-044",
+      "type": "choice",
+      "prompt": "Nhận định nào sau đây chính xác nhất về chủ trương giải quyết những khó khăn về tài chính sau Cách mạng Tháng Tám 1945 của Đảng ta?",
+      "options": [
+        "Phát hành tiền giấy Việt Nam thay cho tiền Đông Dương của ngân hàng Đông Dương.",
+        "Phát động \"Tuần lễ vàng\", \"Quỹ độc lập\" kêu gọi nhân dân đóng góp tiền, vàng ủng hộ Chính phủ.",
+        "Thực hành tiết kiệm, chống tham ô, lãng phí.",
+        "Tịch thu tài sản của thực dân Pháp và bọn Việt gian phản quốc."
+      ],
+      "correct": 1,
+      "explanation": "\"Tuần lễ vàng\" và \"Quỹ độc lập\" là biện pháp chủ yếu dựa vào sự đóng góp của nhân dân để giải quyết tài chính."
+    },
+    {
+      "id": "VNR202-C2A-045",
+      "type": "choice",
+      "prompt": "Để bảo vệ chính quyền cách mạng non trẻ và tránh tình thế một lúc phải đối đầu với nhiều kẻ thù, từ tháng 9/1945 đến trước ngày 6/3/1946 Đảng ta đã thực hiện sách lược gì?",
+      "options": [
+        "Hòa với Pháp để đuổi Tưởng.",
+        "Nhân nhượng với Tưởng ở miền Bắc để tập trung chống Pháp ở miền Nam.",
+        "Ký với Pháp Hiệp định Sơ bộ (6/3/1946).",
+        "Thực hiện \"Bế quan tỏa cảng\" để củng cố lực lượng bên trong."
+      ],
+      "correct": 1,
+      "explanation": "Từ 9/1945 đến trước 6/3/1946, ta hòa với Tưởng ở miền Bắc để tập trung chống Pháp ở miền Nam."
+    },
+    {
+      "id": "VNR202-C2A-046",
+      "type": "choice",
+      "prompt": "Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh được phát đi vào thời điểm nào?",
+      "options": [
+        "Đêm ngày 19/12/1946.",
+        "Sáng ngày 20/12/1946.",
+        "Chiều ngày 18/12/1946.",
+        "Ngày 22/12/1946."
+      ],
+      "correct": 0,
+      "explanation": "Lời kêu gọi toàn quốc kháng chiến được phát đi đêm 19/12/1946 (đọc trên đài sáng 20/12)."
+    },
+    {
+      "id": "VNR202-C2A-047",
+      "type": "choice",
+      "prompt": "Phương châm kháng chiến chống thực dân Pháp được Đảng ta xác định là gì?",
+      "options": [
+        "Đánh nhanh, thắng nhanh.",
+        "Toàn dân, toàn diện, trường kỳ, tự lực cánh sinh và tranh thủ sự ủng hộ quốc tế.",
+        "Dựa vào sức mạnh quân sự là chính.",
+        "Vừa đánh vừa đàm, lấy ngoại giao làm mũi nhọn."
+      ],
+      "correct": 1,
+      "explanation": "Phương châm kháng chiến chống Pháp: toàn dân, toàn diện, trường kỳ, tự lực cánh sinh, tranh thủ quốc tế."
+    },
+    {
+      "id": "VNR202-C2A-048",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) đã quyết định đưa Đảng ra hoạt động công khai với tên gọi mới là gì?",
+      "options": [
+        "Đảng Cộng sản Việt Nam.",
+        "Đảng Cộng sản Đông Dương.",
+        "Đảng Lao động Việt Nam.",
+        "Đảng Nhân dân Cách mạng Việt Nam."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội II (2/1951) đưa Đảng ra công khai với tên Đảng Lao động Việt Nam."
+    },
+    {
+      "id": "VNR202-C2A-049",
+      "type": "choice",
+      "prompt": "Điểm hạn chế lớn nhất của Hiệp định Giơnevơ năm 1954 về Đông Dương đối với cách mạng Việt Nam là gì?",
+      "options": [
+        "Pháp không chịu rút quân khỏi miền Bắc Việt Nam.",
+        "Đất nước tạm thời bị chia cắt làm hai miền với hai chế độ chính trị khác nhau.",
+        "Không quy định thời gian tổ chức tổng tuyển cử thống nhất đất nước.",
+        "Mỹ được phép đưa quân đội vào miền Nam Việt Nam."
+      ],
+      "correct": 1,
+      "explanation": "Hạn chế lớn nhất là đất nước tạm thời bị chia cắt làm hai miền với hai chế độ chính trị khác nhau."
+    },
+    {
+      "id": "VNR202-C2A-050",
+      "type": "choice",
+      "prompt": "Tình thế đất nước ta ngay sau Cách mạng Tháng Tám năm 1945 được ví như thế nào?",
+      "options": [
+        "\"Thế như chẻ tre\".",
+        "\"Ngàn cân treo sợi tóc\".",
+        "\"Nước sôi lửa bỏng\".",
+        "\"Trứng chọi đá\"."
+      ],
+      "correct": 1,
+      "explanation": "Sau Cách mạng Tháng Tám, vận mệnh đất nước như \"ngàn cân treo sợi tóc\"."
+    },
+    {
+      "id": "VNR202-C2A-051",
+      "type": "choice",
+      "prompt": "Chỉ thị \"Kháng chiến kiến quốc\" của Ban Chấp hành Trung ương Đảng (25/11/1945) đã xác định khẩu hiệu cách mạng của nước ta lúc này là gì?",
+      "options": [
+        "\"Độc lập dân tộc và người cày có ruộng\".",
+        "\"Dân tộc trên hết, Tổ quốc trên hết\".",
+        "\"Không có gì quý hơn độc lập, tự do\".",
+        "\"Tất cả cho tiền tuyến, tất cả để chiến thắng\"."
+      ],
+      "correct": 1,
+      "explanation": "Chỉ thị \"Kháng chiến kiến quốc\" nêu khẩu hiệu \"Dân tộc trên hết, Tổ quốc trên hết\"."
+    },
+    {
+      "id": "VNR202-C2A-052",
+      "type": "choice",
+      "prompt": "Biện pháp căn bản, lâu dài để giải quyết nạn đói sau Cách mạng Tháng Tám 1945 được Đảng và Chính phủ thực hiện là gì?",
+      "options": [
+        "Lập \"Hũ gạo cứu đói\", tổ chức \"Ngày đồng tâm\".",
+        "Tăng gia sản xuất, thực hành tiết kiệm, chia lại ruộng đất công cho nông dân.",
+        "Nhập khẩu lương thực từ nước ngoài.",
+        "Bãi bỏ hoàn toàn các loại thuế trong nông nghiệp."
+      ],
+      "correct": 1,
+      "explanation": "Biện pháp lâu dài chống giặc đói là tăng gia sản xuất, thực hành tiết kiệm, chia lại ruộng đất công."
+    },
+    {
+      "id": "VNR202-C2A-053",
+      "type": "choice",
+      "prompt": "Nha Bình dân học vụ được thành lập vào tháng 9/1945 nhằm giải quyết nhiệm vụ cấp bách nào của đất nước?",
+      "options": [
+        "Diệt giặc đói.",
+        "Diệt giặc dốt (xóa nạn mù chữ).",
+        "Diệt giặc ngoại xâm.",
+        "Giải quyết khó khăn về tài chính."
+      ],
+      "correct": 1,
+      "explanation": "Nha Bình dân học vụ (9/1945) nhằm diệt giặc dốt, xóa nạn mù chữ."
+    },
+    {
+      "id": "VNR202-C2A-054",
+      "type": "choice",
+      "prompt": "Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được Quốc hội khóa I thông qua vào thời gian nào?",
+      "options": [
+        "Ngày 6/1/1946.",
+        "Ngày 2/3/1946.",
+        "Ngày 9/11/1946.",
+        "Ngày 19/12/1946."
+      ],
+      "correct": 2,
+      "explanation": "Hiến pháp đầu tiên của nước VNDCCH được Quốc hội khóa I thông qua ngày 9/11/1946."
+    },
+    {
+      "id": "VNR202-C2A-055",
+      "type": "choice",
+      "prompt": "Bản Tạm ước (14/9/1946) được Chủ tịch Hồ Chí Minh ký với đại diện Chính phủ Pháp tại đâu?",
+      "options": [
+        "Hà Nội.",
+        "Đà Lạt.",
+        "Phôngtennơblô.",
+        "Pari."
+      ],
+      "correct": 3,
+      "explanation": "Tạm ước 14/9/1946 được Hồ Chí Minh ký tại Pari, tranh thủ thêm thời gian hòa hoãn."
+    },
+    {
+      "id": "VNR202-C2A-056",
+      "type": "choice",
+      "prompt": "Ba văn kiện lịch sử phản ánh đường lối kháng chiến toàn quốc chống thực dân Pháp của Đảng ta cuối năm 1946 đầu năm 1947 là gì?",
+      "options": [
+        "Chỉ thị \"Kháng chiến kiến quốc\", Tuyên ngôn Độc lập, Hiệp định Sơ bộ.",
+        "Chỉ thị \"Toàn dân kháng chiến\" của Ban Thường vụ Trung ương Đảng, \"Lời kêu gọi toàn quốc kháng chiến\" của Chủ tịch Hồ Chí Minh và tác phẩm \"Kháng chiến nhất định thắng lợi\" của Trường Chinh.",
+        "Chỉ thị \"Nhật - Pháp bắn nhau và hành động của chúng ta\", Quân lệnh số 1, Lời kêu gọi toàn quốc kháng chiến.",
+        "Chính cương Đảng Lao động Việt Nam, Báo cáo chính trị tại Đại hội II, Lời kêu gọi toàn quốc kháng chiến."
+      ],
+      "correct": 1,
+      "explanation": "Ba văn kiện: Chỉ thị \"Toàn dân kháng chiến\" (12/12/1946), Lời kêu gọi toàn quốc kháng chiến (19/12/1946), tác phẩm \"Kháng chiến nhất định thắng lợi\" (1947)."
+    },
+    {
+      "id": "VNR202-C2A-057",
+      "type": "choice",
+      "prompt": "Cuộc chiến đấu giam chân quân Pháp ở các đô thị phía Bắc vĩ tuyến 16 (từ 19/12/1946 đến 17/2/1947), tiêu biểu là tại Hà Nội, có ý nghĩa quan trọng nhất là gì?",
+      "options": [
+        "Tiêu diệt toàn bộ sinh lực quân viễn chinh Pháp tại miền Bắc.",
+        "Tạo điều kiện để cả nước chuyển sang thời chiến và bảo vệ an toàn cho các cơ quan đầu não kháng chiến rút lên căn cứ địa Việt Bắc.",
+        "Buộc thực dân Pháp phải ngồi vào bàn đàm phán chấm dứt chiến tranh.",
+        "Giải phóng hoàn toàn các thành phố lớn ở miền Bắc."
+      ],
+      "correct": 1,
+      "explanation": "Cuộc chiến đấu ở các đô thị giam chân địch, tạo điều kiện để cả nước chuyển sang thời chiến, cơ quan đầu não rút về căn cứ an toàn."
+    },
+    {
+      "id": "VNR202-C2A-058",
+      "type": "choice",
+      "prompt": "Chiến dịch Việt Bắc Thu - Đông năm 1947 diễn ra nhằm đánh bại cuộc tiến công của thực dân Pháp lên căn cứ địa Việt Bắc do ai chỉ huy?",
+      "options": [
+        "Tướng Nava.",
+        "Tướng Đờ Lát đơ Tátxinhi.",
+        "Tướng Bôlae và Valuy.",
+        "Tướng Lơcléc."
+      ],
+      "correct": 2,
+      "explanation": "Cuộc tiến công lên Việt Bắc (1947) do tướng Bôlae và Valuy chỉ huy."
+    },
+    {
+      "id": "VNR202-C2A-059",
+      "type": "choice",
+      "prompt": "Sau thất bại ở Việt Bắc Thu - Đông 1947, thực dân Pháp buộc phải chuyển sang chiến lược quân sự nào ở Đông Dương?",
+      "options": [
+        "Đánh nhanh, thắng nhanh.",
+        "Đánh lâu dài, thực hiện chính sách \"dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh\".",
+        "Chiến tranh cục bộ.",
+        "Việt Nam hóa chiến tranh."
+      ],
+      "correct": 1,
+      "explanation": "Sau thất bại ở Việt Bắc, Pháp chuyển sang đánh lâu dài, \"dùng người Việt đánh người Việt\"."
+    },
+    {
+      "id": "VNR202-C2A-060",
+      "type": "choice",
+      "prompt": "Trong chiến dịch Biên giới Thu - Đông năm 1950, trận đánh mở màn then chốt giành thắng lợi vang dội diễn ra ở đâu?",
+      "options": [
+        "Cao Bằng.",
+        "Lạng Sơn.",
+        "Đông Khê.",
+        "Thất Khê."
+      ],
+      "correct": 2,
+      "explanation": "Trận Đông Khê mở màn chiến dịch Biên giới 1950."
+    },
+    {
+      "id": "VNR202-C2A-061",
+      "type": "choice",
+      "prompt": "Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội đại biểu toàn quốc lần thứ II (2/1951) xác định tính chất của xã hội Việt Nam lúc này gồm ba tính chất nào?",
+      "options": [
+        "Thuộc địa, nửa phong kiến và tư bản chủ nghĩa.",
+        "Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến.",
+        "Xã hội chủ nghĩa, dân chủ nhân dân và độc lập.",
+        "Phong kiến, thuộc địa và dân chủ mới."
+      ],
+      "correct": 1,
+      "explanation": "Chính cương Đảng Lao động Việt Nam xác định xã hội Việt Nam có tính chất dân chủ nhân dân, một phần thuộc địa và nửa phong kiến."
+    },
+    {
+      "id": "VNR202-C2A-062",
+      "type": "choice",
+      "prompt": "Đối tượng chính của cách mạng Việt Nam được xác định trong Chính cương Đảng Lao động Việt Nam (2/1951) là ai?",
+      "options": [
+        "Giai cấp địa chủ phong kiến.",
+        "Chủ nghĩa đế quốc xâm lược (cụ thể là đế quốc Pháp và can thiệp Mỹ) và phong kiến phản động.",
+        "Giai cấp tư sản mại bản.",
+        "Thực dân Anh và phát xít Nhật."
+      ],
+      "correct": 1,
+      "explanation": "Chính cương 1951 xác định đối tượng chính là đế quốc xâm lược Pháp và can thiệp Mỹ."
+    },
+    {
+      "id": "VNR202-C2A-063",
+      "type": "choice",
+      "prompt": "Để bồi dưỡng sức dân, nhất là nông dân, trong những năm 1951 - 1953, Đảng và Chính phủ đã thực hiện chính sách gì ở vùng tự do?",
+      "options": [
+        "Chia toàn bộ ruộng đất của địa chủ cho nông dân.",
+        "Thực hiện giảm tô, giảm tức và phát động quần chúng triệt để giảm tô, thực hiện cải cách ruộng đất.",
+        "Xóa bỏ hoàn toàn quyền sở hữu tư nhân về ruộng đất.",
+        "Đưa toàn bộ nông dân vào làm việc trong các nông trường quốc doanh."
+      ],
+      "correct": 1,
+      "explanation": "Giai đoạn 1951–1953 thực hiện giảm tô, giảm tức, phát động quần chúng để bồi dưỡng sức dân."
+    },
+    {
+      "id": "VNR202-C2A-064",
+      "type": "choice",
+      "prompt": "Phương châm tác chiến của ta trong chiến dịch lịch sử Điện Biên Phủ (1954) được Đại tướng Võ Nguyên Giáp quyết định thay đổi từ \"đánh nhanh, thắng nhanh\" sang phương châm nào?",
+      "options": [
+        "\"Đánh chắc, tiến chắc\".",
+        "\"Đánh du kích, tiêu hao sinh lực địch\".",
+        "\"Đánh điểm, diệt viện\".",
+        "\"Thần tốc, táo bạo, bất ngờ, chắc thắng\"."
+      ],
+      "correct": 0,
+      "explanation": "Võ Nguyên Giáp quyết định chuyển phương châm từ \"đánh nhanh, giải quyết nhanh\" sang \"đánh chắc, tiến chắc\"."
+    },
+    {
+      "id": "VNR202-C2A-065",
+      "type": "choice",
+      "prompt": "Chiến dịch lịch sử Điện Biên Phủ (1954) diễn ra qua mấy đợt tiến công và kết thúc vào ngày tháng năm nào?",
+      "options": [
+        "2 đợt, kết thúc ngày 30/4/1954.",
+        "3 đợt, kết thúc ngày 7/5/1954.",
+        "4 đợt, kết thúc ngày 21/7/1954.",
+        "3 đợt, kết thúc ngày 19/5/1954."
+      ],
+      "correct": 1,
+      "explanation": "Chiến dịch Điện Biên Phủ gồm 3 đợt tiến công, kết thúc ngày 7/5/1954."
+    },
+    {
+      "id": "VNR202-C2A-066",
+      "type": "choice",
+      "prompt": "Ý nghĩa quốc tế to lớn của chiến thắng Điện Biên Phủ (1954) là gì?",
+      "options": [
+        "Giáng đòn quyết định vào ý chí xâm lược của thực dân Pháp, làm sụp đổ chủ nghĩa thực dân cũ trên phạm vi toàn thế giới, cổ vũ mạnh mẽ phong trào giải phóng dân tộc.",
+        "Đánh bại hoàn toàn chủ nghĩa thực dân mới của đế quốc Mỹ.",
+        "Giải phóng hoàn toàn ba nước Đông Dương khỏi ách thống trị của ngoại bang.",
+        "Buộc Mỹ phải rút hết quân đội khỏi khu vực châu Á - Thái Bình Dương."
+      ],
+      "correct": 0,
+      "explanation": "Điện Biên Phủ cổ vũ phong trào giải phóng dân tộc, mở đầu sự sụp đổ của chủ nghĩa thực dân cũ."
+    },
+    {
+      "id": "VNR202-C2A-067",
+      "type": "choice",
+      "prompt": "Sau Hiệp định Giơnevơ (7/1954), miền Bắc nước ta được hoàn toàn giải phóng vào thời gian nào?",
+      "options": [
+        "Ngày 10/10/1954 (giải phóng Thủ đô Hà Nội).",
+        "Ngày 16/5/1955 (toán lính Pháp cuối cùng rút khỏi đảo Cát Bà, Hải Phòng).",
+        "Ngày 21/7/1954.",
+        "Ngày 1/1/1955."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 16/5/1955 toán lính Pháp cuối cùng rút khỏi Cát Bà, miền Bắc hoàn toàn giải phóng."
+    },
+    {
+      "id": "VNR202-C2A-068",
+      "type": "choice",
+      "prompt": "Sự kiện nào đánh dấu bước ngoặt mở đầu thời kỳ nhân dân Việt Nam tiến hành kháng chiến chống thực dân Pháp xâm lược trên phạm vi cả nước?",
+      "options": [
+        "Ngày 23/9/1945 (Nam Bộ kháng chiến).",
+        "Ngày 6/3/1946 (Ký Hiệp định Sơ bộ).",
+        "Ngày 19/12/1946 (Toàn quốc kháng chiến bùng nổ).",
+        "Ngày 7/10/1947 (Chiến dịch Việt Bắc Thu - Đông)."
+      ],
+      "correct": 2,
+      "explanation": "Ngày 19/12/1946 toàn quốc kháng chiến bùng nổ, mở đầu kháng chiến chống Pháp trên cả nước."
+    },
+    {
+      "id": "VNR202-C2A-069",
+      "type": "choice",
+      "prompt": "Thắng lợi nào của quân và dân ta đã làm phá sản hoàn toàn kế hoạch Rơve của thực dân Pháp?",
+      "options": [
+        "Chiến dịch Việt Bắc Thu - Đông 1947.",
+        "Chiến dịch Biên giới Thu - Đông 1950.",
+        "Chiến dịch Hòa Bình Đông - Xuân 1951 - 1952.",
+        "Chiến dịch Tây Bắc Thu - Đông 1952."
+      ],
+      "correct": 1,
+      "explanation": "Chiến dịch Biên giới 1950 làm phá sản kế hoạch Rơve của Pháp."
+    },
+    {
+      "id": "VNR202-C2A-070",
+      "type": "choice",
+      "prompt": "Tại sao trong giai đoạn 1945 - 1946, Đảng và Chủ tịch Hồ Chí Minh lại quyết định tuyên bố Đảng Cộng sản Đông Dương \"tự giải tán\" (11/11/1945) và rút vào hoạt động bí mật?",
+      "options": [
+        "Để tránh mũi nhọn tiến công của kẻ thù (quân Tưởng và tay sai), gạt bỏ sự nghi kỵ và tập hợp rộng rãi mọi lực lượng yêu nước trong khối đại đoàn kết toàn dân.",
+        "Vì Đảng đã hoàn thành sứ mệnh lịch sử của mình.",
+        "Do nội bộ Đảng xảy ra chia rẽ nghiêm trọng không thể thống nhất.",
+        "Theo yêu cầu bắt buộc của Hiệp định Sơ bộ ký với Pháp."
+      ],
+      "correct": 0,
+      "explanation": "Tháng 11/1945, Đảng tuyên bố \"tự giải tán\" (thực chất rút vào hoạt động bí mật) để tránh mũi nhọn tấn công của kẻ thù."
+    },
+    {
+      "id": "VNR202-C2A-071",
+      "type": "choice",
+      "prompt": "Chiến dịch nào được coi là bước ngoặt mở đầu cho giai đoạn phản công và tiến công chiến lược của quân và dân ta trong cuộc kháng chiến chống thực dân Pháp (1945 - 1954)?",
+      "options": [
+        "Chiến dịch Việt Bắc Thu - Đông 1947.",
+        "Chiến dịch Biên giới Thu - Đông 1950.",
+        "Chiến dịch Hòa Bình Đông - Xuân 1951 - 1952.",
+        "Chiến dịch Điện Biên Phủ 1954."
+      ],
+      "correct": 1,
+      "explanation": "Biên giới 1950 mở đầu giai đoạn ta giành quyền chủ động, chuyển sang phản công và tiến công."
+    },
+    {
+      "id": "VNR202-C2A-072",
+      "type": "choice",
+      "prompt": "Khó khăn nào được coi là nghiêm trọng và nguy hiểm nhất đối với chính quyền cách mạng non trẻ ngay sau Cách mạng Tháng Tám năm 1945?",
+      "options": [
+        "Nạn đói làm hơn 2 triệu người chết.",
+        "Hơn 90% dân số mù chữ.",
+        "Ngân sách nhà nước trống rỗng.",
+        "Nạn ngoại xâm và nội phản câu kết với nhau đe dọa trực tiếp đến nền độc lập dân tộc."
+      ],
+      "correct": 3,
+      "explanation": "Nguy hiểm nhất là giặc ngoài và thù trong câu kết, đe dọa chính quyền cách mạng."
+    },
+    {
+      "id": "VNR202-C2A-073",
+      "type": "choice",
+      "prompt": "Hiệp định Sơ bộ (6/3/1946) được ký kết giữa đại diện Chính phủ Việt Nam Dân chủ Cộng hòa (Hồ Chí Minh) với đại diện Chính phủ Pháp là ai?",
+      "options": [
+        "Đô đốc Đácgiăngliơ.",
+        "Tướng Lơcléc.",
+        "Giăng Xanh-tơ-ni (J. Sainteny).",
+        "Cao ủy Bôlae."
+      ],
+      "correct": 2,
+      "explanation": "Hồ Chí Minh ký Hiệp định Sơ bộ với J. Sainteny (Giăng Xanh-tơ-ni)."
+    },
+    {
+      "id": "VNR202-C2A-074",
+      "type": "choice",
+      "prompt": "Vì sao Đảng và Chính phủ ta chọn giải pháp hòa hoãn với Pháp thông qua Hiệp định Sơ bộ ngày 6/3/1946?",
+      "options": [
+        "Vì lực lượng quân sự của Pháp ở miền Bắc quá mạnh không thể đánh bại.",
+        "Để đuổi nhanh 20 vạn quân Tưởng và tay sai ra khỏi miền Bắc, đồng thời tranh thủ thời gian hòa bình quý báu để củng cố và chuẩn bị lực lượng cho cuộc kháng chiến lâu dài.",
+        "Vì Chính phủ Pháp đã cam kết trao trả độc lập hoàn toàn cho Việt Nam.",
+        "Theo yêu cầu của các nước Đồng minh tại Hội nghị Pốtxđam."
+      ],
+      "correct": 1,
+      "explanation": "Hòa hoãn với Pháp để nhanh chóng đẩy 20 vạn quân Tưởng và tay sai ra khỏi miền Bắc."
+    },
+    {
+      "id": "VNR202-C2A-075",
+      "type": "choice",
+      "prompt": "Trong đường lối kháng chiến chống thực dân Pháp (1946 - 1954), nội dung \"kháng chiến toàn diện\" được hiểu là kháng chiến trên tất cả các mặt trận nào?",
+      "options": [
+        "Quân sự, chính trị, kinh tế, văn hóa, ngoại giao.",
+        "Rừng núi, đồng bằng và đô thị.",
+        "Miền Bắc, miền Trung và miền Nam.",
+        "Bộ đội chủ lực, bộ đội địa phương và dân quân du kích."
+      ],
+      "correct": 0,
+      "explanation": "Kháng chiến toàn diện là đánh địch trên mọi mặt: quân sự, chính trị, kinh tế, văn hóa, ngoại giao."
+    },
+    {
+      "id": "VNR202-C2A-076",
+      "type": "choice",
+      "prompt": "Chiến dịch nào trong kháng chiến chống Pháp được coi là chiến dịch tiến công quy mô lớn đầu tiên của bộ đội chủ lực ta?",
+      "options": [
+        "Chiến dịch Việt Bắc Thu - Đông 1947.",
+        "Chiến dịch Biên giới Thu - Đông 1950.",
+        "Chiến dịch Tây Bắc 1952.",
+        "Chiến dịch Thượng Lào 1953."
+      ],
+      "correct": 1,
+      "explanation": "Biên giới 1950 là chiến dịch tiến công quy mô lớn đầu tiên của bộ đội chủ lực ta."
+    },
+    {
+      "id": "VNR202-C2A-077",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ II của Đảng (2/1951) được tổ chức tại địa điểm nào?",
+      "options": [
+        "Pác Bó (Cao Bằng).",
+        "Chiêm Hóa (Tuyên Quang).",
+        "Định Hóa (Thái Nguyên).",
+        "Thủ đô Hà Nội."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội II họp tại Chiêm Hóa, Tuyên Quang (2/1951)."
+    },
+    {
+      "id": "VNR202-C2A-078",
+      "type": "choice",
+      "prompt": "Sau Đại hội II (2/1951), ở mỗi nước Việt Nam, Lào, Campuchia đều thành lập một đảng cách mạng riêng; ở Việt Nam Đảng lấy tên là gì?",
+      "options": [
+        "Đảng Cộng sản Việt Nam.",
+        "Đảng Cộng sản Đông Dương.",
+        "Đảng Lao động Việt Nam.",
+        "Đảng Nhân dân Cách mạng Việt Nam."
+      ],
+      "correct": 2,
+      "explanation": "Ở Việt Nam, Đảng ra công khai với tên Đảng Lao động Việt Nam."
+    },
+    {
+      "id": "VNR202-C2A-079",
+      "type": "choice",
+      "prompt": "Bộ Chính trị Trung ương Đảng quyết định mở chiến dịch Điện Biên Phủ và cử Đại tướng Võ Nguyên Giáp làm Tư lệnh kiêm Bí thư Đảng ủy chiến dịch vào thời gian nào?",
+      "options": [
+        "Tháng 9/1953.",
+        "Tháng 12/1953.",
+        "Tháng 3/1954.",
+        "Tháng 5/1954."
+      ],
+      "correct": 1,
+      "explanation": "Tháng 12/1953 Bộ Chính trị quyết định mở chiến dịch Điện Biên Phủ, cử Võ Nguyên Giáp làm Chỉ huy trưởng."
+    },
+    {
+      "id": "VNR202-C2A-080",
+      "type": "choice",
+      "prompt": "Thắng lợi của chiến dịch Điện Biên Phủ (7/5/1954) đã trực tiếp buộc thực dân Pháp phải làm gì?",
+      "options": [
+        "Rút ngay lập tức toàn bộ quân đội khỏi miền Nam Việt Nam.",
+        "Ký Hiệp định Giơnevơ về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương (21/7/1954).",
+        "Bồi thường toàn bộ thiệt hại chiến tranh cho nhân dân Việt Nam.",
+        "Công nhận Việt Nam là một nước xã hội chủ nghĩa thống nhất."
+      ],
+      "correct": 1,
+      "explanation": "Thắng lợi Điện Biên Phủ trực tiếp buộc Pháp ký Hiệp định Giơnevơ (21/7/1954)."
+    },
+    {
+      "id": "VNR202-C2A-081",
+      "type": "choice",
+      "prompt": "Trong giai đoạn từ tháng 9/1945 đến tháng 12/1946, sách lược ngoại giao của Đảng và Chủ tịch Hồ Chí Minh đối với các thế lực ngoại xâm thể hiện nghệ thuật gì?",
+      "options": [
+        "\"Dĩ bất biến, ứng vạn biến\" - kiên định nguyên tắc độc lập dân tộc nhưng mềm dẻo, linh hoạt về sách lược để phân hóa kẻ thù, tránh đối đầu cùng lúc với nhiều kẻ thù mạnh.",
+        "Nhân nhượng vô điều kiện để duy trì hòa bình bằng mọi giá.",
+        "Tấn công quân sự đồng loạt vào cả quân Tưởng và quân Pháp.",
+        "Nhờ sự can thiệp quân sự của Liên Hợp Quốc để giải quyết tranh chấp."
+      ],
+      "correct": 0,
+      "explanation": "Sách lược \"dĩ bất biến, ứng vạn biến\": giữ vững độc lập nhưng mềm dẻo để phân hóa kẻ thù."
+    },
+    {
+      "id": "VNR202-C2A-082",
+      "type": "choice",
+      "prompt": "Nội dung cốt lõi trong đường lối kháng chiến chống thực dân Pháp của Đảng ta (1946 - 1954) là gì?",
+      "options": [
+        "Kháng chiến toàn dân, toàn diện, trường kỳ, tự lực cánh sinh và tranh thủ sự ủng hộ quốc tế.",
+        "Đánh nhanh thắng nhanh, tập trung toàn bộ lực lượng vào một trận quyết chiến duy nhất.",
+        "Dựa vào sự viện trợ quân sự của nước ngoài là chủ yếu.",
+        "Chỉ tiến hành đấu tranh du kích ở vùng nông thôn và rừng núi."
+      ],
+      "correct": 0,
+      "explanation": "Đường lối kháng chiến chống Pháp: toàn dân, toàn diện, trường kỳ, tự lực cánh sinh, tranh thủ quốc tế."
+    },
+    {
+      "id": "VNR202-C2A-083",
+      "type": "choice",
+      "prompt": "Thắng lợi của chiến dịch nào đã mở ra bước phát triển mới của cuộc kháng chiến chống Pháp, đưa quân và dân ta chuyển sang thế tiến công chiến lược trên chiến trường chính Bắc Bộ?",
+      "options": [
+        "Chiến dịch Biên giới Thu - Đông 1950.",
+        "Chiến dịch Việt Bắc Thu - Đông 1947.",
+        "Chiến dịch Hòa Bình 1951 - 1952.",
+        "Chiến dịch Trung Lào 1953."
+      ],
+      "correct": 0,
+      "explanation": "Biên giới 1950 đưa ta giành thế chủ động trên chiến trường chính Bắc Bộ."
+    },
+    {
+      "id": "VNR202-C2A-084",
+      "type": "choice",
+      "prompt": "Ý nghĩa lịch sử quan trọng nhất của cuộc kháng chiến chống thực dân Pháp thắng lợi (1945 - 1954) đối với dân tộc Việt Nam là gì?",
+      "options": [
+        "Bảo vệ và phát triển thành quả Cách mạng Tháng Tám, giải phóng hoàn toàn miền Bắc, tạo cơ sở vững chắc để miền Bắc tiến lên chủ nghĩa xã hội và làm hậu phương cho cuộc đấu tranh giải phóng miền Nam.",
+        "Giải phóng hoàn toàn cả hai miền Nam - Bắc và thống nhất đất nước.",
+        "Đánh bại hoàn toàn chủ nghĩa thực dân mới của đế quốc Mỹ.",
+        "Đưa Việt Nam trở thành nước công nghiệp phát triển ở Đông Nam Á."
+      ],
+      "correct": 0,
+      "explanation": "Kháng chiến chống Pháp thắng lợi giải phóng miền Bắc, tạo cơ sở để miền Bắc đi lên CNXH, làm hậu phương cho miền Nam."
+    }
+  ]
+}

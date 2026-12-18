@@ -1,0 +1,1369 @@
+{
+  "id": "VNR202-C3C",
+  "title": "VNR202 — Chương 3.3 — CNH, HĐH & hội nhập (1996–nay)",
+  "questions": [
+    {
+      "id": "VNR202-C3C-001",
+      "type": "choice",
+      "prompt": "Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay. Được Văn kiện Đại hội đại biểu toàn quốc lần thứ mấy của Đảng khẳng định?",
+      "options": [
+        "Đại hội 12.",
+        "Đại hội 13.",
+        "Đại hội 11.",
+        "Đại hội 10."
+      ],
+      "correct": 1,
+      "explanation": "Văn kiện Đại hội XIII (2021) tổng kết 35 năm đổi mới và khẳng định đất nước chưa bao giờ có được cơ đồ, tiềm lực, vị thế như ngày nay."
+    },
+    {
+      "id": "VNR202-C3C-002",
+      "type": "choice",
+      "prompt": "Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045 là của Nghị quyết Hội nghị Trung ương khóa mấy ban hành?",
+      "options": [
+        "Hội nghị Trung ương 4 khóa XII ra Nghị quyết số 04-NQ/TW ngày 30/10/2016",
+        "Nghị quyết Hội nghị Trung ương 4 khóa X tháng 6/2009",
+        "Hội nghị Trung ương 8 khóa XII ra Nghị quyết số 36-NQ/TW ngày 22/10/2018",
+        "Hội nghị Trung ương 5 khóa XII ra Nghị quyết số 10-NQ/TW ngày 3/6/2017"
+      ],
+      "correct": 2,
+      "explanation": "Nghị quyết 36-NQ/TW (Trung ương 8 khóa XII, 22/10/2018) là Chiến lược phát triển bền vững kinh tế biển đến 2030, tầm nhìn 2045."
+    },
+    {
+      "id": "VNR202-C3C-003",
+      "type": "choice",
+      "prompt": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ XIII của Đảng Cộng sản Việt Nam là? (Lựa chọn phương án đúng nhất).",
+      "options": [
+        "Tăng cường chỉnh đốn Đảng và hệ thống chính trị trong sạch vững mạnh, khơi dậy khát vọng phát triển đất nước, phát huy ý chí, sức mạnh đại đoàn kết toàn dân tộc kết hợp sức mạnh thời đại, tiếp tục đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới, xây dựng và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa, giữ vững môi trường hòa bình, ổn định, phấn đấu đến giữa thế kỷ XXI nước ta trở thành nước phát triển theo định hướng xã hội chủ nghĩa",
+        "Tăng cường xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh, khơi dậy khát vọng phát triển đất nước, phát huy ý chí, sức mạnh đại đoàn kết toàn dân tộc kết hợp sức mạnh thời đại",
+        "Tiếp tục đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới, xây dựng và bảo vệ vững chắc Tổ quốc, giữ vững môi trường hòa bình, ổn định, phấn đấu đến giữa thế kỷ XXI…"
+      ],
+      "correct": 0,
+      "explanation": "Đây là chủ đề đầy đủ của Đại hội XIII; hai phương án kia chỉ là một phần của chủ đề."
+    },
+    {
+      "id": "VNR202-C3C-004",
+      "type": "choice",
+      "prompt": "Phương án nào đúng nhất nói khái quát về thành tựu của đất nước qua 35 năm đổi mới dưới sự lãnh đạo của Đảng?",
+      "options": [
+        "Đất nước ta chưa khi nào có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay nếu không có Đảng lãnh đạo",
+        "Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay",
+        "Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay nếu không có Đảng quản lý, Nhà nước lãnh đạo"
+      ],
+      "correct": 1,
+      "explanation": "Nhận định nguyên văn của Đại hội XIII là \"chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay\"; các phương án kia thêm bớt ý."
+    },
+    {
+      "id": "VNR202-C3C-005",
+      "type": "choice",
+      "prompt": "Thành tựu nổi bật nhất về đối ngoại trong đại hội Đảng lần thứ 6 là gì?",
+      "options": [
+        "Bình thường hóa quan hệ với Trung Quốc.",
+        "Bình thường hóa quan hệ với Mỹ.",
+        "Ổn định tình hình biên giới Tây Nam, rút toàn bộ quân tình nguyện Việt Nam về nước.",
+        "Phương án a và c đúng."
+      ],
+      "correct": 2,
+      "explanation": "Sau Đại hội VI, ta rút toàn bộ quân tình nguyện khỏi Campuchia (9/1989), ổn định biên giới Tây Nam; bình thường hóa với Trung Quốc (1991) và Mỹ (1995) diễn ra sau đó."
+    },
+    {
+      "id": "VNR202-C3C-006",
+      "type": "choice",
+      "prompt": "Ngày nay, Đảng có chủ trương gì để đón đầu sức mạnh thời đại?",
+      "options": [
+        "Thúc đẩy hợp tác với các nước lớn, các nước láng giềng.",
+        "Có quan hệ hữu nghị hợp tác với tất cả các nước trong cộng đồng quốc tế.",
+        "Thực hiện đường lối đối ngoại độc lập, tự chủ, hòa bình hữu nghị hợp tác và phát triển, chủ động tích cực hội nhập quốc tế.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 2,
+      "explanation": "Đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển, chủ động hội nhập là cách tranh thủ sức mạnh thời đại."
+    },
+    {
+      "id": "VNR202-C3C-007",
+      "type": "choice",
+      "prompt": "Bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại được thể hiện trong Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH bổ sung phát triển 2011 như thế nào?",
+      "options": [
+        "Quan hệ hữu nghị với các nước láng giềng, các nước anh em.",
+        "Chú trọng quan hệ với các nước lớn.",
+        "Phát triển song song đối ngoại nhà nước và ngoại giao nhân dân.",
+        "Cương lĩnh xác định đặc trưng về đối ngoại của CNXH có quan hệ hữu nghị hợp tác với các nước trên thế giới."
+      ],
+      "correct": 3,
+      "explanation": "Cương lĩnh 2011 có đặc trưng về đối ngoại: có quan hệ hữu nghị và hợp tác với các nước trên thế giới."
+    },
+    {
+      "id": "VNR202-C3C-008",
+      "type": "choice",
+      "prompt": "Việt Nam gia nhập Tổ chức Thương mại Thế giới WTO vào thời gian nào?",
+      "options": [
+        "Năm 1977.",
+        "Năm 1995.",
+        "Năm 1996.",
+        "Năm 2006."
+      ],
+      "correct": 3,
+      "explanation": "Việt Nam được kết nạp vào WTO ngày 7/11/2006 (chính thức là thành viên từ 11/1/2007)."
+    },
+    {
+      "id": "VNR202-C3C-009",
+      "type": "choice",
+      "prompt": "Đại hội Đảng VIII lần đầu tiên đưa ra quan điểm đánh dấu sự đổi mới căn bản toàn diện về công nghiệp hóa, hiện đại hóa đó là?",
+      "options": [
+        "Công nghiệp hóa phải gắn phát triển kinh tế tri thức.",
+        "Công nghiệp hóa là sự nghiệp của toàn dân và của mọi thành phần kinh tế.",
+        "Công nghiệp hóa là sự nghiệp của các doanh nghiệp nhà nước.",
+        "CNH, HĐH là sự nghiệp của Đảng và Nhà nước."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội VIII khẳng định công nghiệp hóa là sự nghiệp của toàn dân, của mọi thành phần kinh tế, không chỉ của Nhà nước."
+    },
+    {
+      "id": "VNR202-C3C-010",
+      "type": "choice",
+      "prompt": "Điều kiện để Đại hội Đảng VIII quyết định đẩy mạnh CNH, HĐH đó là?",
+      "options": [
+        "Nước ta cơ bản ra khỏi khủng hoảng KTXH.",
+        "Nhiệm vụ xây dựng tiền đề cho CNH cơ bản hoàn thành.",
+        "Đất nước có tiềm lực kinh tế vững mạnh.",
+        "Các nhận định a và b đúng."
+      ],
+      "correct": 3,
+      "explanation": "Đại hội VIII quyết định đẩy mạnh CNH, HĐH khi nước ta cơ bản ra khỏi khủng hoảng và hoàn thành nhiệm vụ chuẩn bị tiền đề."
+    },
+    {
+      "id": "VNR202-C3C-011",
+      "type": "choice",
+      "prompt": "Hội nghị TW2 khóa VIII tháng 12/1996 ban hành 2 nghị quyết quan trọng về khoa học giáo dục và khoa học công nghệ, trong đó nhấn mạnh?",
+      "options": [
+        "Giáo dục đào tạo cùng với khoa học công nghệ là quốc sách hàng đầu.",
+        "Giáo dục đào tạo cùng với khoa học công nghệ giữ vai trò then chốt.",
+        "Giáo dục đào tạo cùng với khoa học công nghệ là lĩnh vực quan trọng.",
+        "Giáo dục đào tạo cùng với khoa học công nghệ là lĩnh vực đi đầu."
+      ],
+      "correct": 0,
+      "explanation": "Hội nghị Trung ương 2 khóa VIII xác định giáo dục – đào tạo cùng khoa học – công nghệ là quốc sách hàng đầu."
+    },
+    {
+      "id": "VNR202-C3C-012",
+      "type": "choice",
+      "prompt": "Nghị quyết nào được ví như tuyên ngôn văn hóa của Đảng trong thời kỳ đẩy mạnh CNH, HĐH đất nước?",
+      "options": [
+        "Nghị quyết Hội nghị TW5 khóa VIII.",
+        "Nghị quyết Hội nghị TW7 khóa VI.",
+        "Nghị quyết Hội nghị TW6 khóa VII.",
+        "Nghị quyết Hội nghị TW8 khóa VIII."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 5 khóa VIII (7/1998) về nền văn hóa tiên tiến, đậm đà bản sắc dân tộc được ví như \"tuyên ngôn văn hóa\" thời kỳ mới."
+    },
+    {
+      "id": "VNR202-C3C-013",
+      "type": "choice",
+      "prompt": "Đại hội Đảng IX được tổ chức ở thời gian nào, ở đâu, ai làm Tổng bí thư ĐCSVN ở nhiệm kỳ IX?",
+      "options": [
+        "Tháng 4/2001 tại Hà Nội, Tổng bí thư là Nông Đức Mạnh.",
+        "Tháng 7/2002 tại Hà Nội, Tổng bí thư là Nguyễn Phú Trọng.",
+        "Tháng 6/2000 tại Hà Nội, Tổng bí thư là Lê Khả Phiêu.",
+        "Tháng 6/2003 tại Hà Nội, Tổng bí thư là Lê Khả Phiêu."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội IX họp tháng 4/2001 tại Hà Nội, bầu Nông Đức Mạnh làm Tổng Bí thư."
+    },
+    {
+      "id": "VNR202-C3C-014",
+      "type": "choice",
+      "prompt": "Mô hình kinh tế tổng quát ở Việt Nam được xác định tại Đại hội Đảng lần thứ IX đó là:",
+      "options": [
+        "Nền kinh tế hàng hóa nhiều thành phần.",
+        "Nền kinh tế thị trường.",
+        "Nền kinh tế hội nhập quốc tế.",
+        "Nền kinh tế thị trường định hướng XHCN."
+      ],
+      "correct": 3,
+      "explanation": "Đại hội IX xác định mô hình kinh tế tổng quát là kinh tế thị trường định hướng XHCN."
+    },
+    {
+      "id": "VNR202-C3C-015",
+      "type": "choice",
+      "prompt": "Hội nghị TW3 khóa IX tháng 9/2001 đề ra chủ trương để phát triển kinh tế như thế nào?",
+      "options": [
+        "Phát triển kỹ thuật và cơ sở hạ tầng.",
+        "Xây dựng nền công nghiệp hiện đại.",
+        "Sắp xếp đổi mới phát triển và nâng cao hiệu quả doanh nghiệp nhà nước.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 2,
+      "explanation": "Hội nghị Trung ương 3 khóa IX bàn sắp xếp, đổi mới, nâng cao hiệu quả doanh nghiệp nhà nước."
+    },
+    {
+      "id": "VNR202-C3C-016",
+      "type": "choice",
+      "prompt": "Chủ trương của Đảng trong phát triển kinh tế tại Hội nghị TW5 khóa 9 tháng 3/2002 là:",
+      "options": [
+        "Thống nhất nhận thức về sự cần thiết phát triển kinh tế tập thể.",
+        "Trung ương tiếp tục đổi mới cơ chế chính sách, khuyến khích và tạo điều kiện phát triển kinh tế tư nhân.",
+        "Chủ trương đẩy mạnh kinh tế đối ngoại.",
+        "Phương án a và b đúng."
+      ],
+      "correct": 3,
+      "explanation": "Hội nghị Trung ương 5 khóa IX bàn phát triển kinh tế tập thể và khuyến khích kinh tế tư nhân."
+    },
+    {
+      "id": "VNR202-C3C-017",
+      "type": "choice",
+      "prompt": "Hội nghị TW7 khóa 9 tháng 3/2003 ban hành một số nghị quyết quan trọng đó là nghị quyết nào?",
+      "options": [
+        "Nghị quyết về phát huy sức mạnh đại đoàn kết toàn dân tộc vì dân giàu, nước mạnh, xã hội công bằng, dân chủ, văn minh.",
+        "Nghị quyết về công tác dân tộc trong tình hình mới.",
+        "Nghị quyết về công tác tôn giáo trong tình hình mới.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 3,
+      "explanation": "Hội nghị Trung ương 7 khóa IX ban hành ba nghị quyết: đại đoàn kết toàn dân tộc, công tác dân tộc và công tác tôn giáo."
+    },
+    {
+      "id": "VNR202-C3C-018",
+      "type": "choice",
+      "prompt": "Mặt trận dân tộc thống nhất được Đảng thành lập và lãnh đạo từ sau khi đất nước thống nhất đến nay là:",
+      "options": [
+        "Mặt trận Tổ quốc Việt Nam.",
+        "Mặt trận nhân dân Việt Nam.",
+        "Mặt trận dân tộc Việt Nam.",
+        "Mặt trận Việt Minh."
+      ],
+      "correct": 0,
+      "explanation": "Từ khi thống nhất (1977) đến nay, mặt trận dân tộc thống nhất là Mặt trận Tổ quốc Việt Nam."
+    },
+    {
+      "id": "VNR202-C3C-019",
+      "type": "choice",
+      "prompt": "Nghị quyết số 36 của Bộ Chính trị khóa 9 tháng 3/2004 đã đề ra quan điểm như thế nào về cộng đồng người Việt Nam ở nước ngoài?",
+      "options": [
+        "Cộng đồng người Việt Nam ở nước ngoài có vai trò quyết định với chính sách đối ngoại ở Việt Nam.",
+        "Cộng đồng người Việt Nam ở nước ngoài là một bộ phận quan trọng của dân tộc.",
+        "Cộng đồng người Việt Nam ở nước ngoài là bộ phận không tách rời với dân tộc Việt Nam là nguồn lực của cộng đồng dân tộc Việt Nam.",
+        "Cộng đồng người Việt Nam ở nước ngoài là người Việt Nam."
+      ],
+      "correct": 2,
+      "explanation": "Nghị quyết 36 (2004) coi cộng đồng người Việt ở nước ngoài là bộ phận không tách rời và là nguồn lực của dân tộc."
+    },
+    {
+      "id": "VNR202-C3C-020",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ X của Đảng xác định: \"... có vai trò đặc biệt quan trọng, vừa là mục tiêu, vừa là động lực của sự phát triển bền vững đất nước\". Tìm từ đúng nhất điền vào chỗ trống?",
+      "options": [
+        "Phát triển kinh tế.",
+        "Xây dựng Đảng trong sạch, vững mạnh.",
+        "Phát triển văn hóa - xã hội.",
+        "Phát triển giáo dục - đào tạo."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội X xác định phát triển văn hóa – xã hội vừa là mục tiêu vừa là động lực của phát triển bền vững."
+    },
+    {
+      "id": "VNR202-C3C-021",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ X (2006) đã bổ sung đặc trưng nào mới của chủ nghĩa xã hội mà nhân dân ta xây dựng so với Cương lĩnh năm 1991?",
+      "options": [
+        "Do nhân dân lao động làm chủ.",
+        "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ phù hợp.",
+        "Dân giàu, nước mạnh, công bằng, dân chủ, văn minh.",
+        "Con người được giải phóng khỏi áp bức, bất công, có cuộc sống ấm no, tự do, hạnh phúc, phát triển toàn diện."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội X bổ sung đặc trưng \"dân giàu, nước mạnh, công bằng, dân chủ, văn minh\" vào mô hình CNXH."
+    },
+    {
+      "id": "VNR202-C3C-022",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (1996) đã đánh dấu bước ngoặt quan trọng nào của cách mạng Việt Nam?",
+      "options": [
+        "Đưa đất nước ra khỏi tình trạng kém phát triển.",
+        "Chuyển đất nước sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa.",
+        "Hoàn thành cơ bản công cuộc đổi mới.",
+        "Gia nhập Tổ chức Thương mại Thế giới (WTO)."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội VIII đưa đất nước sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa."
+    },
+    {
+      "id": "VNR202-C3C-023",
+      "type": "choice",
+      "prompt": "Thuật ngữ \"Kinh tế thị trường định hướng xã hội chủ nghĩa\" lần đầu tiên được sử dụng chính thức tại Đại hội nào của Đảng?",
+      "options": [
+        "Đại hội VI (1986).",
+        "Đại hội VII (1991).",
+        "Đại hội VIII (1996).",
+        "Đại hội IX (2001)."
+      ],
+      "correct": 3,
+      "explanation": "Đại hội IX (2001) lần đầu chính thức dùng khái niệm \"kinh tế thị trường định hướng XHCN\"."
+    },
+    {
+      "id": "VNR202-C3C-024",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ XI của Đảng (2011) đã thông qua văn kiện quan trọng nào?",
+      "options": [
+        "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên CNXH (bổ sung, phát triển năm 2011).",
+        "Báo cáo tổng kết 30 năm thực hiện công cuộc đổi mới.",
+        "Nghị quyết về phát triển kinh tế tư nhân trở thành một động lực quan trọng.",
+        "Chiến lược phát triển bền vững kinh tế biển Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XI (2011) thông qua Cương lĩnh xây dựng đất nước (bổ sung, phát triển năm 2011)."
+    },
+    {
+      "id": "VNR202-C3C-025",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 4 khóa XII (10/2016) đã ban hành Nghị quyết quan trọng nào về công tác xây dựng Đảng?",
+      "options": [
+        "Nghị quyết về tăng cường xây dựng, chỉnh đốn Đảng; ngăn chặn, đẩy lùi sự suy thoái về tư tưởng chính trị, đạo đức, lối sống, những biểu hiện \"tự diễn biến\", \"tự chuyển hóa\" trong nội bộ.",
+        "Nghị quyết về đổi mới phương thức lãnh đạo của Đảng đối với hệ thống chính trị.",
+        "Nghị quyết về tiếp tục sắp xếp tổ chức bộ máy của hệ thống chính trị tinh gọn, hoạt động hiệu lực, hiệu quả.",
+        "Nghị quyết về xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 4 khóa XII về ngăn chặn suy thoái, \"tự diễn biến\", \"tự chuyển hóa\" trong nội bộ."
+    },
+    {
+      "id": "VNR202-C3C-026",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ XIII của Đảng (2021) xác định mục tiêu đến năm 2045 (kỷ niệm 100 năm thành lập nước) Việt Nam sẽ trở thành nước như thế nào?",
+      "options": [
+        "Nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp.",
+        "Nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao.",
+        "Nước phát triển, thu nhập cao.",
+        "Nước công nghiệp phát triển theo định hướng xã hội chủ nghĩa."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội XIII đặt mục tiêu đến năm 2045 Việt Nam là nước phát triển, thu nhập cao."
+    },
+    {
+      "id": "VNR202-C3C-027",
+      "type": "choice",
+      "prompt": "Đại hội XIII của Đảng (2021) đã xác định bao nhiêu đột phá chiến lược để phát triển đất nước trong giai đoạn mới?",
+      "options": [
+        "2 đột phá chiến lược.",
+        "3 đột phá chiến lược.",
+        "4 đột phá chiến lược.",
+        "5 đột phá chiến lược."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội XIII xác định 3 đột phá chiến lược."
+    },
+    {
+      "id": "VNR202-C3C-028",
+      "type": "choice",
+      "prompt": "Ba đột phá chiến lược được xác định từ Đại hội XI và tiếp tục được bổ sung, hoàn thiện tại Đại hội XIII của Đảng bao gồm những lĩnh vực nào?",
+      "options": [
+        "Thể chế phát triển, nguồn nhân lực và kết cấu hạ tầng.",
+        "Công nghiệp, nông nghiệp và dịch vụ.",
+        "Kinh tế, chính trị và văn hóa.",
+        "Khoa học công nghệ, giáo dục đào tạo và quốc phòng an ninh."
+      ],
+      "correct": 0,
+      "explanation": "Ba đột phá: thể chế phát triển, nguồn nhân lực, kết cấu hạ tầng."
+    },
+    {
+      "id": "VNR202-C3C-029",
+      "type": "choice",
+      "prompt": "Đường lối đối ngoại của Việt Nam hiện nay được Đảng ta xác định như thế nào?",
+      "options": [
+        "Độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển, đa phương hóa, đa dạng hóa quan hệ đối ngoại.",
+        "Chỉ ưu tiên quan hệ với các nước xã hội chủ nghĩa truyền thống.",
+        "Đứng về phía các nước lớn để bảo vệ lợi ích quốc gia.",
+        "Thực hiện chính sách đối ngoại khép kín để bảo vệ an ninh nội địa."
+      ],
+      "correct": 0,
+      "explanation": "Đường lối đối ngoại: độc lập, tự chủ, hòa bình, hữu nghị, hợp tác, phát triển, đa phương hóa, đa dạng hóa."
+    },
+    {
+      "id": "VNR202-C3C-030",
+      "type": "choice",
+      "prompt": "Trong chiến lược bảo vệ Tổ quốc trong tình hình mới, Đảng ta xác định phương châm bảo vệ Tổ quốc như thế nào?",
+      "options": [
+        "Bảo vệ Tổ quốc từ sớm, từ xa, giữ nước từ khi nước chưa nguy.",
+        "Chỉ tập trung xây dựng lực lượng quân sự hùng mạnh.",
+        "Dựa vào liên minh quân sự với các nước lớn để bảo vệ đất nước.",
+        "Chờ địch tiến công mới tổ chức phản công bảo vệ chủ quyền."
+      ],
+      "correct": 0,
+      "explanation": "Phương châm bảo vệ Tổ quốc từ sớm, từ xa, giữ nước từ khi nước chưa nguy."
+    },
+    {
+      "id": "VNR202-C3C-031",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ VIII của Đảng (6/1996) đã xác định nhiệm vụ trung tâm trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa là gì?",
+      "options": [
+        "Phát triển công nghiệp nặng là then chốt.",
+        "Công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn là nhiệm vụ hàng đầu.",
+        "Chỉ tập trung phát triển các ngành công nghiệp công nghệ cao.",
+        "Xóa bỏ hoàn toàn khu vực kinh tế cá thể, tiểu chủ."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội VIII coi công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn là nhiệm vụ trọng tâm."
+    },
+    {
+      "id": "VNR202-C3C-032",
+      "type": "choice",
+      "prompt": "Nghị quyết Hội nghị Trung ương 5 khóa VIII (7/1998) xác định nền văn hóa Việt Nam mà chúng ta xây dựng là nền văn hóa như thế nào?",
+      "options": [
+        "Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+        "Nền văn hóa mang tính dân tộc, khoa học và đại chúng.",
+        "Nền văn hóa có nội dung xã hội chủ nghĩa và tính chất dân tộc.",
+        "Nền văn hóa hội nhập toàn cầu, tiếp thu hoàn toàn văn hóa phương Tây."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 5 khóa VIII: xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
+    },
+    {
+      "id": "VNR202-C3C-033",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ IX của Đảng (4/2001) xác định động lực chủ yếu để phát triển đất nước là gì?",
+      "options": [
+        "Nguồn vốn đầu tư trực tiếp nước ngoài (FDI).",
+        "Đại đoàn kết toàn dân trên cơ sở liên minh giữa công nhân với nông dân và trí thức do Đảng lãnh đạo, kết hợp hài hòa các lợi ích cá nhân, tập thể và xã hội.",
+        "Khoa học và công nghệ hiện đại.",
+        "Kinh tế nhà nước giữ vai trò chủ đạo."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội IX xác định động lực chủ yếu là đại đoàn kết toàn dân trên cơ sở liên minh công – nông – trí thức."
+    },
+    {
+      "id": "VNR202-C3C-034",
+      "type": "choice",
+      "prompt": "Nghị quyết Hội nghị Trung ương 8 khóa IX (7/2003) đã ban hành văn kiện chiến lược quan trọng nào về quốc phòng, an ninh?",
+      "options": [
+        "Chiến lược bảo vệ Tổ quốc trong tình hình mới.",
+        "Chiến lược phát triển kinh tế biển Việt Nam.",
+        "Chiến lược an ninh mạng quốc gia.",
+        "Chiến lược cải cách tư pháp đến năm 2020."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 8 khóa IX (2003) ban hành Chiến lược bảo vệ Tổ quốc trong tình hình mới."
+    },
+    {
+      "id": "VNR202-C3C-035",
+      "type": "choice",
+      "prompt": "Điểm mới nổi bật trong công tác xây dựng Đảng tại Đại hội đại biểu toàn quốc lần thứ X (4/2006) là gì?",
+      "options": [
+        "Cho phép đảng viên làm kinh tế tư nhân nhưng phải gương mẫu chấp hành đường lối, chủ trương của Đảng, pháp luật của Nhà nước.",
+        "Cấm đảng viên tham gia các hoạt động sản xuất kinh doanh ngoài khu vực nhà nước.",
+        "Thay đổi nền tảng tư tưởng của Đảng.",
+        "Xóa bỏ chế độ tập trung dân chủ trong sinh hoạt Đảng."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội X cho phép đảng viên làm kinh tế tư nhân nhưng phải chấp hành Điều lệ và quy định của Đảng."
+    },
+    {
+      "id": "VNR202-C3C-036",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 4 khóa X (2/2007) đã thông qua chiến lược quan trọng nào hướng ra biển?",
+      "options": [
+        "Chiến lược Biển Việt Nam đến năm 2020.",
+        "Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030.",
+        "Chiến lược khai thác dầu khí thềm lục địa.",
+        "Chiến lược bảo vệ chủ quyền biển đảo quốc gia."
+      ],
+      "correct": 0,
+      "explanation": "Hội nghị Trung ương 4 khóa X (2007) thông qua Chiến lược biển Việt Nam đến năm 2020."
+    },
+    {
+      "id": "VNR202-C3C-037",
+      "type": "choice",
+      "prompt": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) được thông qua tại Đại hội XI xác định xã hội xã hội chủ nghĩa mà nhân dân ta xây dựng có bao nhiêu đặc trưng?",
+      "options": [
+        "6 đặc trưng.",
+        "7 đặc trưng.",
+        "8 đặc trưng.",
+        "9 đặc trưng."
+      ],
+      "correct": 2,
+      "explanation": "Cương lĩnh 2011 nêu 8 đặc trưng của xã hội XHCN Việt Nam."
+    },
+    {
+      "id": "VNR202-C3C-038",
+      "type": "choice",
+      "prompt": "So với Cương lĩnh năm 1991, Cương lĩnh (bổ sung, phát triển năm 2011) đã bổ sung thêm hai đặc trưng mới nào của chủ nghĩa xã hội ở Việt Nam?",
+      "options": [
+        "\"Dân giàu, nước mạnh, dân chủ, công bằng, văn minh\" và \"Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo\".",
+        "\"Do nhân dân làm chủ\" và \"Con người có cuộc sống ấm no, tự do, hạnh phúc\".",
+        "\"Các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết\" và \"Có quan hệ hữu nghị và hợp tác với các nước trên thế giới\".",
+        "\"Có nền kinh tế phát triển cao\" và \"Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc\"."
+      ],
+      "correct": 0,
+      "explanation": "Cương lĩnh 2011 bổ sung đặc trưng \"dân giàu, nước mạnh, dân chủ, công bằng, văn minh\" và đặc trưng về Nhà nước pháp quyền XHCN."
+    },
+    {
+      "id": "VNR202-C3C-039",
+      "type": "choice",
+      "prompt": "Cương lĩnh (bổ sung, phát triển năm 2011) xác định mấy phương hướng cơ bản để xây dựng chủ nghĩa xã hội ở nước ta?",
+      "options": [
+        "6 phương hướng.",
+        "7 phương hướng.",
+        "8 phương hướng.",
+        "10 phương hướng."
+      ],
+      "correct": 2,
+      "explanation": "Cương lĩnh 2011 xác định 8 phương hướng cơ bản xây dựng CNXH."
+    },
+    {
+      "id": "VNR202-C3C-040",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 4 khóa XI (1/2012) đã ban hành Nghị quyết chuyên đề quan trọng nào về công tác xây dựng Đảng?",
+      "options": [
+        "Một số vấn đề cấp bách về xây dựng Đảng hiện nay.",
+        "Tiếp tục đổi mới phương thức lãnh đạo của Đảng.",
+        "Nâng cao năng lực lãnh đạo và sức chiến đấu của tổ chức cơ sở đảng.",
+        "Đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 4 khóa XI (1/2012): \"Một số vấn đề cấp bách về xây dựng Đảng hiện nay\"."
+    },
+    {
+      "id": "VNR202-C3C-041",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ XII của Đảng (1/2016) xác định mục tiêu phấn đấu sớm đưa nước ta cơ bản trở thành nước như thế nào?",
+      "options": [
+        "Nước công nghiệp theo hướng hiện đại.",
+        "Nước phát triển có thu nhập cao.",
+        "Nước nông nghiệp hiện đại hàng đầu châu Á.",
+        "Nước công nghiệp phát triển hoàn chỉnh."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XII đặt mục tiêu sớm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại."
+    },
+    {
+      "id": "VNR202-C3C-042",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 5 khóa XII (5/2017) đã ban hành Nghị quyết số 10-NQ/TW khẳng định vai trò của kinh tế tư nhân như thế nào?",
+      "options": [
+        "Kinh tế tư nhân giữ vai trò chủ đạo trong nền kinh tế quốc dân.",
+        "Kinh tế tư nhân là một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+        "Kinh tế tư nhân chỉ giữ vai trò bổ trợ cho kinh tế nhà nước.",
+        "Kinh tế tư nhân là thành phần kinh tế không khuyến khích phát triển."
+      ],
+      "correct": 1,
+      "explanation": "Nghị quyết 10-NQ/TW (2017) xác định kinh tế tư nhân là một động lực quan trọng của nền kinh tế."
+    },
+    {
+      "id": "VNR202-C3C-043",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 7 khóa XII (5/2018) đã ban hành Nghị quyết số 26-NQ/TW tập trung vào nhiệm vụ trọng tâm nào của công tác xây dựng Đảng?",
+      "options": [
+        "Tập trung xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược, đủ phẩm chất, năng lực và uy tín, ngang tầm nhiệm vụ.",
+        "Cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức.",
+        "Cải cách chính sách bảo hiểm xã hội.",
+        "Đổi mới sắp xếp tổ chức bộ máy hệ thống chính trị."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết 26-NQ/TW (2018) tập trung xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược."
+    },
+    {
+      "id": "VNR202-C3C-044",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ XIII của Đảng (1/2021) đã xác định mục tiêu cụ thể đến năm 2025 (kỷ niệm 50 năm giải phóng hoàn toàn miền Nam, thống nhất đất nước) là gì?",
+      "options": [
+        "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp.",
+        "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao.",
+        "Là nước phát triển, thu nhập cao.",
+        "Là nước công nghiệp phát triển theo định hướng xã hội chủ nghĩa."
+      ],
+      "correct": 0,
+      "explanation": "Mục tiêu 2025: nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt mức thu nhập trung bình thấp."
+    },
+    {
+      "id": "VNR202-C3C-045",
+      "type": "choice",
+      "prompt": "Đại hội XIII của Đảng (1/2021) xác định mục tiêu cụ thể đến năm 2030 (kỷ niệm 100 năm thành lập Đảng) Việt Nam sẽ đạt được vị thế nào?",
+      "options": [
+        "Là nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp.",
+        "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao.",
+        "Là nước phát triển, thu nhập cao.",
+        "Là nước siêu cường kinh tế ở khu vực châu Á."
+      ],
+      "correct": 1,
+      "explanation": "Mục tiêu 2030: nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao."
+    },
+    {
+      "id": "VNR202-C3C-046",
+      "type": "choice",
+      "prompt": "Điểm mới bổ sung trong phương châm công tác kiểm tra, giám sát và xây dựng Đảng được nhấn mạnh tại Đại hội XIII của Đảng là gì?",
+      "options": [
+        "\"Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng\".",
+        "\"Dân biết, dân bàn, dân làm, dân kiểm tra\".",
+        "\"Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ\".",
+        "\"Tự phê bình và phê bình thường xuyên\"."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XIII bổ sung \"dân giám sát, dân thụ hưởng\" vào phương châm \"dân biết, dân bàn, dân làm, dân kiểm tra\"."
+    },
+    {
+      "id": "VNR202-C3C-047",
+      "type": "choice",
+      "prompt": "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam hiện nay, thành phần kinh tế nào giữ vai trò chủ đạo?",
+      "options": [
+        "Kinh tế tư nhân.",
+        "Kinh tế tập thể.",
+        "Kinh tế nhà nước.",
+        "Kinh tế có vốn đầu tư nước ngoài."
+      ],
+      "correct": 2,
+      "explanation": "Kinh tế nhà nước giữ vai trò chủ đạo trong nền kinh tế thị trường định hướng XHCN."
+    },
+    {
+      "id": "VNR202-C3C-048",
+      "type": "choice",
+      "prompt": "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, nền tảng của nền kinh tế quốc dân là sự kết hợp giữa các thành phần kinh tế nào?",
+      "options": [
+        "Kinh tế nhà nước và kinh tế tư nhân.",
+        "Kinh tế nhà nước và kinh tế tập thể.",
+        "Kinh tế tư nhân và kinh tế có vốn đầu tư nước ngoài.",
+        "Kinh tế tập thể và kinh tế cá thể, tiểu chủ."
+      ],
+      "correct": 1,
+      "explanation": "Kinh tế nhà nước cùng kinh tế tập thể ngày càng trở thành nền tảng của nền kinh tế quốc dân."
+    },
+    {
+      "id": "VNR202-C3C-049",
+      "type": "choice",
+      "prompt": "Đặc trưng bản chất của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là gì?",
+      "options": [
+        "Nhà nước của nhân dân, do nhân dân, vì nhân dân, do Đảng Cộng sản Việt Nam lãnh đạo.",
+        "Nhà nước tam quyền phân lập tuyệt đối.",
+        "Nhà nước đa nguyên chính trị, đa đảng đối lập.",
+        "Nhà nước quản lý xã hội hoàn toàn bằng mệnh lệnh hành chính."
+      ],
+      "correct": 0,
+      "explanation": "Nhà nước pháp quyền XHCN Việt Nam là nhà nước của nhân dân, do nhân dân, vì nhân dân, do Đảng lãnh đạo."
+    },
+    {
+      "id": "VNR202-C3C-050",
+      "type": "choice",
+      "prompt": "Trong hệ thống chính trị ở Việt Nam hiện nay, tổ chức nào giữ vai trò hạt nhân lãnh đạo?",
+      "options": [
+        "Quốc hội nước Cộng hòa Xã hội chủ nghĩa Việt Nam.",
+        "Chính phủ nước Cộng hòa Xã hội chủ nghĩa Việt Nam.",
+        "Đảng Cộng sản Việt Nam.",
+        "Mặt trận Tổ quốc Việt Nam."
+      ],
+      "correct": 2,
+      "explanation": "Đảng Cộng sản Việt Nam là hạt nhân lãnh đạo của hệ thống chính trị."
+    },
+    {
+      "id": "VNR202-C3C-051",
+      "type": "choice",
+      "prompt": "Theo quan điểm của Đảng Cộng sản Việt Nam, văn hóa giữ vị trí như thế nào trong sự phát triển của xã hội?",
+      "options": [
+        "Là nền tảng tinh thần của xã hội, vừa là mục tiêu, vừa là sức mạnh nội sinh, động lực quan trọng để phát triển đất nước.",
+        "Là lĩnh vực đi sau kinh tế, chỉ phát triển khi kinh tế đã giàu mạnh.",
+        "Là công cụ tuyên truyền đơn thuần của bộ máy hành chính.",
+        "Là yếu tố phụ thuộc hoàn toàn vào sự giao lưu văn hóa bên ngoài."
+      ],
+      "correct": 0,
+      "explanation": "Văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu vừa là động lực phát triển."
+    },
+    {
+      "id": "VNR202-C3C-052",
+      "type": "choice",
+      "prompt": "Quan điểm chỉ đạo của Đảng về giải quyết các vấn đề xã hội trong thời kỳ đổi mới là gì?",
+      "options": [
+        "Tập trung tăng trưởng kinh tế trước rồi mới giải quyết các vấn đề xã hội sau.",
+        "Gắn kết chặt chẽ, hài hòa giữa phát triển kinh tế với phát triển văn hóa và thực hiện tiến bộ, công bằng xã hội ngay trong từng bước và từng chính sách phát triển.",
+        "Thực hiện bao cấp bình quân cho mọi tầng lớp dân cư.",
+        "Giao toàn bộ việc giải quyết an sinh xã hội cho khu vực tư nhân."
+      ],
+      "correct": 1,
+      "explanation": "Đảng chủ trương gắn kết hài hòa phát triển kinh tế với giải quyết các vấn đề xã hội, thực hiện tiến bộ và công bằng xã hội."
+    },
+    {
+      "id": "VNR202-C3C-053",
+      "type": "choice",
+      "prompt": "Hai nhiệm vụ chiến lược của cách mạng Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội hiện nay là gì?",
+      "options": [
+        "Giải phóng dân tộc và cách mạng ruộng đất.",
+        "Xây dựng chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa.",
+        "Công nghiệp hóa và hội nhập kinh tế quốc tế.",
+        "Xóa đói giảm nghèo và chống tham nhũng."
+      ],
+      "correct": 1,
+      "explanation": "Hai nhiệm vụ chiến lược: xây dựng CNXH và bảo vệ vững chắc Tổ quốc."
+    },
+    {
+      "id": "VNR202-C3C-054",
+      "type": "choice",
+      "prompt": "Sức mạnh bảo vệ Tổ quốc trong tình hình mới được Đảng ta xác định là sức mạnh tổng hợp của yếu tố nào?",
+      "options": [
+        "Sức mạnh của toàn dân tộc, của cả hệ thống chính trị dưới sự lãnh đạo của Đảng, kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+        "Chỉ là sức mạnh của lực lượng vũ trang nhân dân.",
+        "Sức mạnh của các liên minh quân sự quốc tế.",
+        "Sức mạnh của vũ khí và trang bị kỹ thuật hiện đại."
+      ],
+      "correct": 0,
+      "explanation": "Sức mạnh bảo vệ Tổ quốc là sức mạnh tổng hợp của toàn dân tộc, hệ thống chính trị, kết hợp sức mạnh thời đại."
+    },
+    {
+      "id": "VNR202-C3C-055",
+      "type": "choice",
+      "prompt": "Chính sách quốc phòng của Việt Nam hiện nay được thể hiện qua nguyên tắc \"Bốn không\" là gì?",
+      "options": [
+        "Không tham gia liên minh quân sự; không liên kết với nước này để chống nước kia; không cho nước ngoài đặt căn cứ quân sự hoặc sử dụng lãnh thổ để chống lại nước khác; không sử dụng vũ lực hoặc đe dọa sử dụng vũ lực trong quan hệ quốc tế.",
+        "Không nhập khẩu vũ khí; không hợp tác quốc phòng; không tham gia lực lượng gìn giữ hòa bình; không diễn tập quân sự.",
+        "Không đàm phán biên giới; không ký kết hiệp ước quốc phòng; không mở rộng quan hệ đối ngoại; không tham gia các tổ chức khu vực.",
+        "Không xây dựng quân đội chính quy; không phát triển công nghiệp quốc phòng; không tăng ngân sách quốc phòng; không tuyển quân bắt buộc."
+      ],
+      "correct": 0,
+      "explanation": "\"Bốn không\": không liên minh quân sự, không liên kết với nước này chống nước kia, không cho đặt căn cứ quân sự, không dùng vũ lực hoặc đe dọa dùng vũ lực."
+    },
+    {
+      "id": "VNR202-C3C-056",
+      "type": "choice",
+      "prompt": "Mục tiêu tổng quát của con đường đi lên chủ nghĩa xã hội ở Việt Nam được Đảng ta khái quát thành hệ giá trị nào?",
+      "options": [
+        "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+        "Độc lập, tự do, hạnh phúc.",
+        "Hòa bình, hữu nghị, hợp tác, phát triển.",
+        "Cơm no, áo ấm, học hành."
+      ],
+      "correct": 0,
+      "explanation": "Mục tiêu tổng quát: dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    },
+    {
+      "id": "VNR202-C3C-057",
+      "type": "choice",
+      "prompt": "Trong bối cảnh toàn cầu hóa và cuộc Cách mạng công nghiệp lần thứ tư hiện nay, Đảng ta xác định phương thức phát triển đất nước như thế nào?",
+      "options": [
+        "Phát triển nhanh và bền vững dựa chủ yếu vào khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số.",
+        "Tiếp tục dựa chủ yếu vào khai thác tài nguyên thô và lao động giá rẻ.",
+        "Hạn chế ứng dụng công nghệ mới để tránh thất nghiệp.",
+        "Đóng cửa thị trường trong nước để bảo vệ sản xuất nội địa."
+      ],
+      "correct": 0,
+      "explanation": "Đảng chủ trương phát triển nhanh, bền vững dựa chủ yếu vào khoa học – công nghệ, đổi mới sáng tạo và chuyển đổi số."
+    },
+    {
+      "id": "VNR202-C3C-058",
+      "type": "choice",
+      "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ mấy của khóa XIII đã ban hành Nghị quyết về tiếp tục xây dựng và hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam trong giai đoạn mới?",
+      "options": [
+        "Hội nghị Trung ương 4 khóa XIII.",
+        "Hội nghị Trung ương 5 khóa XIII.",
+        "Hội nghị Trung ương 6 khóa XIII (Nghị quyết số 27-NQ/TW ngày 9/11/2022).",
+        "Hội nghị Trung ương 8 khóa XIII."
+      ],
+      "correct": 2,
+      "explanation": "Nghị quyết 27-NQ/TW (Trung ương 6 khóa XIII, 2022) về xây dựng và hoàn thiện Nhà nước pháp quyền XHCN."
+    },
+    {
+      "id": "VNR202-C3C-059",
+      "type": "choice",
+      "prompt": "Theo quan điểm của Đảng Cộng sản Việt Nam, nguồn lực nào giữ vai trò quyết định nhất đối với sự phát triển nhanh và bền vững của đất nước?",
+      "options": [
+        "Nguồn tài nguyên khoáng sản.",
+        "Nguồn vốn đầu tư nước ngoài.",
+        "Nguồn lực con người Việt Nam.",
+        "Vị trí địa lý chiến lược."
+      ],
+      "correct": 2,
+      "explanation": "Nguồn lực con người Việt Nam giữ vai trò quyết định nhất."
+    },
+    {
+      "id": "VNR202-C3C-060",
+      "type": "choice",
+      "prompt": "Bài học kinh nghiệm nào từ quá trình đổi mới đất nước từ năm 1986 đến nay khẳng định vai trò trung tâm của nhân dân?",
+      "options": [
+        "\"Dân là gốc\", mọi chủ trương, chính sách của Đảng và Nhà nước phải xuất phát từ nguyện vọng, quyền và lợi ích chính đáng của nhân dân.",
+        "Nhà nước quyết định thay cho nhân dân trong mọi hoạt động kinh tế.",
+        "Chỉ phát huy quyền làm chủ của nhân dân trong các kỳ bầu cử Quốc hội.",
+        "Hạn chế sự giám sát của nhân dân đối với hoạt động của cơ quan nhà nước."
+      ],
+      "correct": 0,
+      "explanation": "Bài học đổi mới: \"Dân là gốc\", mọi chủ trương phải xuất phát từ lợi ích chính đáng của nhân dân."
+    },
+    {
+      "id": "VNR202-C3C-061",
+      "type": "choice",
+      "prompt": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam, Đảng ta xác định động lực quan trọng nhất thúc đẩy sự phát triển của đất nước là gì?",
+      "options": [
+        "Đại đoàn kết toàn dân tộc.",
+        "Cạnh tranh tự do trên thị trường quốc tế.",
+        "Tăng cường quản lý hành chính của bộ máy nhà nước.",
+        "Khai thác tối đa tài nguyên thiên nhiên."
+      ],
+      "correct": 0,
+      "explanation": "Đại đoàn kết toàn dân tộc là động lực quan trọng nhất trong thời kỳ quá độ."
+    },
+    {
+      "id": "VNR202-C3C-062",
+      "type": "choice",
+      "prompt": "Nguyên tắc cốt lõi trong quan hệ giữa Đảng với Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam hiện nay là gì?",
+      "options": [
+        "Đảng lãnh đạo Nhà nước bằng đường lối, chủ trương, chính sách lớn, bằng công tác cán bộ và kiểm tra, giám sát; không bao biện làm thay chức năng quản lý của Nhà nước.",
+        "Đảng trực tiếp ban hành các văn bản quy phạm pháp luật thay cho Quốc hội.",
+        "Nhà nước hoạt động độc lập hoàn toàn, không chịu sự lãnh đạo của Đảng.",
+        "Mọi quyết định hành chính của Chính phủ đều phải do Bộ Chính trị trực tiếp ký ban hành."
+      ],
+      "correct": 0,
+      "explanation": "Đảng lãnh đạo Nhà nước bằng đường lối, chủ trương, cử cán bộ và kiểm tra, không làm thay Nhà nước."
+    },
+    {
+      "id": "VNR202-C3C-063",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng đã khẳng định: \"Kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của nước ta trong thời kỳ quá độ lên chủ nghĩa xã hội\"?",
+      "options": [
+        "Đại hội VII (1991).",
+        "Đại hội VIII (1996).",
+        "Đại hội IX (2001).",
+        "Đại hội X (2006)."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội IX (2001) khẳng định kinh tế thị trường định hướng XHCN là mô hình kinh tế tổng quát của thời kỳ quá độ."
+    },
+    {
+      "id": "VNR202-C3C-064",
+      "type": "choice",
+      "prompt": "Trong công cuộc đổi mới đất nước từ năm 1986 đến nay, Đảng ta xác định mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị như thế nào?",
+      "options": [
+        "Đổi mới chính trị trước, đổi mới kinh tế sau.",
+        "Đổi mới kinh tế là trung tâm, đồng thời từng bước đổi mới chính trị một cách vững chắc.",
+        "Chỉ đổi mới kinh tế, giữ nguyên hệ thống chính trị cũ.",
+        "Đổi mới kinh tế và đổi mới chính trị tiến hành đồng loạt với tốc độ ngang nhau."
+      ],
+      "correct": 1,
+      "explanation": "Đổi mới kinh tế là trung tâm, đồng thời từng bước đổi mới chính trị."
+    },
+    {
+      "id": "VNR202-C3C-065",
+      "type": "choice",
+      "prompt": "Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại Thế giới (WTO) vào ngày tháng năm nào?",
+      "options": [
+        "Ngày 7/11/2006 (được kết nạp) và chính thức có hiệu lực từ ngày 11/1/2007.",
+        "Ngày 28/7/1995.",
+        "Ngày 13/7/2000.",
+        "Ngày 15/11/1998."
+      ],
+      "correct": 0,
+      "explanation": "Việt Nam được kết nạp vào WTO ngày 7/11/2006, chính thức là thành viên thứ 150 từ 11/1/2007."
+    },
+    {
+      "id": "VNR202-C3C-066",
+      "type": "choice",
+      "prompt": "Khái niệm \"Kinh tế tri thức\" lần đầu tiên được đề cập trong văn kiện Đại hội đại biểu toàn quốc lần thứ mấy của Đảng?",
+      "options": [
+        "Đại hội VIII (1996).",
+        "Đại hội IX (2001).",
+        "Đại hội X (2006).",
+        "Đại hội XI (2011)."
+      ],
+      "correct": 1,
+      "explanation": "Văn kiện Đại hội IX (2001) lần đầu đề cập khái niệm \"kinh tế tri thức\"."
+    },
+    {
+      "id": "VNR202-C3C-067",
+      "type": "choice",
+      "prompt": "Tại Đại hội đại biểu toàn quốc lần thứ X (4/2006), chủ đề của Đại hội đã nhấn mạnh những yếu tố cốt lõi nào?",
+      "options": [
+        "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển.",
+        "Tiếp tục nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại.",
+        "Đoàn kết, dân chủ, kỷ cương, đổi mới, phát triển.",
+        "Tăng cường xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh."
+      ],
+      "correct": 0,
+      "explanation": "Chủ đề Đại hội X nhấn mạnh nâng cao năng lực lãnh đạo, sức chiến đấu của Đảng và phát huy sức mạnh toàn dân tộc."
+    },
+    {
+      "id": "VNR202-C3C-068",
+      "type": "choice",
+      "prompt": "Năm 2008, Việt Nam đã đạt được thành tựu kinh tế - xã hội quan trọng nào theo mục tiêu mà Đại hội X đề ra?",
+      "options": [
+        "Ra khỏi tình trạng nước nghèo, kém phát triển, bước vào nhóm nước đang phát triển có thu nhập trung bình thấp.",
+        "Trở thành nước công nghiệp theo hướng hiện đại.",
+        "Gia nhập nhóm các nước có thu nhập trung bình cao.",
+        "Đứng đầu khu vực Đông Nam Á về quy mô GDP."
+      ],
+      "correct": 0,
+      "explanation": "Năm 2008 Việt Nam ra khỏi tình trạng nước nghèo, kém phát triển, bước vào nhóm thu nhập trung bình."
+    },
+    {
+      "id": "VNR202-C3C-069",
+      "type": "choice",
+      "prompt": "Chủ đề của Đại hội đại biểu toàn quốc lần thứ XI của Đảng (1/2011) là gì?",
+      "options": [
+        "Tiếp tục nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện công cuộc đổi mới, tạo nền tảng để đến năm 2020 nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại.",
+        "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, sớm đưa nước ta ra khỏi tình trạng kém phát triển.",
+        "Tăng cường xây dựng Đảng trong sạch, vững mạnh; phát huy sức mạnh toàn dân tộc và dân chủ xã hội chủ nghĩa.",
+        "Phát huy sức mạnh đại đoàn kết toàn dân tộc, tiếp tục đổi mới, đẩy mạnh công nghiệp hóa, hiện đại hóa."
+      ],
+      "correct": 0,
+      "explanation": "Chủ đề Đại hội XI: tiếp tục nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc..."
+    },
+    {
+      "id": "VNR202-C3C-070",
+      "type": "choice",
+      "prompt": "Cương lĩnh (bổ sung, phát triển năm 2011) đã xác định bao nhiêu mối quan hệ lớn cần nắm vững và giải quyết tốt trong quá trình đổi mới?",
+      "options": [
+        "6 mối quan hệ lớn.",
+        "8 mối quan hệ lớn.",
+        "9 mối quan hệ lớn.",
+        "10 mối quan hệ lớn."
+      ],
+      "correct": 1,
+      "explanation": "Cương lĩnh 2011 nêu 8 mối quan hệ lớn cần giải quyết tốt."
+    },
+    {
+      "id": "VNR202-C3C-071",
+      "type": "choice",
+      "prompt": "Tại Đại hội đại biểu toàn quốc lần thứ XII (1/2016) và Đại hội XIII (1/2021), Đảng ta đã bổ sung nâng tổng số các mối quan hệ lớn cần nắm vững và giải quyết tốt lên bao nhiêu mối quan hệ?",
+      "options": [
+        "8 mối quan hệ lớn.",
+        "9 mối quan hệ lớn (Đại hội XII) và 10 mối quan hệ lớn (Đại hội XIII).",
+        "10 mối quan hệ lớn (Đại hội XII) và 12 mối quan hệ lớn (Đại hội XIII).",
+        "7 mối quan hệ lớn."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội XII nâng lên 9 mối quan hệ lớn, Đại hội XIII nâng lên 10."
+    },
+    {
+      "id": "VNR202-C3C-072",
+      "type": "choice",
+      "prompt": "Mối quan hệ lớn thứ 10 được bổ sung tại Đại hội đại biểu toàn quốc lần thứ XIII của Đảng (2021) là mối quan hệ nào?",
+      "options": [
+        "Giữa đổi mới, ổn định và phát triển.",
+        "Giữa tuân theo các quy luật thị trường và bảo đảm định hướng xã hội chủ nghĩa.",
+        "Giữa thực hành dân chủ và tăng cường pháp chế, bảo đảm kỷ cương xã hội.",
+        "Giữa Đảng lãnh đạo, Nhà nước quản lý và nhân dân làm chủ."
+      ],
+      "correct": 2,
+      "explanation": "Mối quan hệ thứ 10 (Đại hội XIII): giữa thực hành dân chủ và tăng cường pháp chế, bảo đảm kỷ cương xã hội."
+    },
+    {
+      "id": "VNR202-C3C-073",
+      "type": "choice",
+      "prompt": "Một trong những hạn chế lớn nhất của cơ chế tập trung quan liêu, bao cấp là gì?",
+      "options": [
+        "Triệt tiêu động lực phát triển, không kích thích tính năng động, sáng tạo của người lao động và các đơn vị sản xuất kinh doanh.",
+        "Làm cho kinh tế tư nhân phát triển quá mức kiểm soát.",
+        "Gây ra tình trạng dư thừa hàng hóa tiêu dùng trầm trọng.",
+        "Làm mất vai trò quản lý của Nhà nước đối với nền kinh tế."
+      ],
+      "correct": 0,
+      "explanation": "Cơ chế bao cấp triệt tiêu động lực, không kích thích tính năng động, sáng tạo của người lao động."
+    },
+    {
+      "id": "VNR202-C3C-074",
+      "type": "choice",
+      "prompt": "Tại Đại hội đại biểu toàn quốc lần thứ VIII (6/1996), Đảng ta đã tổng kết 10 năm đổi mới (1986 - 1996) và rút ra bao nhiêu bài học chủ yếu?",
+      "options": [
+        "4 bài học.",
+        "5 bài học.",
+        "6 bài học.",
+        "8 bài học."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội VIII tổng kết 10 năm đổi mới và rút ra 6 bài học."
+    },
+    {
+      "id": "VNR202-C3C-075",
+      "type": "choice",
+      "prompt": "Quan điểm chỉ đạo công nghiệp hóa, hiện đại hóa được Đại hội VIII (1996) xác định yếu tố nào là yếu tố cơ bản cho sự phát triển nhanh và bền vững?",
+      "options": [
+        "Phát huy nguồn lực con người.",
+        "Nhập khẩu công nghệ từ nước ngoài.",
+        "Khai thác tài nguyên khoáng sản.",
+        "Vay vốn ưu đãi quốc tế."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội VIII coi phát huy nguồn lực con người là yếu tố cơ bản cho phát triển nhanh và bền vững."
+    },
+    {
+      "id": "VNR202-C3C-076",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 5 khóa VIII (7/1998) đã chỉ rõ điều kiện tiên quyết để xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc là gì?",
+      "options": [
+        "Xây dựng con người Việt Nam trong giai đoạn cách mạng mới với những đức tính tốt đẹp về tư tưởng, đạo đức, lối sống.",
+        "Đầu tư xây dựng thật nhiều các công trình văn hóa hiện đại.",
+        "Tiếp thu toàn bộ các trào lưu văn hóa nghệ thuật đương đại trên thế giới.",
+        "Hạn chế giao lưu văn hóa với các nước phương Tây."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 5 khóa VIII coi xây dựng con người Việt Nam là điều kiện tiên quyết phát triển văn hóa."
+    },
+    {
+      "id": "VNR202-C3C-077",
+      "type": "choice",
+      "prompt": "Tại Đại hội đại biểu toàn quốc lần thứ IX (4/2001), Đảng ta xác định phương châm đối ngoại của Việt Nam trong giai đoạn mới là gì?",
+      "options": [
+        "\"Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế, phấn đấu vì hòa bình, độc lập và phát triển\".",
+        "\"Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới\".",
+        "\"Việt Nam là bạn, là đối tác tin cậy và là thành viên tích cực, có trách nhiệm trong cộng đồng quốc tế\".",
+        "\"Chỉ hợp tác với các nước trong khu vực Đông Nam Á\"."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội IX: \"Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước trong cộng đồng quốc tế\"."
+    },
+    {
+      "id": "VNR202-C3C-078",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 7 khóa IX (3/2003) đã ban hành Nghị quyết về công tác dân tộc, khẳng định vấn đề dân tộc và đoàn kết dân tộc có vị trí như thế nào?",
+      "options": [
+        "Là vấn đề chiến lược cơ bản, lâu dài, đồng thời cũng là vấn đề cấp bách hiện nay của cách mạng Việt Nam.",
+        "Là vấn đề mang tính chất tạm thời trong giai đoạn đầu đổi mới.",
+        "Là vấn đề chỉ liên quan đến các tỉnh miền núi phía Bắc và Tây Nguyên.",
+        "Là vấn đề kinh tế đơn thuần."
+      ],
+      "correct": 0,
+      "explanation": "Vấn đề dân tộc được xác định là vấn đề chiến lược cơ bản, lâu dài, đồng thời cấp bách."
+    },
+    {
+      "id": "VNR202-C3C-079",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ X của Đảng (4/2006) lần đầu tiên đặt vấn đề xây dựng và chỉnh đốn Đảng gắn liền với nội dung nào ngay trong chủ đề Đại hội?",
+      "options": [
+        "Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng.",
+        "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa.",
+        "Đẩy mạnh công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn.",
+        "Hội nhập kinh tế quốc tế sâu rộng."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội X nhấn mạnh nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng."
+    },
+    {
+      "id": "VNR202-C3C-080",
+      "type": "choice",
+      "prompt": "Cương lĩnh (bổ sung, phát triển năm 2011) đã xác định mục tiêu tổng quát khi kết thúc thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là gì?",
+      "options": [
+        "Xây dựng được về cơ bản nền tảng kinh tế của chủ nghĩa xã hội với kiến trúc thượng tầng về chính trị, tư tưởng, văn hóa phù hợp, tạo cơ sở để nước ta trở thành một nước xã hội chủ nghĩa ngày càng phồn vinh, hạnh phúc.",
+        "Hoàn thành việc xây dựng chủ nghĩa cộng sản ở Việt Nam.",
+        "Đưa Việt Nam trở thành cường quốc kinh tế số một thế giới.",
+        "Xóa bỏ hoàn toàn sự khác biệt giữa thành thị và nông thôn."
+      ],
+      "correct": 0,
+      "explanation": "Mục tiêu khi kết thúc thời kỳ quá độ: xây dựng xong về cơ bản nền tảng kinh tế của CNXH với kiến trúc thượng tầng phù hợp."
+    },
+    {
+      "id": "VNR202-C3C-081",
+      "type": "choice",
+      "prompt": "Nghị quyết Hội nghị Trung ương 8 khóa XI (11/2013) đã ban hành chủ trương lớn nào về đổi mới giáo dục và đào tạo?",
+      "options": [
+        "Đổi mới căn bản, toàn diện giáo dục và đào tạo, đáp ứng yêu cầu công nghiệp hóa, hiện đại hóa trong điều kiện kinh tế thị trường định hướng xã hội chủ nghĩa và hội nhập quốc tế.",
+        "Phổ cập giáo dục tiểu học trên phạm vi cả nước.",
+        "Miễn học phí cho tất cả các bậc học từ mầm non đến đại học.",
+        "Tập trung đào tạo nguồn nhân lực cho khu vực kinh tế nhà nước."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 8 khóa XI (29-NQ/TW): đổi mới căn bản, toàn diện giáo dục và đào tạo."
+    },
+    {
+      "id": "VNR202-C3C-082",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 9 khóa XI (5/2014) đã ban hành Nghị quyết số 33-NQ/TW về xây dựng và phát triển văn hóa, con người Việt Nam đáp ứng yêu cầu gì?",
+      "options": [
+        "Phát triển bền vững đất nước.",
+        "Hội nhập kinh tế khu vực ASEAN.",
+        "Cải cách hành chính nhà nước.",
+        "Xây dựng nông thôn mới."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết 33-NQ/TW (2014) xây dựng văn hóa, con người Việt Nam đáp ứng yêu cầu phát triển bền vững."
+    },
+    {
+      "id": "VNR202-C3C-083",
+      "type": "choice",
+      "prompt": "Tại Đại hội đại biểu toàn quốc lần thứ XII (1/2016), Đảng ta đã bổ sung nội dung gì vào nhiệm vụ xây dựng Đảng?",
+      "options": [
+        "Xây dựng Đảng trong sạch, vững mạnh về chính trị, tư tưởng, tổ chức và đạo đức.",
+        "Xây dựng Đảng về chính trị, tư tưởng và tổ chức.",
+        "Đổi mới phương thức lãnh đạo của Đảng đối với Mặt trận Tổ quốc.",
+        "Tăng cường công tác đối ngoại Đảng."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XII bổ sung xây dựng Đảng về đạo đức, cùng với chính trị, tư tưởng, tổ chức."
+    },
+    {
+      "id": "VNR202-C3C-084",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 6 khóa XII (10/2017) đã ban hành Nghị quyết số 18-NQ/TW nhằm mục tiêu trọng tâm nào?",
+      "options": [
+        "Tiếp tục đổi mới, sắp xếp tổ chức bộ máy của hệ thống chính trị tinh gọn, hoạt động hiệu lực, hiệu quả.",
+        "Cải cách chính sách tiền lương và bảo hiểm xã hội.",
+        "Phát triển kinh tế tư nhân trở thành động lực quan trọng.",
+        "Tăng cường công tác bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết 18-NQ/TW (2017): sắp xếp tổ chức bộ máy hệ thống chính trị tinh gọn, hiệu lực, hiệu quả."
+    },
+    {
+      "id": "VNR202-C3C-085",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 8 khóa XII (10/2018) đã ban hành Quy định số 08-QĐi/TW về nội dung gì đối với cán bộ, đảng viên?",
+      "options": [
+        "Trách nhiệm nêu gương của cán bộ, đảng viên, trước hết là Ủy viên Bộ Chính trị, Ủy viên Ban Bí thư, Ủy viên Ban Chấp hành Trung ương.",
+        "Những điều đảng viên không được làm.",
+        "Quy chế bầu cử trong Đảng.",
+        "Tiêu chuẩn chức danh cán bộ lãnh đạo, quản lý."
+      ],
+      "correct": 0,
+      "explanation": "Quy định 08-QĐi/TW (2018) về trách nhiệm nêu gương của cán bộ, đảng viên, trước hết là cấp cao."
+    },
+    {
+      "id": "VNR202-C3C-086",
+      "type": "choice",
+      "prompt": "Phương châm hành động được xác định tại Đại hội đại biểu toàn quốc lần thứ XIII của Đảng (1/2021) là gì?",
+      "options": [
+        "\"Đoàn kết - Dân chủ - Kỷ cương - Sáng tạo - Phát triển\".",
+        "\"Đoàn kết - Dân chủ - Kỷ cương - Đổi mới - Phát triển\".",
+        "\"Trí tuệ - Đổi mới - Dân chủ - Kỷ cương - Đoàn kết\".",
+        "\"Dân chủ - Kỷ cương - Sáng tạo - Hội nhập - Phát triển\"."
+      ],
+      "correct": 0,
+      "explanation": "Phương châm hành động của Đại hội XIII: \"Đoàn kết – Dân chủ – Kỷ cương – Sáng tạo – Phát triển\"."
+    },
+    {
+      "id": "VNR202-C3C-087",
+      "type": "choice",
+      "prompt": "Đại hội XIII của Đảng (1/2021) xác định động lực và nguồn lực phát triển quan trọng của đất nước là gì?",
+      "options": [
+        "Khơi dậy mạnh mẽ tinh thần yêu nước, ý chí tự cường dân tộc, sức mạnh đại đoàn kết toàn dân tộc và khát vọng phát triển đất nước phồn vinh, hạnh phúc.",
+        "Chỉ dựa vào nguồn vốn viện trợ phát triển chính thức (ODA).",
+        "Khai thác tối đa tài nguyên thiên nhiên và khoáng sản.",
+        "Tăng cường vay nợ nước ngoài để đầu tư hạ tầng."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XIII nhấn mạnh khơi dậy tinh thần yêu nước, ý chí tự cường và sức mạnh đại đoàn kết toàn dân tộc."
+    },
+    {
+      "id": "VNR202-C3C-088",
+      "type": "choice",
+      "prompt": "Trong hệ thống quan điểm chỉ đạo của Đại hội XIII (2021), Đảng ta xác định yếu tố nào là \"trung tâm\" của chiến lược phát triển và \"vừa là chủ thể, vừa là mục tiêu\" của sự phát triển?",
+      "options": [
+        "Nhân dân (con người).",
+        "Doanh nghiệp nhà nước.",
+        "Các tập đoàn kinh tế tư nhân.",
+        "Khoa học và công nghệ."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XIII xác định nhân dân (con người) là trung tâm, chủ thể của phát triển."
+    },
+    {
+      "id": "VNR202-C3C-089",
+      "type": "choice",
+      "prompt": "Về xây dựng và chỉnh đốn Đảng, Đại hội XIII (2021) đã bổ sung nhiệm vụ mới nào bên cạnh xây dựng Đảng về chính trị, tư tưởng, tổ chức và đạo đức?",
+      "options": [
+        "Xây dựng Đảng về cán bộ (xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược và người đứng đầu).",
+        "Xây dựng Đảng về kinh tế tài chính.",
+        "Xây dựng Đảng về quân sự quốc phòng.",
+        "Xây dựng Đảng về đối ngoại nhân dân."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XIII bổ sung xây dựng Đảng về cán bộ."
+    },
+    {
+      "id": "VNR202-C3C-090",
+      "type": "choice",
+      "prompt": "Đường lối đối ngoại của Việt Nam tại Đại hội XIII của Đảng nhấn mạnh việc thực hiện nhất quán đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển, đa dạng hóa, đa phương hóa và khẳng định vị thế của Việt Nam như thế nào?",
+      "options": [
+        "\"Việt Nam là bạn, là đối tác tin cậy và là thành viên tích cực, có trách nhiệm trong cộng đồng quốc tế\".",
+        "\"Việt Nam muốn là bạn với tất cả các nước\".",
+        "\"Việt Nam sẵn sàng là bạn, là đối tác tin cậy của các nước\".",
+        "\"Việt Nam chỉ tham gia các tổ chức kinh tế khu vực châu Á\"."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội XIII: Việt Nam là bạn, đối tác tin cậy và thành viên tích cực, có trách nhiệm trong cộng đồng quốc tế."
+    },
+    {
+      "id": "VNR202-C3C-091",
+      "type": "choice",
+      "prompt": "Cơ chế vận hành của hệ thống chính trị ở nước ta hiện nay được Đảng xác định là gì?",
+      "options": [
+        "Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ.",
+        "Nhà nước lãnh đạo, Đảng quản lý, Nhân dân giám sát.",
+        "Đảng, Nhà nước và Nhân dân cùng quản lý hành chính.",
+        "Quốc hội lãnh đạo, Chính phủ quản lý, Đảng giám sát."
+      ],
+      "correct": 0,
+      "explanation": "Cơ chế vận hành của hệ thống chính trị: Đảng lãnh đạo, Nhà nước quản lý, Nhân dân làm chủ."
+    },
+    {
+      "id": "VNR202-C3C-092",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng đã khẳng định: \"Đảng Cộng sản Việt Nam là đội tiên phong của giai cấp công nhân, đồng thời là đội tiên phong của nhân dân lao động và của dân tộc Việt Nam\"?",
+      "options": [
+        "Đại hội IX (2001).",
+        "Đại hội X (2006).",
+        "Đại hội XI (2011).",
+        "Đại hội XII (2016)."
+      ],
+      "correct": 1,
+      "explanation": "Theo đáp án tài liệu, Đại hội X (2006) khẳng định Đảng là đội tiên phong của giai cấp công nhân, đồng thời của nhân dân lao động và dân tộc."
+    },
+    {
+      "id": "VNR202-C3C-093",
+      "type": "choice",
+      "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ mấy của khóa XI đã ban hành Nghị quyết về \"Chiến lược bảo vệ Tổ quốc trong tình hình mới\" (Nghị quyết Trung ương 8 khóa XI, 10/2013)?",
+      "options": [
+        "Hội nghị Trung ương 4 khóa XI.",
+        "Hội nghị Trung ương 6 khóa XI.",
+        "Hội nghị Trung ương 8 khóa XI.",
+        "Hội nghị Trung ương 9 khóa XI."
+      ],
+      "correct": 2,
+      "explanation": "Nghị quyết 28-NQ/TW (Trung ương 8 khóa XI, 10/2013) về Chiến lược bảo vệ Tổ quốc trong tình hình mới."
+    },
+    {
+      "id": "VNR202-C3C-094",
+      "type": "choice",
+      "prompt": "Trong quá trình lãnh đạo cách mạng Việt Nam, Đảng ta luôn xác định đối tượng và đối tác trong quan hệ quốc tế theo phương châm nào?",
+      "options": [
+        "Những ai tôn trọng độc lập, chủ quyền, thiết lập và mở rộng quan hệ hữu nghị, hợp tác bình đẳng, cùng có lợi với Việt Nam đều là đối tác; bất kỳ thế lực nào có âm mưu và hành động chống phá mục tiêu của nước ta đều là đối tượng.",
+        "Chỉ coi các nước xã hội chủ nghĩa là đối tác, còn lại tất cả các nước khác đều là đối tượng.",
+        "Phân chia rạch ròi cứng nhắc giữa đối tác và đối tượng theo ý thức hệ.",
+        "Coi mọi nước lớn đều là đối tượng cần đề phòng tuyệt đối."
+      ],
+      "correct": 0,
+      "explanation": "Đảng xác định đối tác là bên tôn trọng độc lập, hợp tác với ta; đối tượng là thế lực chống phá mục tiêu của ta. Đây là cách nhìn linh hoạt, không cứng nhắc theo ý thức hệ."
+    },
+    {
+      "id": "VNR202-C3C-095",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 4 khóa XII (10/2016) đã chỉ ra bao nhiêu biểu hiện suy thoái về tư tưởng chính trị, đạo đức, lối sống và những biểu hiện \"tự diễn biến\", \"tự chuyển hóa\" trong nội bộ?",
+      "options": [
+        "18 biểu hiện.",
+        "24 biểu hiện.",
+        "27 biểu hiện (9 biểu hiện suy thoái về tư tưởng chính trị, 9 biểu hiện suy thoái về đạo đức, lối sống và 9 biểu hiện \"tự diễn biến\", \"tự chuyển hóa\").",
+        "30 biểu hiện."
+      ],
+      "correct": 2,
+      "explanation": "Nghị quyết Trung ương 4 khóa XII nêu 27 biểu hiện suy thoái, chia làm ba nhóm, mỗi nhóm 9 biểu hiện."
+    },
+    {
+      "id": "VNR202-C3C-096",
+      "type": "choice",
+      "prompt": "Trong hệ thống quan điểm của Đảng về kinh tế thị trường định hướng xã hội chủ nghĩa, vai trò của Nhà nước và thị trường được xác định như thế nào?",
+      "options": [
+        "Thị trường đóng vai trò quyết định trong việc huy động và phân bổ có hiệu quả các nguồn lực phát triển; Nhà nước đóng vai trò định hướng, xây dựng và hoàn thiện thể chế kinh tế, tạo môi trường cạnh tranh bình đẳng, minh bạch.",
+        "Nhà nước trực tiếp ấn định giá cả và phân phối mọi loại hàng hóa trên thị trường.",
+        "Thị trường tự điều tiết hoàn toàn, Nhà nước không can thiệp vào bất kỳ lĩnh vực kinh tế nào.",
+        "Chỉ áp dụng cơ chế thị trường cho khu vực kinh tế có vốn đầu tư nước ngoài."
+      ],
+      "correct": 0,
+      "explanation": "Thị trường quyết định phân bổ nguồn lực, Nhà nước định hướng và hoàn thiện thể chế."
+    },
+    {
+      "id": "VNR202-C3C-097",
+      "type": "choice",
+      "prompt": "Bài học kinh nghiệm nào được rút ra từ thực tiễn hơn 35 năm đổi mới khẳng định sự lãnh đạo của Đảng là nhân tố hàng đầu quyết định mọi thắng lợi của cách mạng Việt Nam?",
+      "options": [
+        "Trong quá trình đổi mới phải chủ động, không ngừng sáng tạo trên cơ sở kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội, vận dụng sáng tạo và phát triển chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh, kế thừa và phát huy truyền thống dân tộc, tiếp thu tinh hoa văn hóa nhân loại.",
+        "Sao chép nguyên xi mô hình phát triển kinh tế của các nước phương Tây.",
+        "Giữ nguyên mọi cơ chế, chính sách cũ không cần thay đổi để bảo đảm ổn định.",
+        "Chỉ tập trung phát triển kinh tế mà xem nhẹ công tác xây dựng, chỉnh đốn Đảng."
+      ],
+      "correct": 0,
+      "explanation": "Bài học đổi mới: chủ động, sáng tạo trên cơ sở kiên định mục tiêu độc lập dân tộc và CNXH."
+    },
+    {
+      "id": "VNR202-C3C-098",
+      "type": "choice",
+      "prompt": "Theo quan điểm của Đảng Cộng sản Việt Nam, thực hành tiết kiệm, phòng chống tham nhũng, lãng phí, tiêu cực có ý nghĩa như thế nào?",
+      "options": [
+        "Là nhiệm vụ vừa cấp bách, vừa lâu dài, gắn liền với công tác xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh, củng cố niềm tin của nhân dân đối với Đảng và chế độ.",
+        "Là công việc riêng của các cơ quan thanh tra, kiểm toán và tòa án.",
+        "Là phong trào mang tính chất nhất thời trong từng giai đoạn ngắn hạn.",
+        "Chỉ áp dụng đối với cán bộ giữ chức vụ lãnh đạo cấp cao."
+      ],
+      "correct": 0,
+      "explanation": "Phòng chống tham nhũng, lãng phí là nhiệm vụ vừa cấp bách vừa lâu dài, gắn với xây dựng Đảng."
+    },
+    {
+      "id": "VNR202-C3C-099",
+      "type": "choice",
+      "prompt": "Trong đường lối đổi mới kinh tế của Đảng từ Đại hội VI (1986) đến nay, mục tiêu của việc phát triển nền kinh tế nhiều thành phần là gì?",
+      "options": [
+        "Giải phóng mọi năng lực sản xuất, khai thác hiệu quả mọi nguồn lực trong và ngoài nước để phát triển lực lượng sản xuất, nâng cao đời sống nhân dân.",
+        "Thay thế hoàn toàn vai trò chủ đạo của kinh tế nhà nước bằng kinh tế tư nhân.",
+        "Quay trở lại cơ chế quản lý tập trung quan liêu, bao cấp.",
+        "Hạn chế sự phát triển của các doanh nghiệp vừa và nhỏ."
+      ],
+      "correct": 0,
+      "explanation": "Phát triển kinh tế nhiều thành phần nhằm giải phóng mọi năng lực sản xuất, huy động mọi nguồn lực."
+    },
+    {
+      "id": "VNR202-C3C-100",
+      "type": "choice",
+      "prompt": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) khẳng định đặc trưng bao trùm, tổng quát của xã hội xã hội chủ nghĩa ở Việt Nam là gì?",
+      "options": [
+        "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+        "Do nhân dân làm chủ.",
+        "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại.",
+        "Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc."
+      ],
+      "correct": 0,
+      "explanation": "Đặc trưng bao trùm: dân giàu, nước mạnh, dân chủ, công bằng, văn minh."
+    },
+    {
+      "id": "VNR202-C3C-101",
+      "type": "choice",
+      "prompt": "Quan điểm nhất quán của Đảng Cộng sản Việt Nam về mối quan hệ giữa tăng trưởng kinh tế và phát triển văn hóa, thực hiện tiến bộ, công bằng xã hội là gì?",
+      "options": [
+        "Không hy sinh tiến bộ và công bằng xã hội để chạy theo tăng trưởng kinh tế đơn thuần; thực hiện tiến bộ và công bằng xã hội ngay trong từng bước và từng chính sách phát triển.",
+        "Tập trung tối đa cho tăng trưởng GDP trước, sau khi giàu có mới giải quyết các vấn đề xã hội.",
+        "Chia đều của cải xã hội theo chủ nghĩa bình quân để bảo đảm công bằng tuyệt đối.",
+        "Chỉ chú trọng bảo tồn văn hóa truyền thống mà hạn chế phát triển kinh tế thị trường."
+      ],
+      "correct": 0,
+      "explanation": "Đảng chủ trương không hy sinh tiến bộ, công bằng xã hội để chạy theo tăng trưởng kinh tế đơn thuần."
+    },
+    {
+      "id": "VNR202-C3C-102",
+      "type": "choice",
+      "prompt": "Trong chiến lược hội nhập quốc tế hiện nay, Đảng ta xác định phương châm hội nhập như thế nào?",
+      "options": [
+        "Chủ động và tích cực hội nhập quốc tế toàn diện, sâu rộng, có hiệu quả; giữ vững độc lập, tự chủ, bảo vệ vững chắc lợi ích quốc gia - dân tộc.",
+        "Hội nhập quốc tế hoàn toàn theo sự sắp đặt của các tổ chức tài chính quốc tế.",
+        "Chỉ hội nhập về kinh tế, tuyệt đối không hội nhập về văn hóa, xã hội và quốc phòng an ninh.",
+        "Hạn chế tham gia các hiệp định thương mại tự do thế hệ mới để bảo hộ doanh nghiệp trong nước."
+      ],
+      "correct": 0,
+      "explanation": "Phương châm hội nhập: chủ động, tích cực, toàn diện, sâu rộng, hiệu quả, giữ vững độc lập tự chủ."
+    },
+    {
+      "id": "VNR202-C3C-103",
+      "type": "choice",
+      "prompt": "Theo tinh thần Đại hội XIII của Đảng (2021), khát vọng phát triển đất nước phồn vinh, hạnh phúc được khơi dậy dựa trên nền tảng sức mạnh nào?",
+      "options": [
+        "Tinh thần yêu nước, ý chí tự cường dân tộc và sức mạnh đại đoàn kết toàn dân tộc kết hợp với sức mạnh thời đại.",
+        "Nguồn viện trợ kinh tế từ các nước phát triển.",
+        "Lợi thế về dân số vàng và tài nguyên thiên nhiên chưa khai thác.",
+        "Hệ thống các tập đoàn kinh tế nước ngoài đầu tư tại Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "Khát vọng phát triển dựa trên tinh thần yêu nước, ý chí tự cường và đại đoàn kết, kết hợp sức mạnh thời đại."
+    },
+    {
+      "id": "VNR202-C3C-104",
+      "type": "choice",
+      "prompt": "Mục tiêu của việc xây dựng Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam của nhân dân, do nhân dân, vì nhân dân là gì?",
+      "options": [
+        "Bảo đảm tất cả quyền lực nhà nước thuộc về nhân dân; quyền lực nhà nước là thống nhất, có sự phân công rành mạch, phối hợp chặt chẽ và kiểm soát quyền lực hiệu quả giữa các cơ quan lập pháp, hành pháp và tư pháp.",
+        "Xây dựng bộ máy nhà nước tách rời khỏi sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+        "Thực hiện chế độ tam quyền phân lập đối trọng lẫn nhau như các nước tư bản phương Tây.",
+        "Tập trung toàn bộ quyền lực vào cơ quan hành chính ở trung ương."
+      ],
+      "correct": 0,
+      "explanation": "Quyền lực nhà nước thuộc về nhân dân, thống nhất, có phân công, phối hợp và kiểm soát giữa lập pháp, hành pháp, tư pháp."
+    },
+    {
+      "id": "VNR202-C3C-105",
+      "type": "choice",
+      "prompt": "Thành tựu vĩ đại và có ý nghĩa lịch sử của công cuộc đổi mới ở Việt Nam từ năm 1986 đến nay đã chứng minh điều gì?",
+      "options": [
+        "Đường lối đổi mới của Đảng là đúng đắn, sáng tạo; con đường đi lên chủ nghĩa xã hội của nước ta là phù hợp với thực tiễn Việt Nam và xu thế phát triển của lịch sử.",
+        "Việt Nam đã hoàn thành trọn vẹn mọi mục tiêu của thời kỳ quá độ lên chủ nghĩa xã hội.",
+        "Nước ta không còn phải đối mặt với bất kỳ khó khăn, thách thức nào trong quá trình phát triển.",
+        "Mô hình phát triển của Việt Nam hoàn toàn giống với mô hình của các nước tư bản phát triển."
+      ],
+      "correct": 0,
+      "explanation": "Thành tựu đổi mới chứng minh đường lối của Đảng đúng đắn, con đường lên CNXH phù hợp thực tiễn Việt Nam."
+    }
+  ]
+}

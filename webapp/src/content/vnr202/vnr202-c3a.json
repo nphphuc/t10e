@@ -1,0 +1,408 @@
+{
+  "id": "VNR202-C3A",
+  "title": "VNR202 — Chương 3.1 — Cả nước đi lên CNXH (1975–1986)",
+  "questions": [
+    {
+      "id": "VNR202-C3A-001",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng Cộng sản Việt Nam đề cập quá trình xây dựng chủ nghĩa xã hội và bảo vệ Tổ quốc?",
+      "options": [
+        "Đại hội lần thứ VII của Đảng",
+        "Đại hội lần thứ IV của Đảng",
+        "Đại hội lần thứ V của Đảng",
+        "Đại hội lần thứ VI của Đảng"
+      ],
+      "correct": 2,
+      "explanation": "Đại hội V (3/1982) xác định hai nhiệm vụ chiến lược: xây dựng thành công CNXH và sẵn sàng chiến đấu bảo vệ Tổ quốc."
+    },
+    {
+      "id": "VNR202-C3A-002",
+      "type": "choice",
+      "prompt": "Nhiệm vụ trước mắt cấp bách của CMVN sau chiến thắng 30/4/1975 là gì?",
+      "options": [
+        "Hoàn thành thống nhất nước nhà.",
+        "Hoàn thành cải cách ruộng đất.",
+        "Hoàn thành cải tạo XHCN.",
+        "Ba nhận định trên."
+      ],
+      "correct": 0,
+      "explanation": "Sau 30/4/1975, mỗi miền vẫn có tổ chức nhà nước riêng, nên nhiệm vụ cấp bách là thống nhất đất nước về mặt nhà nước."
+    },
+    {
+      "id": "VNR202-C3A-003",
+      "type": "choice",
+      "prompt": "Sau nhiệm vụ thống nhất về mặt nhà nước, tháng 4/1976 là phải?",
+      "options": [
+        "Tổng tuyển cử bầu Quốc hội.",
+        "Hàn gắn vết thương chiến tranh.",
+        "Hoàn thành cải tạo XHCN.",
+        "Đại hội Đảng."
+      ],
+      "correct": 0,
+      "explanation": "Ngày 25/4/1976 cả nước tổng tuyển cử bầu Quốc hội chung, bước quyết định để thống nhất về mặt nhà nước."
+    },
+    {
+      "id": "VNR202-C3A-004",
+      "type": "choice",
+      "prompt": "Tổng tuyển cử bầu Quốc hội tháng 4/1976 theo nguyên tắc nào?",
+      "options": [
+        "Dân chủ, phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín.",
+        "Dân chủ, bình đẳng, trực tiếp và bỏ phiếu kín.",
+        "Dân chủ, phổ thông, bình đẳng và bỏ phiếu kín."
+      ],
+      "correct": 0,
+      "explanation": "Cuộc tổng tuyển cử 1976 theo nguyên tắc phổ thông, bình đẳng, trực tiếp, bỏ phiếu kín và dân chủ."
+    },
+    {
+      "id": "VNR202-C3A-005",
+      "type": "choice",
+      "prompt": "Tên nước Cộng hòa xã hội chủ nghĩa Việt Nam, được thông qua vào thời gian nào?",
+      "options": [
+        "Năm 1980.",
+        "Năm 1985.",
+        "Năm 1975.",
+        "Năm 1976."
+      ],
+      "correct": 3,
+      "explanation": "Kỳ họp thứ nhất Quốc hội khóa VI (7/1976) quyết định tên nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+    },
+    {
+      "id": "VNR202-C3A-006",
+      "type": "choice",
+      "prompt": "Hội nghị hiệp thương chính trị của 2 đoàn đại biểu miền Bắc và miền Nam sau chiến thắng 30/4/1975 bàn về thống nhất nước nhà họp thời gian nào và ở đâu?",
+      "options": [
+        "Tháng 5/1975 tại Hà Nội.",
+        "Tháng 1/1976 tại Hà Nội.",
+        "Tháng 12/1976 tại Hà Nội.",
+        "Tháng 11/1975 tại Sài Gòn."
+      ],
+      "correct": 3,
+      "explanation": "Hội nghị hiệp thương chính trị thống nhất đất nước họp tại Sài Gòn (15–21/11/1975)."
+    },
+    {
+      "id": "VNR202-C3A-007",
+      "type": "choice",
+      "prompt": "Quốc hội đầu tiên của nước CHXHCN Việt Nam được bầu vào thời gian nào?",
+      "options": [
+        "Năm 1976.",
+        "Năm 1980.",
+        "Năm 1991.",
+        "Năm 1979."
+      ],
+      "correct": 0,
+      "explanation": "Quốc hội chung của nước CHXHCN Việt Nam (khóa VI) được bầu ngày 25/4/1976."
+    },
+    {
+      "id": "VNR202-C3A-008",
+      "type": "choice",
+      "prompt": "Mặt trận dân tộc thống nhất trên cả nước từ năm 1976 đến nay có tên gọi là gì?",
+      "options": [
+        "Mặt trận Bình dân Việt Nam.",
+        "Mặt trận nhân dân đoàn kết.",
+        "Mặt trận Tổ quốc Việt Nam.",
+        "Mặt trận Việt Minh."
+      ],
+      "correct": 2,
+      "explanation": "Năm 1977 các mặt trận ở hai miền hợp nhất thành Mặt trận Tổ quốc Việt Nam thống nhất."
+    },
+    {
+      "id": "VNR202-C3A-009",
+      "type": "choice",
+      "prompt": "Đại hội IV của Đảng được tổ chức ở đâu, khi nào và trong hoàn cảnh nào?",
+      "options": [
+        "Tháng 5/1975, tại Sài Gòn ngay sau chiến thắng 30/4/1975.",
+        "Tháng 12/1976 tại Hà Nội khi đất nước hòa bình thống nhất.",
+        "Tháng 2/1970 tại Củ Chi khi đất nước còn chia cắt.",
+        "Tháng 2/1979 tại Hà Nội khi Trung Quốc xâm lược biên giới phía Bắc."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội IV họp tại Hà Nội (12/1976) khi đất nước đã hòa bình, thống nhất."
+    },
+    {
+      "id": "VNR202-C3A-010",
+      "type": "choice",
+      "prompt": "Tại Đại hội IV Đảng lao động Việt Nam đổi tên thành:",
+      "options": [
+        "Đảng Cộng sản Đông Dương.",
+        "Đảng Cộng sản Việt Nam.",
+        "Đảng xã hội Việt Nam.",
+        "Đảng nhân dân cách mạng Việt Nam."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội IV (12/1976) đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam."
+    },
+    {
+      "id": "VNR202-C3A-011",
+      "type": "choice",
+      "prompt": "Đại hội IV của Đảng xác định đặc điểm lớn nhất của CMVN sau 1975 là?",
+      "options": [
+        "Nước ta đang ở trong quá trình từ một xã hội mà nền kinh tế là sản xuất nhỏ tiến thẳng lên CNXH bỏ qua giai đoạn phát triển TBCN.",
+        "Việt Nam tiếp tục đấu tranh giải phóng dân tộc.",
+        "Việt Nam cải cách mở cửa.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội IV xác định đặc điểm lớn nhất: từ nền sản xuất nhỏ tiến thẳng lên CNXH, bỏ qua giai đoạn phát triển TBCN."
+    },
+    {
+      "id": "VNR202-C3A-012",
+      "type": "choice",
+      "prompt": "Đại hội Đảng lần thứ IV xác định đặc điểm lớn của cách mạng nước ta sau năm 1975 là?",
+      "options": [
+        "Đất nước đang thực hiện quá trình đổi mới.",
+        "Tổ quốc đã hòa bình thống nhất cả nước quá độ tiến lên CNXH.",
+        "Đất nước đang đứng trước nguy cơ chiến tranh đế quốc.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội IV nhận định Tổ quốc đã hòa bình, thống nhất, cả nước đi lên CNXH."
+    },
+    {
+      "id": "VNR202-C3A-013",
+      "type": "choice",
+      "prompt": "Đổi tên Đảng lao động Việt Nam thành ĐCSVN tại đại hội nào của Đảng?",
+      "options": [
+        "Đại hội III/1960.",
+        "Đại hội II/1951.",
+        "Đại hội IV/1976.",
+        "Đại hội I/1935."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội IV (12/1976) đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam."
+    },
+    {
+      "id": "VNR202-C3A-014",
+      "type": "choice",
+      "prompt": "Nhiệm vụ trọng tâm trong đường lối phát triển kinh tế tại Đại hội Đảng IV là đề ra vấn đề gì?",
+      "options": [
+        "Coi nông nghiệp là mặt trận hàng đầu.",
+        "Phát triển công nghiệp nặng là then chốt.",
+        "Công nghiệp nhẹ là chủ đạo.",
+        "Đẩy mạnh CNH XHCN bằng ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ."
+      ],
+      "correct": 3,
+      "explanation": "Đại hội IV chủ trương đẩy mạnh CNH XHCN, ưu tiên công nghiệp nặng hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ."
+    },
+    {
+      "id": "VNR202-C3A-015",
+      "type": "choice",
+      "prompt": "Hạn chế của đường lối trong Đại hội Đảng IV trên lĩnh vực kinh tế là những hạn chế nào?",
+      "options": [
+        "Coi nông nghiệp là mặt trận hàng đầu.",
+        "Đẩy mạnh CNH XHCN theo hướng ưu tiên phát triển công nghiệp nặng.",
+        "Tập trung sản xuất hàng tiêu dùng.",
+        "Tập trung sản xuất hàng xuất khẩu."
+      ],
+      "correct": 1,
+      "explanation": "Hạn chế của Đại hội IV là nóng vội ưu tiên phát triển công nghiệp nặng quy mô lớn trong khi đất nước còn thiếu điều kiện."
+    },
+    {
+      "id": "VNR202-C3A-016",
+      "type": "choice",
+      "prompt": "Hạn chế của đường lối trong Đại hội IV của Đảng ở lĩnh vực kinh tế là gì?",
+      "options": [
+        "Xây dựng nền sản xuất hợp tác xã.",
+        "Tái thiết đất nước sau chiến tranh.",
+        "Tiếp tục đẩy mạnh cải tạo XHCN ở miền Nam.",
+        "Tiến hành đồng thời 3 cuộc cách mạng."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội IV nóng vội đẩy mạnh cải tạo XHCN ở miền Nam, xóa bỏ ồ ạt các thành phần kinh tế phi XHCN."
+    },
+    {
+      "id": "VNR202-C3A-017",
+      "type": "choice",
+      "prompt": "Hạn chế của đường lối Đại hội Đảng IV trong lĩnh vực kinh tế là?",
+      "options": [
+        "Thừa nhận nền kinh tế nhiều thành phần.",
+        "Chủ trương thu hút đầu tư nước ngoài.",
+        "Chủ trương xây dựng cơ chế kinh tế thị trường.",
+        "Duy trì quá lâu cơ chế kế hoạch hóa tập trung, quan liêu, bao cấp."
+      ],
+      "correct": 3,
+      "explanation": "Duy trì quá lâu cơ chế kế hoạch hóa tập trung, quan liêu, bao cấp là hạn chế lớn của Đại hội IV."
+    },
+    {
+      "id": "VNR202-C3A-018",
+      "type": "choice",
+      "prompt": "Hội nghị nào của Đảng trong nhiệm kỳ Đại hội IV đánh dấu bước đột phá đầu tiên trong đổi mới tư duy kinh tế với chủ trương khắc phục khuyết điểm sai lầm, phá bỏ những rào cản để cho sản xuất được bung ra?",
+      "options": [
+        "Hội nghị TW5/1977.",
+        "Hội nghị TW6, khóa 4 tháng 8/1979.",
+        "Hội nghị Bộ Chính trị tháng 12/1974.",
+        "Hội nghị Bộ Chính trị tháng 1/1975."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị Trung ương 6 khóa IV (8/1979) chủ trương làm cho sản xuất \"bung ra\", là bước đột phá đầu tiên."
+    },
+    {
+      "id": "VNR202-C3A-019",
+      "type": "choice",
+      "prompt": "Đổi mới bước đầu trong chính sách của Đảng đối với cơ chế quản lý kinh tế trong nông nghiệp là gì?",
+      "options": [
+        "Hội đồng chính phủ ra quyết định (10/1979) về việc tận dụng đất đai nông nghiệp.",
+        "Quyết định của TW Đảng coi nông nghiệp là mặt trận hàng đầu.",
+        "Chỉ thị số 10-CT/TW tháng 1/1987 về khoán hộ trong nông nghiệp.",
+        "Chỉ thị 100-CT/TW tháng 1/1981 của Ban bí thư TW Đảng về khoán sản phẩm trong nông nghiệp đến người lao động và hợp tác xã."
+      ],
+      "correct": 3,
+      "explanation": "Chỉ thị 100-CT/TW (1/1981) thực hiện khoán sản phẩm đến nhóm và người lao động trong hợp tác xã."
+    },
+    {
+      "id": "VNR202-C3A-020",
+      "type": "choice",
+      "prompt": "Đóng góp nổi bật của Đại hội V năm 1982 đã bổ sung và phát triển đường lối xây dựng CNXH là gì?",
+      "options": [
+        "Lý luận về CNH xã hội chủ nghĩa.",
+        "Lý luận về chặng đường đầu tiên của thời kỳ quá độ lên CNXH.",
+        "Lý luận về con đường thống nhất đất nước.",
+        "Lý luận về cách mạng dân tộc dân chủ nhân dân."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội V đóng góp lý luận về chặng đường đầu tiên của thời kỳ quá độ."
+    },
+    {
+      "id": "VNR202-C3A-021",
+      "type": "choice",
+      "prompt": "Đại hội Đảng lần thứ V đề ra phương hướng, nội dung của công nghiệp hóa XHCN trong chặng đường đầu tiên của thời kỳ quá độ là:",
+      "options": [
+        "Coi nông nghiệp là mặt trận hàng đầu.",
+        "Phát triển nền kinh tế thị trường.",
+        "Ưu tiên phát triển công nghiệp nặng.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội V chủ trương coi nông nghiệp là mặt trận hàng đầu trong chặng đường đầu tiên."
+    },
+    {
+      "id": "VNR202-C3A-022",
+      "type": "choice",
+      "prompt": "Chủ trương của Đảng tại Hội nghị TW8, khóa V tháng 6/1985 được coi là bước đột phá thứ hai trong quá trình tìm tòi đổi mới tư duy kinh tế, bước đột phá đó là gì?",
+      "options": [
+        "Chủ trương xóa bỏ kinh tế nghèo nàn lạc hậu.",
+        "Chủ trương đưa nước ta thành nước phát triển.",
+        "Chủ trương xóa bỏ cơ chế kế hoạch hóa, tập trung bao cấp để chuyển sang nền kinh tế hạch toán, kinh doanh XHCN.",
+        "Chủ trương xây dựng nền kinh tế thị trường."
+      ],
+      "correct": 2,
+      "explanation": "Hội nghị Trung ương 8 khóa V (6/1985) chủ trương xóa bỏ cơ chế tập trung bao cấp, chuyển sang hạch toán kinh doanh, là bước đột phá thứ hai."
+    },
+    {
+      "id": "VNR202-C3A-023",
+      "type": "choice",
+      "prompt": "Sau đại thắng mùa Xuân năm 1975, nhiệm vụ cấp thiết hàng đầu của toàn Đảng, toàn dân ta là gì?",
+      "options": [
+        "Khôi phục kinh tế và hàn gắn vết thương chiến tranh.",
+        "Hoàn thành thống nhất đất nước về mặt nhà nước.",
+        "Tiến hành cải tạo xã hội chủ nghĩa ở miền Nam.",
+        "Xây dựng cơ sở vật chất kỹ thuật cho chủ nghĩa xã hội."
+      ],
+      "correct": 1,
+      "explanation": "Sau đại thắng 1975, nhiệm vụ cấp thiết hàng đầu là thống nhất đất nước về mặt nhà nước."
+    },
+    {
+      "id": "VNR202-C3A-024",
+      "type": "choice",
+      "prompt": "Kỳ họp thứ nhất của Quốc hội nước Việt Nam thống nhất (Quốc hội khóa VI) họp từ ngày 24/6 đến 3/7/1976 đã không thông qua quyết định nào sau đây?",
+      "options": [
+        "Đặt tên nước là Cộng hòa Xã hội chủ nghĩa Việt Nam.",
+        "Quy định Quốc kỳ, Quốc huy, Quốc ca và Thủ đô là Hà Nội.",
+        "Đổi tên thành phố Sài Gòn - Gia Định thành Thành phố Hồ Chí Minh.",
+        "Thông qua Hiến pháp mới của nước Cộng hòa Xã hội chủ nghĩa Việt Nam."
+      ],
+      "correct": 3,
+      "explanation": "Quốc hội khóa VI quyết định tên nước, quốc kỳ, quốc ca, thủ đô và đổi tên Sài Gòn thành TP Hồ Chí Minh."
+    },
+    {
+      "id": "VNR202-C3A-025",
+      "type": "choice",
+      "prompt": "Nguyên nhân chủ yếu dẫn đến cuộc khủng hoảng kinh tế - xã hội trầm trọng ở nước ta vào cuối những năm 70 đầu những năm 80 của thế kỷ XX là gì?",
+      "options": [
+        "Chỉ do hậu quả nặng nề của chiến tranh và sự bao vây cấm vận của đế quốc Mỹ.",
+        "Do những sai lầm khuyết điểm chủ quan duy ý chí trong đường lối xây dựng chủ nghĩa xã hội và duy trì quá lâu cơ chế tập trung quan liêu, bao cấp.",
+        "Do thiên tai, lũ lụt xảy ra liên tiếp trên diện rộng.",
+        "Do sự sụp đổ của hệ thống xã hội chủ nghĩa ở Liên Xô và Đông Âu."
+      ],
+      "correct": 1,
+      "explanation": "Khủng hoảng cuối thập niên 70 chủ yếu do sai lầm chủ quan, duy ý chí trong lãnh đạo kinh tế."
+    },
+    {
+      "id": "VNR202-C3A-026",
+      "type": "choice",
+      "prompt": "Bước đột phá thứ ba trong quá trình tìm tòi, đổi mới tư duy kinh tế của Đảng trước Đại hội VI được thể hiện qua văn kiện nào?",
+      "options": [
+        "Nghị quyết Hội nghị Trung ương 6 khóa IV (8/1979).",
+        "Nghị quyết Hội nghị Trung ương 8 khóa V (6/1985).",
+        "Kết luận của Bộ Chính trị khóa V về một số vấn đề thuộc quan điểm kinh tế (8/1986).",
+        "Chỉ thị 100-CT/TW của Ban Bí thư (1/1981)."
+      ],
+      "correct": 2,
+      "explanation": "Bước đột phá thứ ba là Kết luận của Bộ Chính trị (8/1986) về một số vấn đề quan điểm kinh tế."
+    },
+    {
+      "id": "VNR202-C3A-027",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ V của Đảng (3/1982) xác định chặng đường đầu tiên của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là khoảng thời gian nào?",
+      "options": [
+        "Những năm 80 của thế kỷ XX (gồm kế hoạch 5 năm 1981 - 1985 và những năm còn lại của thập kỷ 80).",
+        "Từ năm 1976 đến năm 1980.",
+        "Từ năm 1986 đến năm 1996.",
+        "Từ năm 1991 đến năm 2000."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội V xác định chặng đường đầu tiên là những năm 80 của thế kỷ XX."
+    },
+    {
+      "id": "VNR202-C3A-028",
+      "type": "choice",
+      "prompt": "Sự kiện nào đánh dấu Việt Nam chính thức trở thành thành viên thứ 149 của Liên Hợp Quốc?",
+      "options": [
+        "Ngày 20/9/1977.",
+        "Ngày 28/7/1995.",
+        "Ngày 11/1/2007.",
+        "Ngày 11/7/1995."
+      ],
+      "correct": 0,
+      "explanation": "Ngày 20/9/1977 Việt Nam trở thành thành viên thứ 149 của Liên Hợp Quốc."
+    },
+    {
+      "id": "VNR202-C3A-029",
+      "type": "choice",
+      "prompt": "Sau năm 1975, nhân dân Việt Nam phải tiến hành hai cuộc chiến tranh bảo vệ biên giới Tổ quốc ở những khu vực nào?",
+      "options": [
+        "Biên giới Tây Nam (chống tập đoàn Pôn Pốt) và biên giới phía Bắc (chống quân Trung Quốc xâm lược).",
+        "Biên giới Việt - Lào và biên giới Tây Nam.",
+        "Vùng biển Đông và biên giới Việt - Lào.",
+        "Biên giới phía Bắc và miền Trung Tây Nguyên."
+      ],
+      "correct": 0,
+      "explanation": "Sau 1975 có chiến tranh bảo vệ biên giới Tây Nam (chống Pôn Pốt) và biên giới phía Bắc (1979)."
+    },
+    {
+      "id": "VNR202-C3A-030",
+      "type": "choice",
+      "prompt": "Đặc trưng nổi bật của cơ chế quản lý kinh tế ở nước ta thời kỳ trước đổi mới (trước năm 1986) là gì?",
+      "options": [
+        "Cơ chế kế hoạch hóa tập trung, quan liêu, bao cấp.",
+        "Cơ chế thị trường có sự quản lý của Nhà nước.",
+        "Cơ chế tự do hóa thương mại hoàn toàn.",
+        "Cơ chế kinh tế mở hướng về xuất khẩu."
+      ],
+      "correct": 0,
+      "explanation": "Trước đổi mới, nước ta dùng cơ chế kế hoạch hóa tập trung, quan liêu, bao cấp."
+    },
+    {
+      "id": "VNR202-C3A-031",
+      "type": "choice",
+      "prompt": "Đường lối công nghiệp hóa thời kỳ trước đổi mới (1960 - 1985) ở nước ta có đặc điểm chủ yếu nào?",
+      "options": [
+        "Ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ, nhưng trên thực tế thường thiên về ưu tiên phát triển công nghiệp nặng quy mô lớn.",
+        "Lấy công nghiệp nhẹ và dịch vụ làm mũi nhọn hàng đầu.",
+        "Gắn chặt công nghiệp hóa với hiện đại hóa và phát triển kinh tế tri thức.",
+        "Mở cửa thu hút mạnh mẽ vốn đầu tư trực tiếp nước ngoài để làm công nghiệp."
+      ],
+      "correct": 0,
+      "explanation": "Trước đổi mới, công nghiệp hóa trên thực tế thiên về ưu tiên công nghiệp nặng quy mô lớn."
+    }
+  ]
+}

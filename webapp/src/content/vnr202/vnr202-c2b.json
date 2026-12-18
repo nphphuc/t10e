@@ -1,0 +1,1163 @@
+{
+  "id": "VNR202-C2B",
+  "title": "VNR202 — Chương 2.2 — Kháng chiến chống Mỹ (1954–1975)",
+  "questions": [
+    {
+      "id": "VNR202-C2B-001",
+      "type": "choice",
+      "prompt": "Theo lời kêu gọi của Chủ tịch Hồ Chí Minh, quân dân miền Bắc đã dấy lên các phong trào: Ba sẵn sàng là của ...; Tay cày, tay súng là của ... và nhằm thẳng quân thù mà bắn là ở phong trào ... Cụm từ còn thiếu trong dấu \"...\" là?",
+      "options": [
+        "Phong trào thanh niên / Phong trào nông dân / Chiến đấu",
+        "Phong trào phụ nữ / Phong trào công nhân, nông dân / Chiến đấu",
+        "Phong trào công nhân, nông dân / Phong trào thanh niên / Chiến đấu",
+        "Phong trào chiến đấu / Phong trào nông dân / Khẩu hiệu"
+      ],
+      "correct": 0,
+      "explanation": "Ba sẵn sàng là phong trào của thanh niên, Tay cày tay súng của nông dân, còn \"nhằm thẳng quân thù mà bắn\" là khẩu hiệu thi đua chiến đấu."
+    },
+    {
+      "id": "VNR202-C2B-002",
+      "type": "choice",
+      "prompt": "Nhiệm vụ của cách mạng miền Bắc sau năm 1954 là gì?",
+      "options": [
+        "Đấu tranh chống Mỹ - Diệm.",
+        "Tiến hành cách mạng dân tộc dân chủ nhân dân.",
+        "Chuyển sang tiến hành cách mạng xã hội chủ nghĩa.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 2,
+      "explanation": "Sau 1954 miền Bắc hoàn toàn giải phóng nên chuyển sang cách mạng XHCN, làm hậu phương cho miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-003",
+      "type": "choice",
+      "prompt": "Để hoàn thành nhiệm vụ chung của cách mạng nước ta năm 1954 - 1975 thì vai trò của miền Bắc là:",
+      "options": [
+        "Miền Bắc là hậu phương có vai trò quyết định nhất đến sự nghiệp cách mạng của cả nước.",
+        "Miền Bắc là hậu phương có vai trò quyết định nhất đến sự nghiệp cách mạng của miền Nam.",
+        "Miền Bắc là hậu phương có nhiệm vụ chi viện cho miền Nam.",
+        "Miền Bắc là hậu phương nên phải bảo vệ cho cách mạng miền Nam."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội III xác định cách mạng XHCN ở miền Bắc giữ vai trò quyết định nhất đối với sự nghiệp cách mạng cả nước."
+    },
+    {
+      "id": "VNR202-C2B-004",
+      "type": "choice",
+      "prompt": "Đảng, Chính phủ và Chủ tịch HCM kêu gọi đồng bào thực hiện tuần lễ vàng, quỹ độc lập nhằm mục đích gì?",
+      "options": [
+        "Giải quyết khó khăn về tài chính của đất nước.",
+        "Quyên góp tiền để công nghiệp hóa đất nước.",
+        "Quyên góp vàng bạc để xây dựng đất nước.",
+        "Để hỗ trợ giải quyết nạn đói."
+      ],
+      "correct": 0,
+      "explanation": "\"Tuần lễ vàng\" và \"Quỹ độc lập\" nhằm giải quyết khó khăn tài chính của nhà nước non trẻ sau Cách mạng Tháng Tám."
+    },
+    {
+      "id": "VNR202-C2B-005",
+      "type": "choice",
+      "prompt": "Nhiệm vụ của cách mạng miền Nam sau 1954 là gì?",
+      "options": [
+        "Tiến hành đấu tranh vũ trang để đánh bại chiến tranh xâm lược của Mỹ - Diệm.",
+        "Tiến hành cuộc cách mạng dân tộc dân chủ.",
+        "Cùng với miền Bắc tiến hành công cuộc xây dựng CNXH.",
+        "Các phương án trên đúng."
+      ],
+      "correct": 1,
+      "explanation": "Sau 1954, miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân chống Mỹ – Diệm."
+    },
+    {
+      "id": "VNR202-C2B-006",
+      "type": "choice",
+      "prompt": "Đường lối thể hiện sự sáng tạo, độc đáo của Đảng trong kháng chiến chống Mỹ cứu nước đó là:",
+      "options": [
+        "Tiến hành cách mạng XHCN ở miền Bắc.",
+        "Tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam.",
+        "Tiến hành đồng thời cách mạng dân tộc dân chủ ở miền Nam và cách mạng XHCN ở miền Bắc.",
+        "Các nhận định trên sai."
+      ],
+      "correct": 2,
+      "explanation": "Điểm sáng tạo là tiến hành đồng thời hai chiến lược cách mạng ở hai miền để thực hiện mục tiêu chung thống nhất đất nước."
+    },
+    {
+      "id": "VNR202-C2B-007",
+      "type": "choice",
+      "prompt": "Cách mạng miền Nam có vai trò như thế nào trong việc đánh đổ ách thống trị của đế quốc Mỹ và tay sai của chúng, giải phóng miền Nam thống nhất đất nước?",
+      "options": [
+        "Có vai trò quan trọng nhất.",
+        "Có vai trò cơ bản nhất.",
+        "Có vai trò quyết định nhất.",
+        "Có vai trò quyết định trực tiếp nhất."
+      ],
+      "correct": 3,
+      "explanation": "Đại hội III xác định cách mạng miền Nam có vai trò quyết định trực tiếp đối với giải phóng miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-008",
+      "type": "choice",
+      "prompt": "Chủ trương của Đảng trong giai đoạn đầu chống chiến lược chiến tranh đơn phương của đế quốc Mỹ là gì?",
+      "options": [
+        "Đấu tranh chính trị là chủ yếu.",
+        "Đấu tranh vũ trang và đấu tranh chính trị.",
+        "Mở nhiều trận đánh lớn giành thắng lợi quyết định.",
+        "Phương án b và c đúng."
+      ],
+      "correct": 0,
+      "explanation": "Giai đoạn đầu (1954–1959), Đảng chủ trương miền Nam đấu tranh chính trị là chủ yếu, giữ gìn lực lượng."
+    },
+    {
+      "id": "VNR202-C2B-009",
+      "type": "choice",
+      "prompt": "Chiến lược chiến tranh đơn phương của đế quốc Mỹ ở miền Nam Việt Nam diễn ra trong thời gian nào?",
+      "options": [
+        "1954-1957.",
+        "1954-1960.",
+        "1954-1964.",
+        "1965-1968."
+      ],
+      "correct": 1,
+      "explanation": "Chiến lược \"chiến tranh đơn phương\" của Mỹ – Diệm kéo dài từ 1954 đến 1960."
+    },
+    {
+      "id": "VNR202-C2B-010",
+      "type": "choice",
+      "prompt": "Những chủ trương chỉ đạo chiến lược của Đảng đối với cách mạng miền Nam trong kháng chiến chống Mỹ cứu nước thể hiện qua nghị quyết:",
+      "options": [
+        "Nghị quyết 15 tháng 1/1959.",
+        "Nghị quyết 18 tháng 1/1970.",
+        "Nghị quyết 16 tháng 4/1959.",
+        "Nghị quyết 21 tháng 7/1973."
+      ],
+      "correct": 0,
+      "explanation": "Nghị quyết Trung ương 15 (1/1959) xác định con đường bạo lực cách mạng cho miền Nam, mở đường cho Đồng khởi."
+    },
+    {
+      "id": "VNR202-C2B-011",
+      "type": "choice",
+      "prompt": "Thủ đoạn chủ yếu được Mỹ coi là xương sống của chiến lược chiến tranh đặc biệt ở miền Nam là:",
+      "options": [
+        "Xây dựng ấp chiến lược.",
+        "Sử dụng chất độc da cam.",
+        "Đánh phá miền Bắc.",
+        "Xây dựng hàng rào điện tử Mắcnamara."
+      ],
+      "correct": 0,
+      "explanation": "\"Ấp chiến lược\" được Mỹ coi là \"xương sống\" của Chiến tranh đặc biệt nhằm tách dân khỏi cách mạng."
+    },
+    {
+      "id": "VNR202-C2B-012",
+      "type": "choice",
+      "prompt": "Đại hội Đảng toàn quốc lần thứ III tháng 9/1960 đưa đường lối chiến lược cho cách mạng Việt Nam trong giai đoạn mới đó là đường lối nào?",
+      "options": [
+        "Tiến hành đồng thời 3 cuộc cách mạng - CMQHSX, CMKHKT và CM tư tưởng văn hóa.",
+        "Tiến hành đồng thời CMXHCN ở miền Bắc và cách mạng DTDC ở miền Nam.",
+        "Tiến hành cách mạng dân tộc dân chủ nhân dân.",
+        "Tiến hành cách mạng tư sản dân quyền và thổ địa cách mạng."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội III (9/1960) đề ra đường lối tiến hành đồng thời cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ ở miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-013",
+      "type": "choice",
+      "prompt": "Đại hội nào của Đảng là Đại hội xây dựng CNXH ở miền Bắc và đấu tranh hòa bình thống nhất nước nhà?",
+      "options": [
+        "Đại hội II.",
+        "Đại hội III.",
+        "Đại hội IV.",
+        "Đại hội V."
+      ],
+      "correct": 1,
+      "explanation": "Hồ Chí Minh gọi Đại hội III là Đại hội xây dựng CNXH ở miền Bắc và đấu tranh hòa bình thống nhất nước nhà."
+    },
+    {
+      "id": "VNR202-C2B-014",
+      "type": "choice",
+      "prompt": "Đường lối chiến lược chung của cách mạng nước ta được Đại hội III/1960 của Đảng là lý tưởng ĐLDT và CNXH thể hiện như thế nào?",
+      "options": [
+        "Xây dựng và Bảo vệ vững chắc Tổ quốc Việt Nam XHCN.",
+        "Cả nước xây dựng CNXH.",
+        "Tiến hành đồng thời 2 chiến lược cách mạng: Cách mạng XHCN ở miền Bắc và cách mạng DTDC nhân dân ở miền Nam.",
+        "Quá độ lên CNXH."
+      ],
+      "correct": 2,
+      "explanation": "Đường lối chung của Đại hội III là tiến hành đồng thời cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-015",
+      "type": "choice",
+      "prompt": "Điền vào chỗ trống: Phong trào Đồng Khởi đã đánh dấu bước phát triển của cách mạng miền Nam chuyển từ thế ... sang thế ...",
+      "options": [
+        "Bị động / tiến công.",
+        "Phòng ngự bị động / phản công.",
+        "Giữ gìn lực lượng / tiến công.",
+        "Bị động / chủ động."
+      ],
+      "correct": 2,
+      "explanation": "Đồng khởi đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công."
+    },
+    {
+      "id": "VNR202-C2B-016",
+      "type": "choice",
+      "prompt": "Ý nghĩa phong trào Đồng Khởi với cách mạng miền Nam là?",
+      "options": [
+        "Buộc Mỹ phải tôn trọng và thi hành Hiệp định Giơnevơ.",
+        "Buộc Mỹ phải ngồi đàm phán với Việt Nam.",
+        "Chuyển cách mạng miền Nam từ giữ gìn lực lượng sang chủ động tiến công.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 2,
+      "explanation": "Đồng khởi chuyển cách mạng miền Nam từ giữ gìn lực lượng sang chủ động tiến công."
+    },
+    {
+      "id": "VNR202-C2B-017",
+      "type": "choice",
+      "prompt": "Mặt trận dân tộc giải phóng miền Nam Việt Nam thành lập khi nào và ở đâu?",
+      "options": [
+        "Ngày 20/12/1960 tại Tây Ninh.",
+        "Ngày 20/2/1975 tại Sài Gòn.",
+        "Ngày 27/1/1973 tại Bến Tre.",
+        "Ngày 20/12/1975 tại Phước Long."
+      ],
+      "correct": 0,
+      "explanation": "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam thành lập ngày 20/12/1960 tại Tây Ninh."
+    },
+    {
+      "id": "VNR202-C2B-018",
+      "type": "choice",
+      "prompt": "Đặc điểm cơ bản của Việt Nam sau tháng 7/1954 là?",
+      "options": [
+        "Bị chia cắt làm 2 miền.",
+        "Bị chia cắt 3 kỳ với 3 chế độ chính trị khác nhau.",
+        "Hòa bình thống nhất cả nước bước vào thời kỳ quá độ.",
+        "Mỹ đưa quân viễn chinh và chư hầu vào miền Nam Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "Sau tháng 7/1954, Việt Nam tạm thời bị chia cắt làm hai miền ở vĩ tuyến 17."
+    },
+    {
+      "id": "VNR202-C2B-019",
+      "type": "choice",
+      "prompt": "Nhiệm vụ cơ bản nhất của cách mạng nước ta sau 1954 là?",
+      "options": [
+        "Xây dựng CNXH ở miền Bắc, hỗ trợ cho cách mạng miền Nam.",
+        "Miền Bắc xây dựng CNXH chi viện cho miền Nam, miền Nam tiến hành cách mạng DT dân chủ nhân dân bảo vệ miền Bắc thực hiện thống nhất nước nhà.",
+        "Miền Bắc xây dựng CNXH, miền Nam tiến hành cách mạng dân tộc dân chủ nhân dân.",
+        "Tiến hành CMDTDC nhân dân ở miền Nam chống Mỹ - ngụy."
+      ],
+      "correct": 1,
+      "explanation": "Nhiệm vụ chung: miền Bắc xây dựng CNXH, chi viện miền Nam; miền Nam làm cách mạng dân tộc dân chủ, tiến tới thống nhất."
+    },
+    {
+      "id": "VNR202-C2B-020",
+      "type": "choice",
+      "prompt": "Khẩu hiệu chủ yếu trong các cuộc đấu tranh chính trị của nhân dân miền Nam sau 1954 là?",
+      "options": [
+        "Đòi thi hành hiệp định Giơnevơ, đòi hiệp thương tổng tuyển cử.",
+        "Hoàn toàn độc lập.",
+        "Tổ quốc trên hết, dân tộc trên hết.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 0,
+      "explanation": "Sau 1954, khẩu hiệu chủ yếu ở miền Nam là đòi thi hành Hiệp định Giơnevơ và hiệp thương tổng tuyển cử."
+    },
+    {
+      "id": "VNR202-C2B-021",
+      "type": "choice",
+      "prompt": "Một phong trào thi đua ở miền Nam trong thời kỳ chống chiến lược Chiến tranh đặc biệt đó là?",
+      "options": [
+        "Nắm thắt lưng địch mà đánh.",
+        "Tìm Mỹ mà đánh tìm ngụy mà diệt.",
+        "Thi đua Ấp Bắc giết giặc lập công.",
+        "Vành đai diệt Mỹ."
+      ],
+      "correct": 2,
+      "explanation": "Sau chiến thắng Ấp Bắc (1/1963), miền Nam dấy lên phong trào \"Thi đua Ấp Bắc, giết giặc lập công\"."
+    },
+    {
+      "id": "VNR202-C2B-022",
+      "type": "choice",
+      "prompt": "Biện pháp nào không được Mỹ - Diệm áp dụng trong quá trình thực hiện chiến lược Chiến tranh đặc biệt?",
+      "options": [
+        "Tiến hành cuộc chiến tranh phá hoại bằng không quân và hải quân ra miền Bắc.",
+        "Trang bị phương tiện chiến tranh hiện đại, phổ biến chiến thuật trực thăng vận, thiết xa vận cho quân ngụy.",
+        "Tăng cường viện trợ quân sự cho chính quyền Diệm.",
+        "Tiến hành các cuộc hành quân càn quét quy mô lớn vào các căn cứ cách mạng."
+      ],
+      "correct": 0,
+      "explanation": "Chiến tranh phá hoại miền Bắc bằng không quân, hải quân thuộc Chiến tranh cục bộ (từ 1965), không phải Chiến tranh đặc biệt."
+    },
+    {
+      "id": "VNR202-C2B-023",
+      "type": "choice",
+      "prompt": "Một phong trào thanh niên được phát động trong năm 1965 ở miền Nam là:",
+      "options": [
+        "Phong trào hai giỏi.",
+        "Phong trào ba sẵn sàng.",
+        "Phong trào năm xung phong.",
+        "Phong trào thi đua dũng sĩ diệt Mỹ."
+      ],
+      "correct": 2,
+      "explanation": "Năm 1965 thanh niên miền Nam có phong trào \"Năm xung phong\"; miền Bắc có \"Ba sẵn sàng\"."
+    },
+    {
+      "id": "VNR202-C2B-024",
+      "type": "choice",
+      "prompt": "Lấy cớ gây chiến tranh phá hoại ra miền Bắc lần thứ nhất thì đế quốc Mỹ đã làm gì?",
+      "options": [
+        "Trả đũa việc Việt Nam bắn cảnh cáo tàu chiến Mỹ xâm phạm vùng biển miền Bắc.",
+        "Trả đũa việc Việt Nam tấn công doanh trại quân đội Mỹ ở Plâyku.",
+        "Ném bom đánh phá một số nơi ở miền Bắc.",
+        "Dựng lên sự kiện Vịnh Bắc Bộ."
+      ],
+      "correct": 3,
+      "explanation": "Mỹ dựng lên \"sự kiện Vịnh Bắc Bộ\" (8/1964) làm cớ ném bom miền Bắc."
+    },
+    {
+      "id": "VNR202-C2B-025",
+      "type": "choice",
+      "prompt": "Sự khác nhau của chiến lược chiến tranh cục bộ và chiến tranh đặc biệt?",
+      "options": [
+        "Chiến tranh cục bộ là hình thức chiến tranh của chủ nghĩa thực dân mới.",
+        "Chiến tranh cục bộ được tiến hành dưới sự chỉ đạo của cố vấn Mỹ và phương tiện chiến tranh hiện đại của Mỹ.",
+        "Chiến tranh cục bộ tiến hành bằng quân chủ lực Mỹ, quân chư hầu và quân ngụy.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 2,
+      "explanation": "Chiến tranh cục bộ dùng quân viễn chinh Mỹ, quân chư hầu và quân ngụy; Chiến tranh đặc biệt chủ yếu dùng quân ngụy."
+    },
+    {
+      "id": "VNR202-C2B-026",
+      "type": "choice",
+      "prompt": "Quân đội những nước nào từng tham gia vào cuộc chiến tranh xâm lược của Mỹ ở miền Nam Việt Nam?",
+      "options": [
+        "Inđônêxia, Úc, New Zealand, Thái Lan.",
+        "Malaixia, Úc, New Zealand.",
+        "Úc, New Zealand, Hàn Quốc, Thái Lan và Philippines.",
+        "Singapore, New Zealand, Thái Lan."
+      ],
+      "correct": 2,
+      "explanation": "Úc, New Zealand, Hàn Quốc, Thái Lan và Philippines từng đưa quân tham chiến cùng Mỹ."
+    },
+    {
+      "id": "VNR202-C2B-027",
+      "type": "choice",
+      "prompt": "Mặt trận dân tộc thống nhất được Đảng thành lập và lãnh đạo trong thời kỳ 1954 - 1975 là gì?",
+      "options": [
+        "Mặt trận Tổ quốc Việt Nam ở miền Bắc và Mặt trận dân tộc giải phóng ở miền Nam.",
+        "Mặt trận dân chủ Việt Nam.",
+        "Mặt trận nhân dân giải phóng miền Nam.",
+        "Mặt trận đoàn kết Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "Thời kỳ 1954–1975: miền Bắc có Mặt trận Tổ quốc Việt Nam, miền Nam có Mặt trận Dân tộc Giải phóng miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-028",
+      "type": "choice",
+      "prompt": "Thực hiện chiến lược chiến tranh cục bộ thì Mỹ đã đẩy mạnh chiến tranh xâm lược ở miền Nam và:",
+      "options": [
+        "Mở rộng chiến tranh phá hoại ra miền Bắc.",
+        "Mở rộng chiến tranh xâm lược Lào - Campuchia.",
+        "Đưa quân viễn chinh ra miền Bắc.",
+        "Đưa vũ khí hiện đại vào miền Nam."
+      ],
+      "correct": 0,
+      "explanation": "Trong Chiến tranh cục bộ, Mỹ mở rộng chiến tranh phá hoại bằng không quân, hải quân ra miền Bắc."
+    },
+    {
+      "id": "VNR202-C2B-029",
+      "type": "choice",
+      "prompt": "Trong chiến tranh Việt Nam, Mỹ đã sử dụng lực lượng nào để tiến công phá hoại miền Bắc Việt Nam?",
+      "options": [
+        "Không quân.",
+        "Hải quân.",
+        "Không quân - hải quân.",
+        "Lính thủy đánh bộ."
+      ],
+      "correct": 2,
+      "explanation": "Mỹ dùng không quân và hải quân để đánh phá miền Bắc."
+    },
+    {
+      "id": "VNR202-C2B-030",
+      "type": "choice",
+      "prompt": "Kế hoạch Nava được thực dân Pháp với sự giúp sức của Mỹ vạch ra năm 1953 nhằm mục đích gì?",
+      "options": [
+        "Xoay chuyển cục diện chiến tranh Đông Dương giành thắng lợi quân sự quyết định.",
+        "Cô lập cách mạng 3 nước Đông Dương.",
+        "Chia cắt lâu dài 3 nước Đông Dương.",
+        "Dựng lên chính quyền tay sai Bảo Đại."
+      ],
+      "correct": 0,
+      "explanation": "Kế hoạch Nava (1953) nhằm giành thắng lợi quân sự quyết định trong 18 tháng để \"kết thúc chiến tranh trong danh dự\"."
+    },
+    {
+      "id": "VNR202-C2B-031",
+      "type": "choice",
+      "prompt": "Chiến thắng nào sau đây không phải là thắng lợi của quân dân miền Nam trong giai đoạn đánh bại chiến lược \"Chiến tranh cục bộ\" của đế quốc Mỹ?",
+      "options": [
+        "Chiến thắng Vạn Tường (Quảng Ngãi).",
+        "Chiến thắng Ấp Bắc (Mỹ Tho).",
+        "Chiến thắng mùa khô 1965 - 1966.",
+        "Chiến thắng mùa khô 1966 - 1967."
+      ],
+      "correct": 1,
+      "explanation": "Ấp Bắc (1/1963) thuộc giai đoạn chống Chiến tranh đặc biệt, không phải Chiến tranh cục bộ."
+    },
+    {
+      "id": "VNR202-C2B-032",
+      "type": "choice",
+      "prompt": "Thắng lợi quân sự nào của quân và dân ta đã đập tan hoàn toàn kế hoạch Nava của thực dân Pháp và can thiệp Mỹ, buộc Pháp phải ký Hiệp định Giơnevơ?",
+      "options": [
+        "Chiến dịch Việt Bắc Thu - Đông 1947.",
+        "Chiến dịch Biên giới Thu - Đông 1950.",
+        "Cuộc Tiến công chiến lược Đông - Xuân 1953 - 1954.",
+        "Chiến dịch lịch sử Điện Biên Phủ (1954)."
+      ],
+      "correct": 3,
+      "explanation": "Chiến dịch Điện Biên Phủ (1954) đập tan kế hoạch Nava, buộc Pháp ký Hiệp định Giơnevơ."
+    },
+    {
+      "id": "VNR202-C2B-033",
+      "type": "choice",
+      "prompt": "Nghị quyết Hội nghị Trung ương lần thứ 15 (1/1959) của Đảng đã xác định con đường phát triển cơ bản của cách mạng miền Nam là gì?",
+      "options": [
+        "Đấu tranh chính trị hòa bình đòi Mỹ - Diệm thi hành Hiệp định Giơnevơ.",
+        "Sử dụng bạo lực cách mạng để đánh đổ chính quyền Mỹ - Diệm.",
+        "Chờ đợi sự chi viện của miền Bắc và các nước xã hội chủ nghĩa.",
+        "Kết hợp đấu tranh nghị trường với đấu tranh ngoại giao."
+      ],
+      "correct": 1,
+      "explanation": "Nghị quyết 15 xác định con đường cơ bản của cách mạng miền Nam là dùng bạo lực cách mạng."
+    },
+    {
+      "id": "VNR202-C2B-034",
+      "type": "choice",
+      "prompt": "Phong trào \"Đồng khởi\" (1959 - 1960) nổ ra mạnh mẽ nhất ở tỉnh nào của miền Nam?",
+      "options": [
+        "Tây Ninh.",
+        "Bến Tre.",
+        "Mỹ Tho.",
+        "Quảng Ngãi."
+      ],
+      "correct": 1,
+      "explanation": "Đồng khởi bùng nổ mạnh mẽ nhất ở Bến Tre (1/1960)."
+    },
+    {
+      "id": "VNR202-C2B-035",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) xác định cách mạng miền Bắc có vai trò như thế nào đối với sự nghiệp cách mạng cả nước?",
+      "options": [
+        "Vai trò quyết định trực tiếp.",
+        "Vai trò quyết định nhất.",
+        "Vai trò hậu phương hỗ trợ.",
+        "Vai trò tiền tuyến lớn."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội III xác định cách mạng miền Bắc giữ vai trò quyết định nhất."
+    },
+    {
+      "id": "VNR202-C2B-036",
+      "type": "choice",
+      "prompt": "Chiến lược \"Chiến tranh đặc biệt\" (1961 - 1965) của đế quốc Mỹ được tiến hành bằng lực lượng nào là chủ yếu?",
+      "options": [
+        "Quân đội viễn chinh Mỹ.",
+        "Quân đội chư hầu của Mỹ.",
+        "Quân đội tay sai Sài Gòn dưới sự chỉ huy của hệ thống cố vấn Mỹ.",
+        "Lực lượng không quân và hải quân Mỹ."
+      ],
+      "correct": 2,
+      "explanation": "Chiến tranh đặc biệt dùng quân đội Sài Gòn là chủ yếu, dưới sự chỉ huy của cố vấn Mỹ."
+    },
+    {
+      "id": "VNR202-C2B-037",
+      "type": "choice",
+      "prompt": "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 đã buộc đế quốc Mỹ phải thực hiện nhượng bộ gì?",
+      "options": [
+        "Rút toàn bộ quân đội Mỹ và chư hầu về nước.",
+        "Chấm dứt hoàn toàn chiến tranh phá hoại miền Bắc và ngồi vào bàn đàm phán ở Pari.",
+        "Công nhận Mặt trận Dân tộc Giải phóng miền Nam Việt Nam là chính phủ hợp pháp.",
+        "Ký kết Hiệp định Pari về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam."
+      ],
+      "correct": 1,
+      "explanation": "Mậu Thân 1968 buộc Mỹ chấm dứt ném bom miền Bắc và ngồi vào bàn đàm phán ở Pari."
+    },
+    {
+      "id": "VNR202-C2B-038",
+      "type": "choice",
+      "prompt": "Thắng lợi của quân và dân miền Bắc trong trận \"Điện Biên Phủ trên không\" cuối năm 1972 đã buộc Mỹ phải làm gì?",
+      "options": [
+        "Ký kết Hiệp định Pari ngày 27/1/1973 về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam.",
+        "Rút ngay lập tức toàn bộ cố vấn quân sự khỏi miền Nam.",
+        "Ngừng viện trợ kinh tế và quân sự cho chính quyền Nguyễn Văn Thiệu.",
+        "Chấp nhận tổng tuyển cử tự do trên toàn lãnh thổ Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "\"Điện Biên Phủ trên không\" (12/1972) buộc Mỹ ký Hiệp định Pari ngày 27/1/1973."
+    },
+    {
+      "id": "VNR202-C2B-039",
+      "type": "choice",
+      "prompt": "Chiến dịch Hồ Chí Minh lịch sử (4/1975) giải phóng hoàn toàn miền Nam diễn ra trong thời gian bao lâu?",
+      "options": [
+        "Từ ngày 26/4/1975 đến ngày 30/4/1975.",
+        "Từ ngày 10/3/1975 đến ngày 30/4/1975.",
+        "Từ ngày 21/4/1975 đến ngày 30/4/1975.",
+        "Từ ngày 29/4/1975 đến ngày 30/4/1975."
+      ],
+      "correct": 0,
+      "explanation": "Chiến dịch Hồ Chí Minh diễn ra từ 26/4 đến 30/4/1975."
+    },
+    {
+      "id": "VNR202-C2B-040",
+      "type": "choice",
+      "prompt": "Âm mưu cơ bản của đế quốc Mỹ khi thay chân thực dân Pháp nhảy vào miền Nam Việt Nam sau năm 1954 là gì?",
+      "options": [
+        "Chia cắt lâu dài Việt Nam, biến miền Nam thành thuộc địa kiểu mới và căn cứ quân sự của Mỹ ở Đông Nam Á.",
+        "Giúp chính quyền Ngô Đình Diệm phát triển kinh tế độc lập.",
+        "Tổ chức tổng tuyển cử tự do theo đúng tinh thần Hiệp định Giơnevơ.",
+        "Biến Việt Nam thành một bang của Hợp chúng quốc Hoa Kỳ."
+      ],
+      "correct": 0,
+      "explanation": "Mỹ âm mưu chia cắt lâu dài Việt Nam, biến miền Nam thành thuộc địa kiểu mới và căn cứ quân sự."
+    },
+    {
+      "id": "VNR202-C2B-041",
+      "type": "choice",
+      "prompt": "Đạo luật phát xít nào được chính quyền Ngô Đình Diệm ban hành tháng 5/1959 nhằm thẳng tay đàn áp, lê máy chém khắp miền Nam?",
+      "options": [
+        "Luật 10/59.",
+        "Luật trưng thu ruộng đất.",
+        "Quốc sách Ấp chiến lược.",
+        "Chiến dịch \"Tố cộng, diệt cộng\"."
+      ],
+      "correct": 0,
+      "explanation": "Luật 10/59 (5/1959) của Diệm lê máy chém khắp miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-042",
+      "type": "choice",
+      "prompt": "Kết quả trực tiếp của phong trào \"Đồng khởi\" (1959 - 1960) đối với cách mạng miền Nam là gì?",
+      "options": [
+        "Làm sụp đổ hoàn toàn chính quyền tay sai Ngô Đình Diệm.",
+        "Làm tan rã cơ cấu chính quyền cơ sở của địch ở nhiều vùng nông thôn, dẫn đến sự ra đời của Mặt trận Dân tộc Giải phóng miền Nam Việt Nam (20/12/1960).",
+        "Buộc đế quốc Mỹ phải rút hết cố vấn quân sự về nước.",
+        "Giải phóng hoàn toàn vùng đồng bằng sông Cửu Long."
+      ],
+      "correct": 1,
+      "explanation": "Đồng khởi làm tan rã chính quyền cơ sở của địch ở nhiều vùng nông thôn, dẫn tới việc lập Mặt trận Dân tộc Giải phóng."
+    },
+    {
+      "id": "VNR202-C2B-043",
+      "type": "choice",
+      "prompt": "Đường Hồ Chí Minh trên bộ (tuyến vận tải quân sự Trường Sơn - Đoàn 559) và đường Hồ Chí Minh trên biển (Đoàn 759) được thành lập vào năm nào?",
+      "options": [
+        "Năm 1954.",
+        "Năm 1959.",
+        "Năm 1961.",
+        "Năm 1965."
+      ],
+      "correct": 1,
+      "explanation": "Đường Trường Sơn (Đoàn 559) và đường Hồ Chí Minh trên biển (Đoàn 759) đều được mở năm 1959."
+    },
+    {
+      "id": "VNR202-C2B-044",
+      "type": "choice",
+      "prompt": "Kế hoạch 5 năm lần thứ nhất (1961 - 1965) ở miền Bắc được thông qua tại Đại hội III của Đảng nhằm mục tiêu gì?",
+      "options": [
+        "Hoàn thành cải tạo xã hội chủ nghĩa và khôi phục kinh tế sau chiến tranh.",
+        "Bước đầu xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội.",
+        "Đưa miền Bắc tiến thẳng lên chủ nghĩa cộng sản.",
+        "Tập trung toàn bộ nguồn lực cho công nghiệp nhẹ và xuất khẩu."
+      ],
+      "correct": 1,
+      "explanation": "Kế hoạch 5 năm lần thứ nhất nhằm bước đầu xây dựng cơ sở vật chất – kỹ thuật của CNXH ở miền Bắc."
+    },
+    {
+      "id": "VNR202-C2B-045",
+      "type": "choice",
+      "prompt": "Trong giai đoạn chống chiến lược \"Chiến tranh đặc biệt\" (1961 - 1965), quân và dân miền Nam đã đấu tranh chống địch bằng phương châm \"ba mũi giáp công\" là những mũi nào?",
+      "options": [
+        "Kinh tế, văn hóa và ngoại giao.",
+        "Quân sự, chính trị và binh vận.",
+        "Rừng núi, nông thôn đồng bằng và đô thị.",
+        "Bộ đội chủ lực, bộ đội địa phương và dân quân du kích."
+      ],
+      "correct": 1,
+      "explanation": "Chống Chiến tranh đặc biệt bằng ba mũi giáp công: quân sự, chính trị, binh vận."
+    },
+    {
+      "id": "VNR202-C2B-046",
+      "type": "choice",
+      "prompt": "Chiến thắng nào của quân dân miền Nam (1/1963) đã chứng minh quân dân ta hoàn toàn có khả năng đánh bại chiến thuật \"trực thăng vận\" và \"thiết xa vận\" của Mỹ - ngụy?",
+      "options": [
+        "Chiến thắng Vạn Tường.",
+        "Chiến thắng Ấp Bắc.",
+        "Chiến thắng Bình Giã.",
+        "Chiến thắng Ba Gia."
+      ],
+      "correct": 1,
+      "explanation": "Chiến thắng Ấp Bắc (1/1963) chứng minh ta có khả năng đánh bại Chiến tranh đặc biệt."
+    },
+    {
+      "id": "VNR202-C2B-047",
+      "type": "choice",
+      "prompt": "Chiến thắng Vạn Tường (Quảng Ngãi) tháng 8/1965 được ví như sự kiện gì trong cuộc kháng chiến chống Mỹ cứu nước?",
+      "options": [
+        "\"Điện Biên Phủ\" của cuộc kháng chiến chống Mỹ.",
+        "\"Ấp Bắc\" đối với quân viễn chinh Mỹ, mở đầu cao trào \"Tìm Mỹ mà đánh, lùng ngụy mà diệt\".",
+        "Bước ngoặt buộc Mỹ phải xuống thang chiến tranh.",
+        "Chiến thắng kết thúc chiến lược \"Chiến tranh cục bộ\"."
+      ],
+      "correct": 1,
+      "explanation": "Vạn Tường (8/1965) được coi là \"Ấp Bắc\" đối với quân viễn chinh Mỹ."
+    },
+    {
+      "id": "VNR202-C2B-048",
+      "type": "choice",
+      "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 11 (3/1965) và lần thứ 12 (12/1965) đã xác định quyết tâm chiến lược của toàn Đảng, toàn dân ta khi Mỹ ồ ạt đưa quân viễn chinh vào miền Nam là gì?",
+      "options": [
+        "Giữ vững thế phòng ngự chiến lược, tránh đối đầu trực tiếp với quân Mỹ.",
+        "Phát động cuộc kháng chiến chống Mỹ, cứu nước trên phạm vi toàn quốc, coi chống Mỹ cứu nước là nhiệm vụ thiêng liêng nhất của cả dân tộc.",
+        "Tạm hòa hoãn với Mỹ để củng cố hậu phương miền Bắc.",
+        "Chuyển hướng từ đấu tranh vũ trang sang đấu tranh chính trị hòa bình."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị Trung ương 11 và 12 (1965) phát động kháng chiến chống Mỹ, cứu nước trên phạm vi cả nước."
+    },
+    {
+      "id": "VNR202-C2B-049",
+      "type": "choice",
+      "prompt": "Trong cuộc chiến đấu chống chiến tranh phá hoại lần thứ nhất của đế quốc Mỹ (1965 - 1968), quân và dân miền Bắc đã thực hiện khẩu hiệu gì?",
+      "options": [
+        "\"Thóc không thiếu một cân, quân không thiếu một người\".",
+        "\"Tất cả vì miền Nam ruột thịt\".",
+        "\"Vừa sản xuất, vừa chiến đấu\".",
+        "Cả ba phương án trên đều đúng."
+      ],
+      "correct": 3,
+      "explanation": "Miền Bắc vừa chiến đấu chống chiến tranh phá hoại, vừa sản xuất, vừa chi viện miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-050",
+      "type": "choice",
+      "prompt": "Thắng lợi nào của quân và dân miền Nam trong năm 1968 đã làm phá sản chiến lược \"Chiến tranh cục bộ\" của đế quốc Mỹ?",
+      "options": [
+        "Chiến thắng Đường 9 - Khe Sanh.",
+        "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968.",
+        "Chiến thắng Vạn Tường.",
+        "Chiến thắng cuộc hành quân Gianxơn Xiti."
+      ],
+      "correct": 1,
+      "explanation": "Mậu Thân 1968 làm phá sản chiến lược Chiến tranh cục bộ."
+    },
+    {
+      "id": "VNR202-C2B-051",
+      "type": "choice",
+      "prompt": "Nội dung cốt lõi của chiến lược \"Việt Nam hóa chiến tranh\" (1969 - 1973) do Tổng thống Mỹ R. Níchxơn đề ra là gì?",
+      "options": [
+        "Tăng cường đưa quân viễn chinh Mỹ vào chiến trường miền Nam.",
+        "\"Dùng người Việt đánh người Việt\", rút dần quân Mỹ và chư hầu, tăng cường viện trợ và trang bị hiện đại cho quân đội Sài Gòn.",
+        "Mở rộng chiến tranh xâm lược sang toàn bộ khu vực Đông Nam Á.",
+        "Chấm dứt hoàn toàn sự can thiệp quân sự của Mỹ ở Đông Dương."
+      ],
+      "correct": 1,
+      "explanation": "\"Việt Nam hóa chiến tranh\" là \"dùng người Việt đánh người Việt\", rút dần quân Mỹ."
+    },
+    {
+      "id": "VNR202-C2B-052",
+      "type": "choice",
+      "prompt": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam được thành lập vào thời gian nào?",
+      "options": [
+        "Ngày 20/12/1960.",
+        "Ngày 6/6/1969.",
+        "Ngày 27/1/1973.",
+        "Ngày 30/4/1975."
+      ],
+      "correct": 1,
+      "explanation": "Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam ra đời ngày 6/6/1969."
+    },
+    {
+      "id": "VNR202-C2B-053",
+      "type": "choice",
+      "prompt": "Cuộc Tiến công chiến lược năm 1972 của quân và dân ta trên chiến trường miền Nam đã chọc thủng ba phòng tuyến mạnh nhất của địch ở đâu?",
+      "options": [
+        "Quảng Trị, Tây Nguyên và Đông Nam Bộ.",
+        "Huế, Đà Nẵng và Sài Gòn.",
+        "Đường 9 - Nam Lào, Cam-pu-chia và Tây Nguyên.",
+        "Bình Long, Phước Long và Tây Ninh."
+      ],
+      "correct": 0,
+      "explanation": "Tiến công chiến lược 1972 chọc thủng ba phòng tuyến: Quảng Trị, Tây Nguyên, Đông Nam Bộ."
+    },
+    {
+      "id": "VNR202-C2B-054",
+      "type": "choice",
+      "prompt": "Cuộc tập kích chiến lược đường không bằng máy bay B-52 của đế quốc Mỹ vào Hà Nội, Hải Phòng cuối năm 1972 diễn ra trong bao nhiêu ngày đêm?",
+      "options": [
+        "7 ngày đêm.",
+        "12 ngày đêm (từ 18/12 đến 29/12/1972).",
+        "15 ngày đêm.",
+        "30 ngày đêm."
+      ],
+      "correct": 1,
+      "explanation": "Cuộc tập kích B-52 kéo dài 12 ngày đêm (18–29/12/1972)."
+    },
+    {
+      "id": "VNR202-C2B-055",
+      "type": "choice",
+      "prompt": "Nội dung nào của Hiệp định Pari (27/1/1973) có ý nghĩa quyết định nhất tạo điều kiện thuận lợi cho nhân dân ta tiến lên giải phóng hoàn toàn miền Nam?",
+      "options": [
+        "Hoa Kỳ và các nước cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam.",
+        "Hoa Kỳ rút hết quân viễn chinh và quân chư hầu về nước, chấm dứt dính líu quân sự ở miền Nam Việt Nam.",
+        "Hai bên ngừng bắn tại chỗ ở miền Nam và trao trả tù binh.",
+        "Nhân dân miền Nam tự quyết định tương lai chính trị thông qua tổng tuyển cử tự do."
+      ],
+      "correct": 1,
+      "explanation": "Điều khoản Mỹ rút hết quân viễn chinh và quân chư hầu tạo thời cơ để nhân dân ta tiến lên giải phóng miền Nam."
+    },
+    {
+      "id": "VNR202-C2B-056",
+      "type": "choice",
+      "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 21 (7/1973) đã khẳng định con đường cách mạng của nhân dân miền Nam sau Hiệp định Pari là gì?",
+      "options": [
+        "Tiếp tục con đường cách mạng bạo lực, nắm vững chiến lược tiến công, kiên quyết đấu tranh trên cả ba mặt trận: quân sự, chính trị, ngoại giao.",
+        "Chuyển hoàn toàn sang đấu tranh chính trị hòa bình để thi hành Hiệp định Pari.",
+        "Chờ đợi sự hòa hợp dân tộc với chính quyền Nguyễn Văn Thiệu.",
+        "Tạm ngừng các hoạt động quân sự để tập trung khôi phục kinh tế."
+      ],
+      "correct": 0,
+      "explanation": "Hội nghị Trung ương 21 (7/1973) khẳng định miền Nam tiếp tục con đường cách mạng bạo lực."
+    },
+    {
+      "id": "VNR202-C2B-057",
+      "type": "choice",
+      "prompt": "Chiến thắng nào của quân và dân ta vào đầu tháng 1/1975 được coi là trận \"trinh sát chiến lược\", giúp Bộ Chính trị củng cố quyết tâm giải phóng hoàn toàn miền Nam trong năm 1975?",
+      "options": [
+        "Chiến thắng Buôn Ma Thuột.",
+        "Chiến thắng Đường 14 - Phước Long.",
+        "Chiến thắng Huế - Đà Nẵng.",
+        "Chiến thắng Xuân Lộc."
+      ],
+      "correct": 1,
+      "explanation": "Chiến thắng Đường 14 – Phước Long (1/1975) cho thấy Mỹ khó can thiệp trở lại."
+    },
+    {
+      "id": "VNR202-C2B-058",
+      "type": "choice",
+      "prompt": "Cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 được mở đầu bằng chiến dịch lớn nào?",
+      "options": [
+        "Chiến dịch Huế - Đà Nẵng.",
+        "Chiến dịch Tây Nguyên (trận then chốt mở màn là Buôn Ma Thuột).",
+        "Chiến dịch Hồ Chí Minh.",
+        "Chiến dịch Trị - Thiên."
+      ],
+      "correct": 1,
+      "explanation": "Tổng tiến công 1975 mở đầu bằng chiến dịch Tây Nguyên, trận then chốt Buôn Ma Thuột."
+    },
+    {
+      "id": "VNR202-C2B-059",
+      "type": "choice",
+      "prompt": "Phương châm tác chiến của quân và dân ta trong Chiến dịch Hồ Chí Minh lịch sử (4/1975) là gì?",
+      "options": [
+        "\"Đánh chắc, tiến chắc\".",
+        "\"Thần tốc, táo bạo, bất ngờ, chắc thắng\".",
+        "\"Đánh điểm, diệt viện\".",
+        "\"Vây, lấn, tấn, phá, triệt, diệt\"."
+      ],
+      "correct": 1,
+      "explanation": "Phương châm chiến dịch Hồ Chí Minh: \"thần tốc, táo bạo, bất ngờ, chắc thắng\"."
+    },
+    {
+      "id": "VNR202-C2B-060",
+      "type": "choice",
+      "prompt": "Thắng lợi vĩ đại của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) đã mở ra kỷ nguyên mới nào cho dân tộc Việt Nam?",
+      "options": [
+        "Kỷ nguyên độc lập, tự do và dân chủ nhân dân.",
+        "Kỷ nguyên cả nước độc lập, thống nhất, đi lên chủ nghĩa xã hội.",
+        "Kỷ nguyên công nghiệp hóa, hiện đại hóa và hội nhập quốc tế.",
+        "Kỷ nguyên giải phóng dân tộc khỏi ách phong kiến."
+      ],
+      "correct": 1,
+      "explanation": "Thắng lợi 1975 mở ra kỷ nguyên cả nước độc lập, thống nhất, đi lên CNXH."
+    },
+    {
+      "id": "VNR202-C2B-061",
+      "type": "choice",
+      "prompt": "Chủ tịch Hồ Chí Minh viết bản Di chúc lịch sử bắt đầu từ năm nào và hoàn chỉnh vào năm nào?",
+      "options": [
+        "Từ năm 1960 đến năm 1968.",
+        "Từ năm 1965 đến năm 1969.",
+        "Từ năm 1954 đến năm 1969.",
+        "Từ năm 1968 đến năm 1969."
+      ],
+      "correct": 1,
+      "explanation": "Hồ Chí Minh viết Di chúc từ năm 1965 và hoàn chỉnh năm 1969."
+    },
+    {
+      "id": "VNR202-C2B-062",
+      "type": "choice",
+      "prompt": "Trong Di chúc, Chủ tịch Hồ Chí Minh căn dặn điều gì trước tiên về Đảng?",
+      "options": [
+        "Phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn con ngươi của mắt mình.",
+        "Phải nhanh chóng phát triển số lượng đảng viên thật đông.",
+        "Phải tập trung phát triển công nghiệp nặng ngay sau chiến tranh.",
+        "Phải mở rộng quan hệ ngoại giao với các nước phương Tây."
+      ],
+      "correct": 0,
+      "explanation": "Di chúc căn dặn trước tiên là giữ gìn sự đoàn kết nhất trí trong Đảng như giữ gìn con ngươi của mắt mình."
+    },
+    {
+      "id": "VNR202-C2B-063",
+      "type": "choice",
+      "prompt": "Trong cuộc kháng chiến chống Mỹ cứu nước (1954 - 1975), đường lối đối ngoại của Đảng ta có đặc điểm nổi bật nào?",
+      "options": [
+        "Vừa tranh thủ được sự ủng hộ, giúp đỡ to lớn của cả Liên Xô, Trung Quốc và các nước xã hội chủ nghĩa, vừa giữ vững đường lối độc lập, tự chủ.",
+        "Chỉ dựa hoàn toàn vào sự viện trợ của một nước duy nhất.",
+        "Đứng hẳn về một phía trong mâu thuẫn Xô - Trung.",
+        "Khép kín, không tiếp nhận viện trợ từ bên ngoài."
+      ],
+      "correct": 0,
+      "explanation": "Đối ngoại thời chống Mỹ vừa tranh thủ sự ủng hộ của các nước XHCN, vừa tập hợp nhân dân thế giới ủng hộ."
+    },
+    {
+      "id": "VNR202-C2B-064",
+      "type": "choice",
+      "prompt": "Ý nghĩa lớn nhất của việc kết hợp đấu tranh quân sự, chính trị với đấu tranh ngoại giao trong cuộc kháng chiến chống Mỹ cứu nước là gì?",
+      "options": [
+        "Tạo ra thế \"vừa đánh, vừa đàm\", phát huy sức mạnh tổng hợp của dân tộc và thời đại để từng bước đánh thắng kẻ thù có tiềm lực mạnh hơn gấp nhiều lần.",
+        "Thay thế hoàn toàn đấu tranh quân sự bằng thương lượng hòa bình.",
+        "Kéo dài thời gian chiến tranh để làm suy yếu đối phương.",
+        "Tránh được mọi tổn thất về người và của cho nhân dân."
+      ],
+      "correct": 0,
+      "explanation": "Kết hợp quân sự, chính trị với ngoại giao tạo thế \"vừa đánh, vừa đàm\", phát huy sức mạnh tổng hợp."
+    },
+    {
+      "id": "VNR202-C2B-065",
+      "type": "choice",
+      "prompt": "Điểm sáng tạo độc đáo trong nghệ thuật chỉ đạo chiến tranh của Đảng ta trong cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 là gì?",
+      "options": [
+        "Xác định đúng hướng tiến công chiến lược chủ yếu (Tây Nguyên), tạo bất ngờ lớn làm sụp đổ thế trận của địch và chớp thời cơ điều chỉnh kế hoạch giải phóng miền Nam ngay trong năm 1975.",
+        "Đánh đồng loạt vào tất cả các thành phố lớn ngay từ ngày đầu tiên.",
+        "Chỉ sử dụng chiến tranh du kích bao vây tiêu hao địch.",
+        "Chờ đợi sự sụp đổ tự nhiên của chính quyền Sài Gòn sau khi Mỹ cắt viện trợ."
+      ],
+      "correct": 0,
+      "explanation": "Điểm sáng tạo năm 1975 là chọn đúng hướng tiến công chủ yếu (Tây Nguyên, đột phá Buôn Ma Thuột)."
+    },
+    {
+      "id": "VNR202-C2B-066",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương nào của Đảng đã mở đường cho phong trào \"Đồng khởi\" (1959 - 1960) bùng nổ ở miền Nam?",
+      "options": [
+        "Hội nghị Trung ương 15 khóa II (1/1959).",
+        "Hội nghị Trung ương 11 khóa III (3/1965).",
+        "Hội nghị Trung ương 12 khóa III (12/1965).",
+        "Hội nghị Trung ương 21 khóa III (7/1973)."
+      ],
+      "correct": 0,
+      "explanation": "Hội nghị Trung ương 15 khóa II (1/1959) mở đường cho phong trào Đồng khởi."
+    },
+    {
+      "id": "VNR202-C2B-067",
+      "type": "choice",
+      "prompt": "Sau khi ký Hiệp định Sơ bộ (6/3/1946), Chính phủ ta tiếp tục ký với đại diện Chính phủ Pháp văn kiện nào tại Pari vào ngày 14/9/1946?",
+      "options": [
+        "Hiệp định Giơnevơ.",
+        "Bản Tạm ước Việt - Pháp.",
+        "Hiệp định Pari.",
+        "Hiệp ước Hoa - Pháp."
+      ],
+      "correct": 1,
+      "explanation": "Sau Hiệp định Sơ bộ, Hồ Chí Minh ký Tạm ước Việt – Pháp (14/9/1946) tại Pari."
+    },
+    {
+      "id": "VNR202-C2B-068",
+      "type": "choice",
+      "prompt": "Trong chiến lược \"Chiến tranh đặc biệt\" (1961 - 1965), đế quốc Mỹ và chính quyền Sài Gòn đã đề ra kế hoạch quân sự - chính trị nào nhằm bình định miền Nam trong vòng 18 tháng?",
+      "options": [
+        "Kế hoạch Nava.",
+        "Kế hoạch Rơve.",
+        "Kế hoạch Xtalây - Taylo.",
+        "Kế hoạch Đờ Lát đơ Tátxinhi."
+      ],
+      "correct": 2,
+      "explanation": "Kế hoạch Xtalây – Taylo dự định bình định miền Nam trong 18 tháng."
+    },
+    {
+      "id": "VNR202-C2B-069",
+      "type": "choice",
+      "prompt": "Sau thất bại của kế hoạch Xtalây - Taylo, Mỹ tiếp tục đề ra kế hoạch nào nhằm bình định miền Nam có trọng điểm trong 2 năm (1964 - 1965)?",
+      "options": [
+        "Kế hoạch Giônxơn - Mắcnamara.",
+        "Kế hoạch Nava.",
+        "Kế hoạch Bôlae.",
+        "Kế hoạch Mác-san."
+      ],
+      "correct": 0,
+      "explanation": "Kế hoạch Giônxơn – Mắcnamara bình định miền Nam có trọng điểm trong 2 năm."
+    },
+    {
+      "id": "VNR202-C2B-070",
+      "type": "choice",
+      "prompt": "Tại Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960), ai được bầu làm Bí thư thứ nhất Ban Chấp hành Trung ương Đảng?",
+      "options": [
+        "Hồ Chí Minh.",
+        "Trường Chinh.",
+        "Lê Duẩn.",
+        "Phạm Văn Đồng."
+      ],
+      "correct": 2,
+      "explanation": "Đại hội III (9/1960) bầu Lê Duẩn làm Bí thư thứ nhất."
+    },
+    {
+      "id": "VNR202-C2B-071",
+      "type": "choice",
+      "prompt": "Chiến thắng nào của quân và dân miền Nam trong đông - xuân 1964 - 1965 đã đánh dấu sự phá sản về cơ bản của chiến lược \"Chiến tranh đặc biệt\" của đế quốc Mỹ?",
+      "options": [
+        "Chiến thắng Ấp Bắc.",
+        "Chiến thắng Bình Giã, Ba Gia, Đồng Xoài.",
+        "Chiến thắng Vạn Tường.",
+        "Chiến thắng Đường 9 - Nam Lào."
+      ],
+      "correct": 1,
+      "explanation": "Thắng lợi Bình Giã, Ba Gia, Đồng Xoài (1964–1965) làm phá sản cơ bản Chiến tranh đặc biệt."
+    },
+    {
+      "id": "VNR202-C2B-072",
+      "type": "choice",
+      "prompt": "Để đánh bại hai cuộc phản công chiến lược mùa khô 1965 - 1966 và 1966 - 1967 của quân viễn chinh Mỹ, quân và dân miền Nam đã đánh bại cuộc hành quân lớn nhất nào của địch vào căn cứ Dương Minh Châu (Tây Ninh)?",
+      "options": [
+        "Cuộc hành quân Át-tơn-bơ-rơ.",
+        "Cuộc hành quân Xê-đa-phôn.",
+        "Cuộc hành quân Gianxơn Xiti.",
+        "Cuộc hành quân Lam Sơn 719."
+      ],
+      "correct": 2,
+      "explanation": "Cuộc hành quân Gianxơn Xiti (1967) là cuộc hành quân lớn nhất trong mùa khô thứ hai, bị ta đánh bại."
+    },
+    {
+      "id": "VNR202-C2B-073",
+      "type": "choice",
+      "prompt": "Tổng thống Mỹ nào đã buộc phải tuyên bố ngừng ném bom bắn phá miền Bắc Việt Nam từ vĩ tuyến 20 trở ra và chấp nhận đàm phán với ta tại Hội nghị Pari sau đòn tiến công Tết Mậu Thân 1968?",
+      "options": [
+        "D. Aixenhao.",
+        "G. Kennơđi.",
+        "L. Giônxơn.",
+        "R. Níchxơn."
+      ],
+      "correct": 2,
+      "explanation": "Sau Mậu Thân, Tổng thống Giônxơn tuyên bố ngừng ném bom từ vĩ tuyến 20 trở ra và chấp nhận đàm phán (3/1968)."
+    },
+    {
+      "id": "VNR202-C2B-074",
+      "type": "choice",
+      "prompt": "Hội nghị bốn bên chính thức về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam khai mạc tại Pari vào ngày tháng năm nào?",
+      "options": [
+        "Ngày 13/5/1968.",
+        "Ngày 25/1/1969.",
+        "Ngày 27/1/1973.",
+        "Ngày 30/4/1975."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị bốn bên ở Pari khai mạc ngày 25/1/1969."
+    },
+    {
+      "id": "VNR202-C2B-075",
+      "type": "choice",
+      "prompt": "Nhiệm vụ của miền Bắc sau khi hoàn thành công cuộc cải cách ruộng đất và khôi phục kinh tế (1954 - 1957) là gì?",
+      "options": [
+        "Cải tạo xã hội chủ nghĩa và bước đầu phát triển kinh tế - văn hóa (1958 - 1960).",
+        "Tiến hành cách mạng dân tộc dân chủ nhân dân.",
+        "Đưa quân trực tiếp vào miền Nam giải phóng Sài Gòn.",
+        "Xây dựng nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+      ],
+      "correct": 0,
+      "explanation": "Sau cải cách ruộng đất và khôi phục kinh tế, miền Bắc tiến hành cải tạo XHCN (1958–1960)."
+    },
+    {
+      "id": "VNR202-C2B-076",
+      "type": "choice",
+      "prompt": "Trong giai đoạn 1954 - 1958, hình thức đấu tranh chủ yếu của nhân dân miền Nam chống chế độ Mỹ - Diệm là gì?",
+      "options": [
+        "Đấu tranh vũ trang quy mô lớn.",
+        "Đấu tranh chính trị hòa bình, giữ gìn và phát triển lực lượng cách mạng.",
+        "Khởi nghĩa từng phần ở các đô thị lớn.",
+        "Đấu tranh ngoại giao trên trường quốc tế."
+      ],
+      "correct": 1,
+      "explanation": "Giai đoạn 1954–1958, miền Nam đấu tranh chính trị hòa bình, giữ gìn lực lượng."
+    },
+    {
+      "id": "VNR202-C2B-077",
+      "type": "choice",
+      "prompt": "Ý nghĩa lịch sử của phong trào \"Đồng khởi\" (1959 - 1960) là gì?",
+      "options": [
+        "Giáng một đòn nặng nề vào chính sách thực dân mới của Mỹ, làm lung lay tận gốc chính quyền tay sai Ngô Đình Diệm, chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công.",
+        "Đánh bại hoàn toàn chiến lược \"Chiến tranh đặc biệt\" của Mỹ.",
+        "Giải phóng hoàn toàn miền Nam Việt Nam.",
+        "Buộc Mỹ phải ký Hiệp định Pari."
+      ],
+      "correct": 0,
+      "explanation": "Đồng khởi giáng đòn nặng vào chính sách thực dân mới của Mỹ, làm lung lay chính quyền Diệm."
+    },
+    {
+      "id": "VNR202-C2B-078",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) được Chủ tịch Hồ Chí Minh đánh giá là Đại hội như thế nào?",
+      "options": [
+        "\"Đại hội xây dựng chủ nghĩa xã hội ở miền Bắc và đấu tranh hòa bình thống nhất nước nhà\".",
+        "\"Đại hội của trí tuệ, đổi mới, dân chủ, kỷ cương và đoàn kết\".",
+        "\"Đại hội kháng chiến kiến quốc\".",
+        "\"Đại hội toàn thắng của sự nghiệp giải phóng dân tộc\"."
+      ],
+      "correct": 0,
+      "explanation": "Hồ Chí Minh gọi Đại hội III là Đại hội xây dựng CNXH ở miền Bắc và đấu tranh hòa bình thống nhất nước nhà."
+    },
+    {
+      "id": "VNR202-C2B-079",
+      "type": "choice",
+      "prompt": "Mối quan hệ giữa cách mạng hai miền Nam - Bắc trong giai đoạn 1954 - 1975 được Đại hội III của Đảng xác định như thế nào?",
+      "options": [
+        "Hai chiến lược cách mạng ở hai miền có mục tiêu riêng biệt, không liên quan đến nhau.",
+        "Hai chiến lược cách mạng có quan hệ mật thiết, gắn bó và tác động thúc đẩy lẫn nhau cùng hướng tới mục tiêu chung là giải phóng miền Nam, bảo vệ miền Bắc, tiến tới hòa bình thống nhất đất nước.",
+        "Cách mạng miền Bắc phụ thuộc hoàn toàn vào sự phát triển của cách mạng miền Nam.",
+        "Cách mạng miền Nam chỉ có nhiệm vụ hỗ trợ cho công cuộc xây dựng chủ nghĩa xã hội ở miền Bắc."
+      ],
+      "correct": 1,
+      "explanation": "Hai chiến lược cách mạng ở hai miền gắn bó, thúc đẩy lẫn nhau, hướng tới mục tiêu chung."
+    },
+    {
+      "id": "VNR202-C2B-080",
+      "type": "choice",
+      "prompt": "Chiến lược \"Chiến tranh cục bộ\" (1965 - 1968) của đế quốc Mỹ ở miền Nam được tiến hành với hai gọng kìm chiến lược nào?",
+      "options": [
+        "\"Tìm diệt\" và \"Bình định\".",
+        "\"Trực thăng vận\" và \"Thiết xa vận\".",
+        "\"Tố cộng\" và \"Diệt cộng\".",
+        "\"Đánh nhanh\" và \"Thắng nhanh\"."
+      ],
+      "correct": 0,
+      "explanation": "Chiến tranh cục bộ có hai gọng kìm: \"tìm diệt\" và \"bình định\"."
+    },
+    {
+      "id": "VNR202-C2B-081",
+      "type": "choice",
+      "prompt": "Câu nói bất hủ của Chủ tịch Hồ Chí Minh: \"Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa. Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn độc lập, tự do\" được Người nêu ra trong văn kiện nào?",
+      "options": [
+        "Tuyên ngôn Độc lập (2/9/1945).",
+        "Lời kêu gọi toàn quốc kháng chiến (19/12/1946).",
+        "Lời kêu gọi chống Mỹ, cứu nước (17/7/1966).",
+        "Bản Di chúc lịch sử (1969)."
+      ],
+      "correct": 2,
+      "explanation": "Câu \"Không có gì quý hơn độc lập, tự do\" nằm trong Lời kêu gọi chống Mỹ, cứu nước (17/7/1966)."
+    },
+    {
+      "id": "VNR202-C2B-082",
+      "type": "choice",
+      "prompt": "Sự kiện nào trong năm 1968 đã tạo ra bước ngoặt quyết định, mở ra cục diện \"vừa đánh, vừa đàm\" trong cuộc kháng chiến chống Mỹ cứu nước?",
+      "options": [
+        "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968.",
+        "Chiến thắng Đường 9 - Khe Sanh.",
+        "Chiến thắng Vạn Tường.",
+        "Mỹ ngừng ném bom miền Bắc hoàn toàn."
+      ],
+      "correct": 0,
+      "explanation": "Mậu Thân 1968 mở ra cục diện \"vừa đánh, vừa đàm\"."
+    },
+    {
+      "id": "VNR202-C2B-083",
+      "type": "choice",
+      "prompt": "Trong giai đoạn 1969 - 1973, để đối phó với chiến lược \"Việt Nam hóa chiến tranh\" của Mỹ, quân và dân ba nước Đông Dương đã giành thắng lợi vang dội trong chiến dịch nào đầu năm 1971?",
+      "options": [
+        "Chiến dịch Đường 9 - Nam Lào.",
+        "Chiến dịch Quảng Trị.",
+        "Chiến dịch Tây Nguyên.",
+        "Chiến dịch Hồ Chí Minh."
+      ],
+      "correct": 0,
+      "explanation": "Chiến thắng Đường 9 – Nam Lào (1971) đánh bại một cuộc hành quân lớn của \"Việt Nam hóa chiến tranh\"."
+    },
+    {
+      "id": "VNR202-C2B-084",
+      "type": "choice",
+      "prompt": "Chiến thắng của quân và dân miền Bắc đánh bại cuộc tập kích bằng máy bay B-52 của Mỹ cuối năm 1972 được thế giới ca ngợi là gì?",
+      "options": [
+        "\"Điện Biên Phủ trên không\".",
+        "\"Ấp Bắc trên bầu trời\".",
+        "\"Cơn lốc lửa miền Bắc\".",
+        "\"Bức tường thép Hà Nội\"."
+      ],
+      "correct": 0,
+      "explanation": "Thắng lợi trước cuộc tập kích B-52 cuối 1972 được gọi là \"Điện Biên Phủ trên không\"."
+    },
+    {
+      "id": "VNR202-C2B-085",
+      "type": "choice",
+      "prompt": "Bộ Chính trị Trung ương Đảng họp Hội nghị mở rộng (cuối năm 1974 đầu năm 1975) đã đề ra kế hoạch giải phóng hoàn toàn miền Nam trong thời gian bao lâu?",
+      "options": [
+        "Trong 2 năm (1975 - 1976), và nếu thời cơ đến vào đầu hoặc cuối năm 1975 thì lập tức giải phóng miền Nam trong năm 1975.",
+        "Giải phóng hoàn toàn miền Nam trong vòng 5 năm (1975 - 1980).",
+        "Giải phóng miền Nam trong vòng 1 tháng.",
+        "Chờ đến sau cuộc bầu cử Tổng thống Mỹ năm 1976 mới tiến công."
+      ],
+      "correct": 0,
+      "explanation": "Bộ Chính trị dự định giải phóng miền Nam trong 2 năm (1975–1976); nếu thời cơ đến thì giải phóng ngay trong năm 1975."
+    },
+    {
+      "id": "VNR202-C2B-086",
+      "type": "choice",
+      "prompt": "Chiến dịch Hồ Chí Minh toàn thắng vào lúc mấy giờ ngày 30/4/1975?",
+      "options": [
+        "10 giờ 30 phút.",
+        "11 giờ 30 phút.",
+        "15 giờ 00 phút.",
+        "17 giờ 30 phút."
+      ],
+      "correct": 1,
+      "explanation": "11 giờ 30 phút ngày 30/4/1975, cờ cách mạng tung bay trên Dinh Độc Lập."
+    },
+    {
+      "id": "VNR202-C2B-087",
+      "type": "choice",
+      "prompt": "Điểm độc đáo, sáng tạo nhất trong đường lối cách mạng Việt Nam giai đoạn 1954 - 1975 do Đảng ta đề ra là gì?",
+      "options": [
+        "Tiến hành đồng thời hai chiến lược cách mạng khác nhau ở hai miền: cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam, nhằm thực hiện một mục tiêu chung là giải phóng miền Nam, thống nhất Tổ quốc.",
+        "Tiến hành cách mạng xã hội chủ nghĩa đồng loạt trên cả hai miền Nam - Bắc ngay từ năm 1954.",
+        "Tạm dừng xây dựng chủ nghĩa xã hội ở miền Bắc để dồn toàn bộ nhân lực vào miền Nam chiến đấu.",
+        "Giải quyết vấn đề thống nhất đất nước hoàn toàn bằng biện pháp thương lượng hòa bình."
+      ],
+      "correct": 0,
+      "explanation": "Điểm độc đáo là tiến hành đồng thời hai chiến lược cách mạng ở hai miền vì mục tiêu chung thống nhất."
+    },
+    {
+      "id": "VNR202-C2B-088",
+      "type": "choice",
+      "prompt": "Thắng lợi nào của quân và dân ta trong cuộc kháng chiến chống Mỹ cứu nước đã buộc đế quốc Mỹ phải ký Hiệp định Pari, rút hết quân viễn chinh và quân chư hầu về nước?",
+      "options": [
+        "Thắng lợi của cuộc Tiến công chiến lược năm 1972 ở miền Nam kết hợp với chiến thắng \"Điện Biên Phủ trên không\" cuối năm 1972 ở miền Bắc.",
+        "Thắng lợi của phong trào \"Đồng khởi\" năm 1960.",
+        "Chiến thắng Ấp Bắc năm 1963 và Vạn Tường năm 1965.",
+        "Cuộc Tổng tiến công và nổi dậy Tết Mậu Thân năm 1968."
+      ],
+      "correct": 0,
+      "explanation": "Tiến công chiến lược 1972 và \"Điện Biên Phủ trên không\" buộc Mỹ ký Hiệp định Pari và rút quân."
+    },
+    {
+      "id": "VNR202-C2B-089",
+      "type": "choice",
+      "prompt": "Nguyên nhân thắng lợi có ý nghĩa quyết định nhất của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) là gì?",
+      "options": [
+        "Sự lãnh đạo đúng đắn, sáng suốt của Đảng Lao động Việt Nam với đường lối chính trị, quân sự độc lập, tự chủ, đúng đắn, sáng tạo.",
+        "Sự ủng hộ, giúp đỡ to lớn của Liên Xô, Trung Quốc và các nước xã hội chủ nghĩa anh em.",
+        "Phong trào phản chiến của nhân dân Mỹ và nhân dân tiến bộ trên thế giới.",
+        "Sự suy yếu của nền kinh tế Mỹ trong thập niên 70 của thế kỷ XX."
+      ],
+      "correct": 0,
+      "explanation": "Nguyên nhân quyết định là sự lãnh đạo đúng đắn của Đảng với đường lối độc lập, tự chủ, sáng tạo."
+    }
+  ]
+}

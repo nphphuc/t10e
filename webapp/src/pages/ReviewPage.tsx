@@ -70,6 +70,14 @@ import prm393B5 from '../content/prm393/prm393-b5.json';
 import ite302cSu26 from '../content/ite302c/ite302c-su26.json';
 import ite302cSp26 from '../content/ite302c/ite302c-sp26.json';
 import ite302cSp26re from '../content/ite302c/ite302c-sp26re.json';
+import vnr202C1a from '../content/vnr202/vnr202-c1a.json';
+import vnr202C1b from '../content/vnr202/vnr202-c1b.json';
+import vnr202C2a from '../content/vnr202/vnr202-c2a.json';
+import vnr202C2b from '../content/vnr202/vnr202-c2b.json';
+import vnr202C3a from '../content/vnr202/vnr202-c3a.json';
+import vnr202C3b from '../content/vnr202/vnr202-c3b.json';
+import vnr202C3c from '../content/vnr202/vnr202-c3c.json';
+import vnr202Kl from '../content/vnr202/vnr202-kl.json';
 import hcm202D1 from '../content/hcm202/hcm202-d1.json';
 import hcm202D2 from '../content/hcm202/hcm202-d2.json';
 import hcm202D3 from '../content/hcm202/hcm202-d3.json';
@@ -274,6 +282,20 @@ export const prm393Map: Record<string, any> = {
   're': prm393Re,
   'b5': prm393B5,
 };
+
+export const vnr202Map: Record<string, any> = {
+  'c1a': vnr202C1a, 'c1b': vnr202C1b, 'c2a': vnr202C2a, 'c2b': vnr202C2b, 'c3a': vnr202C3a, 'c3b': vnr202C3b, 'c3c': vnr202C3c, 'kl': vnr202Kl,
+};
+
+// Đề trộn VNR202: 50 câu ngẫu nhiên từ tất cả các chương — KHÔNG đảo vị trí đáp án.
+function buildVnr202Mix() {
+  const pool = Object.values(vnr202Map).flatMap((d: any) => d.questions);
+  return {
+    id: 'VNR202-MIX',
+    title: 'VNR202 — Đề Trộn (50 câu)',
+    questions: shuffleArray(pool).slice(0, 50),
+  };
+}
 
 export const hcm202Map: Record<string, any> = {
   'd1': hcm202D1, 'd2': hcm202D2, 'd3': hcm202D3, 'd4': hcm202D4, 'd5': hcm202D5, 'd6': hcm202D6,
@@ -509,7 +531,7 @@ const MISCONCEPTION_INFO: Record<string, { title: string; desc: string; advice: 
 
 const SUPPORTED_REVIEW_TYPES = new Set(['choice', 'multi', 'truefalse', 'order', 'match']);
 
-export default function ReviewPage({ isPeReview = false, isTermBank = false, isMockExam = false, isPru213 = false, isPrn222 = false, isPrn222Mix = false, isPmg201c = false, isPmg201cMix = false, isMln111 = false, isMln111Mix = false, isMln122 = false, isMln122Mix = false, isPrn232 = false, isPrn232Mix = false, isPrm393 = false, isPrm393Mix = false, isHcm202 = false, isHcm202Mix = false, isIte302c = false, isIte302cMix = false, levelIdOverride }: { isPeReview?: boolean; isTermBank?: boolean; isMockExam?: boolean; isPru213?: boolean; isPrn222?: boolean; isPrn222Mix?: boolean; isPmg201c?: boolean; isPmg201cMix?: boolean; isMln111?: boolean; isMln111Mix?: boolean; isMln122?: boolean; isMln122Mix?: boolean; isPrn232?: boolean; isPrn232Mix?: boolean; isPrm393?: boolean; isPrm393Mix?: boolean; isHcm202?: boolean; isHcm202Mix?: boolean; isIte302c?: boolean; isIte302cMix?: boolean; levelIdOverride?: string }) {
+export default function ReviewPage({ isPeReview = false, isTermBank = false, isMockExam = false, isPru213 = false, isPrn222 = false, isPrn222Mix = false, isPmg201c = false, isPmg201cMix = false, isMln111 = false, isMln111Mix = false, isMln122 = false, isMln122Mix = false, isPrn232 = false, isPrn232Mix = false, isPrm393 = false, isPrm393Mix = false, isHcm202 = false, isHcm202Mix = false, isVnr202 = false, isVnr202Mix = false, isIte302c = false, isIte302cMix = false, levelIdOverride }: { isPeReview?: boolean; isTermBank?: boolean; isMockExam?: boolean; isPru213?: boolean; isPrn222?: boolean; isPrn222Mix?: boolean; isPmg201c?: boolean; isPmg201cMix?: boolean; isMln111?: boolean; isMln111Mix?: boolean; isMln122?: boolean; isMln122Mix?: boolean; isPrn232?: boolean; isPrn232Mix?: boolean; isPrm393?: boolean; isPrm393Mix?: boolean; isHcm202?: boolean; isHcm202Mix?: boolean; isVnr202?: boolean; isVnr202Mix?: boolean; isIte302c?: boolean; isIte302cMix?: boolean; levelIdOverride?: string }) {
   const { levelId } = useParams<{ levelId: string }>();
   const resolvedLevelId = levelIdOverride ?? levelId;
   const navigate = useNavigate();
@@ -523,6 +545,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [mln122MixData, setMln122MixData] = useState<any>(() => (isMln122Mix ? buildMln122Mix() : null));
   const [prn232MixData, setPrn232MixData] = useState<any>(() => (isPrn232Mix ? buildPrn232Mix() : null));
   const [prm393MixData, setPrm393MixData] = useState<any>(() => (isPrm393Mix ? buildPrm393Mix() : null));
+  const [vnr202MixData, setVnr202MixData] = useState<any>(() => (isVnr202Mix ? buildVnr202Mix() : null));
   const [hcm202MixData, setHcm202MixData] = useState<any>(() => (isHcm202Mix ? buildHcm202Mix() : null));
   const [ite302cMixData, setIte302cMixData] = useState<any>(() => (isIte302cMix ? buildIte302cMix() : null));
 
@@ -541,6 +564,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     reviewData = mln122MixData;
   } else if (isIte302cMix) {
     reviewData = ite302cMixData;
+  } else if (isVnr202Mix) {
+    reviewData = vnr202MixData;
   } else if (isHcm202Mix) {
     reviewData = hcm202MixData;
   } else if (isPrm393Mix) {
@@ -563,6 +588,8 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     reviewData = resolvedLevelId ? mln122Map[resolvedLevelId] : null;
   } else if (isIte302c) {
     reviewData = resolvedLevelId ? ite302cMap[resolvedLevelId] : null;
+  } else if (isVnr202) {
+    reviewData = resolvedLevelId ? vnr202Map[resolvedLevelId] : null;
   } else if (isHcm202) {
     reviewData = resolvedLevelId ? hcm202Map[resolvedLevelId] : null;
   } else if (isPrm393) {
@@ -585,7 +612,7 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
   const [isFinished, setIsFinished] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
-  const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isIte302c || isIte302cMix) ? '/ite302c' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
+  const exitPath = isPeReview ? '/pe-review' : (isPru213 ? '/pru213' : (isPrn222 || isPrn222Mix) ? '/prn222' : (isPmg201c || isPmg201cMix) ? '/pmg201c' : (isMln111 || isMln111Mix) ? '/mln111' : (isMln122 || isMln122Mix) ? '/mln122' : (isPrn232 || isPrn232Mix) ? '/prn232' : (isPrm393 || isPrm393Mix) ? '/prm393' : (isHcm202 || isHcm202Mix) ? '/hcm202' : (isVnr202 || isVnr202Mix) ? '/vnr202' : (isIte302c || isIte302cMix) ? '/ite302c' : (isTermBank || isMockExam) ? '/term-bank' : '/home');
 
   if (!reviewData) {
     return (
@@ -757,6 +784,9 @@ export default function ReviewPage({ isPeReview = false, isTermBank = false, isM
     }
     if (isPrm393Mix) {
       setPrm393MixData(buildPrm393Mix());
+    }
+    if (isVnr202Mix) {
+      setVnr202MixData(buildVnr202Mix());
     }
     if (isHcm202Mix) {
       setHcm202MixData(buildHcm202Mix());

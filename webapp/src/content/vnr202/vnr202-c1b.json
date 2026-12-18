@@ -1,0 +1,1384 @@
+{
+  "id": "VNR202-C1B",
+  "title": "VNR202 — Chương 1.2 — Đấu tranh giành chính quyền (1930–1945)",
+  "questions": [
+    {
+      "id": "VNR202-C1B-001",
+      "type": "choice",
+      "prompt": "Tháng 3/1935, ai làm Tổng bí thư của Đảng?",
+      "options": [
+        "Lê Hồng Phong.",
+        "Trần Phú.",
+        "Hà Huy Tập.",
+        "Nguyễn Văn Cừ."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội I (3/1935, Ma Cao) bầu Lê Hồng Phong làm Tổng Bí thư (1935–1936)."
+    },
+    {
+      "id": "VNR202-C1B-002",
+      "type": "choice",
+      "prompt": "Tháng 7/1936, ai làm Tổng bí thư của Đảng?",
+      "options": [
+        "Lê Hồng Phong.",
+        "Trần Phú.",
+        "Hà Huy Tập.",
+        "Nguyễn Văn Cừ."
+      ],
+      "correct": 2,
+      "explanation": "Hội nghị Trung ương 7/1936 cử Hà Huy Tập làm Tổng Bí thư (1936–1938), chuyển sang đấu tranh dân chủ công khai."
+    },
+    {
+      "id": "VNR202-C1B-003",
+      "type": "choice",
+      "prompt": "Tháng 3/1938, ai làm Tổng bí thư của Đảng?",
+      "options": [
+        "Lê Hồng Phong.",
+        "Trần Phú.",
+        "Hà Huy Tập.",
+        "Nguyễn Văn Cừ."
+      ],
+      "correct": 3,
+      "explanation": "Hội nghị Trung ương 3/1938 bầu Nguyễn Văn Cừ làm Tổng Bí thư (1938–1940)."
+    },
+    {
+      "id": "VNR202-C1B-004",
+      "type": "choice",
+      "prompt": "Người được giao nhiệm vụ thành lập đội Việt Nam Tuyên truyền giải phóng quân năm 1944 là ai?",
+      "options": [
+        "Võ Nguyên Giáp.",
+        "Văn Tiến Dũng.",
+        "Phạm Văn Đồng.",
+        "Lê Duẩn."
+      ],
+      "correct": 0,
+      "explanation": "Võ Nguyên Giáp được Hồ Chí Minh giao thành lập Đội Việt Nam Tuyên truyền Giải phóng quân (22/12/1944)."
+    },
+    {
+      "id": "VNR202-C1B-005",
+      "type": "choice",
+      "prompt": "Hội nghị Toàn quốc của Đảng phát động Tổng khởi nghĩa CMT8/1945 diễn ra ở đâu?",
+      "options": [
+        "Hà Nội.",
+        "Sài Gòn.",
+        "Tân Trào.",
+        "Huế."
+      ],
+      "correct": 2,
+      "explanation": "Hội nghị toàn quốc của Đảng họp ở Tân Trào (14–15/8/1945), quyết định phát động Tổng khởi nghĩa."
+    },
+    {
+      "id": "VNR202-C1B-006",
+      "type": "choice",
+      "prompt": "Chính sách thuộc địa của Pháp ở Việt Nam và Đông Dương là:",
+      "options": [
+        "Tăng cường du nhập phương thức sản xuất tư bản.",
+        "Đẩy mạnh khai hóa văn minh.",
+        "Du nhập hạn chế phương thức sản xuất TBCN.",
+        "Phương án a và b đúng."
+      ],
+      "correct": 2,
+      "explanation": "Pháp chỉ du nhập hạn chế phương thức sản xuất TBCN để biến Việt Nam thành thị trường và nơi cung cấp nguyên liệu, không cho phát triển công nghiệp."
+    },
+    {
+      "id": "VNR202-C1B-007",
+      "type": "choice",
+      "prompt": "Khẩu hiệu đấu tranh \"Phản đối xâm lược, hoàn toàn độc lập\" được Đảng ta chỉ trong:",
+      "options": [
+        "Chỉ thị Nhật - Pháp bắn nhau và hành động của chúng ta, tháng 3/1945.",
+        "Chỉ thị kháng chiến kiến quốc tháng 11/1945.",
+        "Chỉ thị toàn dân kháng chiến tháng 12/1946.",
+        "Hội nghị toàn quốc tháng 8/1945."
+      ],
+      "correct": 0,
+      "explanation": "Theo đáp án tài liệu là chỉ thị 12/3/1945. Lưu ý: chỉ thị này nêu khẩu hiệu \"Đánh đuổi phát xít Nhật\"; khẩu hiệu \"Phản đối xâm lược, hoàn toàn độc lập, chính quyền nhân dân\" do Hội nghị toàn quốc 8/1945 đề ra cho Tổng khởi nghĩa, nên phương án d cũng có cơ sở."
+    },
+    {
+      "id": "VNR202-C1B-008",
+      "type": "choice",
+      "prompt": "Khẩu hiệu đấu tranh trong Tổng khởi nghĩa CMT8/1945 là gì?",
+      "options": [
+        "Đánh đổ đế quốc và phong kiến.",
+        "Phản đối xâm lược, hoàn toàn độc lập, chính quyền nhân dân.",
+        "Đánh đổ phong kiến thực hiện người cày có ruộng.",
+        "Đánh đổ thực dân Pháp thực hiện độc lập dân tộc."
+      ],
+      "correct": 1,
+      "explanation": "Khẩu hiệu của Tổng khởi nghĩa: \"Phản đối xâm lược, hoàn toàn độc lập, chính quyền nhân dân\"."
+    },
+    {
+      "id": "VNR202-C1B-009",
+      "type": "choice",
+      "prompt": "Nguyên nhân Nguyễn Ái Quốc triệu tập và chủ trì Hội nghị thành lập Đảng đầu năm 1930 là do? (phương án đúng nhất)",
+      "options": [
+        "Sự ủy nhiệm của Quốc tế Cộng sản.",
+        "Chỉ thị của Quốc tế Cộng sản.",
+        "Sự chủ động của Nguyễn Ái Quốc.",
+        "Các tổ chức cộng sản trong nước đề nghị."
+      ],
+      "correct": 2,
+      "explanation": "Theo đáp án tài liệu, Nguyễn Ái Quốc chủ động triệu tập hội nghị hợp nhất khi thấy nguy cơ chia rẽ giữa các tổ chức cộng sản."
+    },
+    {
+      "id": "VNR202-C1B-010",
+      "type": "choice",
+      "prompt": "Tổng khởi nghĩa CMT8/1945 giành thắng lợi đầu tiên ở địa phương nào?",
+      "options": [
+        "Hà Nội.",
+        "Huế.",
+        "Sài Gòn.",
+        "Đà Nẵng."
+      ],
+      "correct": 0,
+      "explanation": "Hà Nội giành chính quyền ngày 19/8/1945. Lưu ý: 4 tỉnh Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền sớm hơn (18/8/1945); file ôn chọn Hà Nội, thành phố lớn đầu tiên."
+    },
+    {
+      "id": "VNR202-C1B-011",
+      "type": "choice",
+      "prompt": "Luận cương chính trị tháng 10/1930 nói về phương hướng chiến lược của cách mạng Việt Nam sau khi cách mạng tư sản dân quyền thắng lợi sẽ xây dựng:",
+      "options": [
+        "Nước Việt Nam độc lập trung lập.",
+        "Nước Việt Nam dân chủ cộng hòa.",
+        "Nhà nước nhân dân cách mạng Việt Nam.",
+        "Tiến thẳng lên CNXH."
+      ],
+      "correct": 3,
+      "explanation": "Luận cương tháng 10/1930 xác định sau cách mạng tư sản dân quyền sẽ tiến thẳng lên CNXH, bỏ qua thời kỳ TBCN."
+    },
+    {
+      "id": "VNR202-C1B-012",
+      "type": "choice",
+      "prompt": "Nguyên tắc chỉ đạo của Đảng trong Tổng khởi nghĩa CMT8/1945 là?",
+      "options": [
+        "Đánh nhanh, thắng nhanh.",
+        "Đánh chắc, tiến chắc.",
+        "Tập trung, thống nhất, kịp thời.",
+        "Táo bạo, bất ngờ."
+      ],
+      "correct": 2,
+      "explanation": "Nguyên tắc chỉ đạo Tổng khởi nghĩa là tập trung, thống nhất, kịp thời."
+    },
+    {
+      "id": "VNR202-C1B-013",
+      "type": "choice",
+      "prompt": "Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng được ra đời từ tổ chức tiền thân nào?",
+      "options": [
+        "Tân Việt cách mạng Đảng.",
+        "Việt Nam CM đồng chí hội.",
+        "Hội Việt Nam cách mạng thanh niên.",
+        "Đông Dương Cộng sản Liên đoàn."
+      ],
+      "correct": 2,
+      "explanation": "An Nam Cộng sản Đảng và Đông Dương Cộng sản Đảng đều ra đời từ sự phân hóa của Hội Việt Nam Cách mạng Thanh niên (1929)."
+    },
+    {
+      "id": "VNR202-C1B-014",
+      "type": "choice",
+      "prompt": "Tổng khởi nghĩa giành chính quyền trên cả nước tháng 8/1945 diễn ra trong bao nhiêu ngày?",
+      "options": [
+        "15 ngày.",
+        "20 ngày.",
+        "30 ngày.",
+        "55 ngày."
+      ],
+      "correct": 0,
+      "explanation": "Tổng khởi nghĩa diễn ra trong khoảng 15 ngày (14–28/8/1945), giành chính quyền trên cả nước."
+    },
+    {
+      "id": "VNR202-C1B-015",
+      "type": "choice",
+      "prompt": "Ba tổ chức Đảng: Đông Dương Cộng sản Đảng; An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn ra đời vào năm?",
+      "options": [
+        "Năm 1929.",
+        "Năm 1927.",
+        "Năm 1928.",
+        "Năm 1925."
+      ],
+      "correct": 0,
+      "explanation": "Ba tổ chức cộng sản đều ra đời năm 1929."
+    },
+    {
+      "id": "VNR202-C1B-016",
+      "type": "choice",
+      "prompt": "Mặt trận dân tộc thống nhất được Đảng thành lập và lãnh đạo trong CMT8 đó là:",
+      "options": [
+        "Mặt trận Việt Minh.",
+        "Mặt trận dân chủ Việt Nam.",
+        "Mặt trận nhân dân giải phóng Việt Nam.",
+        "Mặt trận đoàn kết Việt Nam."
+      ],
+      "correct": 0,
+      "explanation": "Mặt trận Việt Minh (5/1941) là mặt trận dân tộc thống nhất trong Cách mạng Tháng Tám."
+    },
+    {
+      "id": "VNR202-C1B-017",
+      "type": "choice",
+      "prompt": "Trong các điểm sau chỉ rõ điểm khác nhau cơ bản giữa Cương lĩnh chính trị đầu tiên với Luận cương chính trị tháng 10/1930?",
+      "options": [
+        "Phương hướng chiến lược.",
+        "Chủ trương tập hợp lực lượng cách mạng.",
+        "Vai trò lãnh đạo của Đảng.",
+        "Quan hệ quốc tế."
+      ],
+      "correct": 1,
+      "explanation": "Khác biệt cơ bản là tập hợp lực lượng: Cương lĩnh đầu tiên tập hợp rộng rãi các giai tầng; Luận cương chỉ dựa vào công nhân và nông dân."
+    },
+    {
+      "id": "VNR202-C1B-018",
+      "type": "choice",
+      "prompt": "Ngày đầu tiên nhân dân Việt Nam kỷ niệm ngày Quốc tế Lao động là:",
+      "options": [
+        "Ngày 1/5/1929.",
+        "Ngày 1/5/1930.",
+        "Ngày 1/5/1945.",
+        "Ngày 1/5/1975."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 1/5/1930, lần đầu tiên nhân dân Việt Nam kỷ niệm ngày Quốc tế Lao động dưới sự lãnh đạo của Đảng."
+    },
+    {
+      "id": "VNR202-C1B-019",
+      "type": "choice",
+      "prompt": "Tổng khởi nghĩa CMT8/1945 đã giành chính quyền từ tay kẻ thù:",
+      "options": [
+        "Thực dân Pháp.",
+        "Đế quốc Mỹ.",
+        "Đế quốc Anh.",
+        "Phát xít Nhật."
+      ],
+      "correct": 3,
+      "explanation": "Cách mạng Tháng Tám giành chính quyền từ tay phát xít Nhật và tay sai."
+    },
+    {
+      "id": "VNR202-C1B-020",
+      "type": "choice",
+      "prompt": "Tên của lực lượng vũ trang được thành lập ở Nghệ Tĩnh trong cao trào cách mạng năm 1930 là?",
+      "options": [
+        "Tự vệ đỏ.",
+        "Du kích.",
+        "Tự vệ.",
+        "Cứu quốc quân."
+      ],
+      "correct": 0,
+      "explanation": "Trong cao trào 1930–1931, ở Nghệ Tĩnh có lực lượng Tự vệ đỏ."
+    },
+    {
+      "id": "VNR202-C1B-021",
+      "type": "choice",
+      "prompt": "Luận cương chính trị của Đảng cộng sản Đông Dương do ai soạn thảo?",
+      "options": [
+        "Nguyễn Ái Quốc.",
+        "Trần Phú.",
+        "Lê Hồng Phong.",
+        "Hà Huy Tập."
+      ],
+      "correct": 1,
+      "explanation": "Trần Phú soạn thảo Luận cương chính trị tháng 10/1930."
+    },
+    {
+      "id": "VNR202-C1B-022",
+      "type": "choice",
+      "prompt": "Trong các điểm sau hãy chỉ rõ điểm khác biệt cơ bản giữa Cương lĩnh chính trị đầu tiên của Đảng và Luận cương tháng 10/1930?",
+      "options": [
+        "Phương hướng chiến lược cách mạng.",
+        "Quan hệ quốc tế.",
+        "Vai trò lãnh đạo của Đảng.",
+        "Chủ trương tập hợp lực lượng cách mạng. (Cương lĩnh đầu tiên tập hợp tất cả các lực lượng còn luận cương tháng 10 chỉ tập hợp 2 lực lượng)"
+      ],
+      "correct": 3,
+      "explanation": "Điểm khác biệt cơ bản là chủ trương tập hợp lực lượng: Cương lĩnh đầu tiên tập hợp rộng rãi, Luận cương chỉ công – nông."
+    },
+    {
+      "id": "VNR202-C1B-023",
+      "type": "choice",
+      "prompt": "Nguyên nhân trực tiếp dẫn đến cao trào 1930 - 1931 và Xô viết Nghệ Tĩnh là gì?",
+      "options": [
+        "Pháp tiến hành khai thác thuộc địa lần thứ nhất.",
+        "Sự ra đời của Hội Việt Nam cách mạng Thanh niên, phong trào công nhân phát triển.",
+        "Khủng hoảng kinh tế 1929-1933, Pháp dồn gánh nặng khủng hoảng vào các nước thuộc địa.",
+        "Pháp tăng cường du nhập phương thức sản xuất tư bản vào Việt Nam."
+      ],
+      "correct": 2,
+      "explanation": "Khủng hoảng kinh tế 1929–1933 và việc Pháp trút gánh nặng lên thuộc địa là nguyên nhân trực tiếp."
+    },
+    {
+      "id": "VNR202-C1B-024",
+      "type": "choice",
+      "prompt": "Đỉnh cao của phong trào đấu tranh 1930 - 1931 là?",
+      "options": [
+        "Nông dân giành được ruộng đất.",
+        "Công nhân được tăng lương giảm giờ làm.",
+        "Đòi được các quyền tự do dân chủ.",
+        "Thành lập được các chính quyền Xô viết ở Nghệ - Tĩnh."
+      ],
+      "correct": 3,
+      "explanation": "Đỉnh cao là sự ra đời của các chính quyền Xô viết ở Nghệ – Tĩnh."
+    },
+    {
+      "id": "VNR202-C1B-025",
+      "type": "choice",
+      "prompt": "Đảng đẩy mạnh lãnh đạo đấu tranh công khai, hợp pháp trên báo chí và nghị trường trong giai đoạn cách mạng nào?",
+      "options": [
+        "1930-1931.",
+        "1932-1935.",
+        "1936-1939.",
+        "1939-1945."
+      ],
+      "correct": 2,
+      "explanation": "Thời kỳ 1936–1939 Đảng đấu tranh công khai, hợp pháp trên báo chí và nghị trường."
+    },
+    {
+      "id": "VNR202-C1B-026",
+      "type": "choice",
+      "prompt": "Hội nghị nào của Ban chấp hành TW Đảng chủ trương tạm gác các khẩu hiệu \"độc lập dân tộc và cách mạng ruộng đất\"?",
+      "options": [
+        "Hội nghị lần thứ nhất tháng 10/1930.",
+        "Hội nghị lần thứ 2 tháng 7/1936.",
+        "Hội nghị lần thứ 6 tháng 11/1939.",
+        "Hội nghị lần thứ 7 tháng 11/1940."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị Trung ương 7/1936 tạm gác khẩu hiệu độc lập dân tộc và cách mạng ruộng đất, tập trung đòi dân sinh, dân chủ."
+    },
+    {
+      "id": "VNR202-C1B-027",
+      "type": "choice",
+      "prompt": "Hình thức tổ chức và đấu tranh trong giai đoạn 1936 - 1939 là:",
+      "options": [
+        "Bí mật, bất hợp pháp.",
+        "Nửa công khai, nửa hợp pháp.",
+        "Công khai, hợp pháp.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 3,
+      "explanation": "Giai đoạn 1936–1939 kết hợp các hình thức bí mật, nửa công khai và công khai."
+    },
+    {
+      "id": "VNR202-C1B-028",
+      "type": "choice",
+      "prompt": "Điều kiện tạo khả năng đấu tranh công khai hợp pháp cho phong trào cách mạng Đông Dương giai đoạn 1936 - 1939 là?",
+      "options": [
+        "Sự xuất hiện của chủ nghĩa phát xít và nguy cơ chiến tranh thế giới.",
+        "Chủ trương chuyển hướng cách mạng thế giới của Đại hội VII Quốc tế Cộng sản.",
+        "Mặt trận nhân dân Pháp lên cầm quyền ban hành nhiều chính sách tiến bộ.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 2,
+      "explanation": "Mặt trận Nhân dân Pháp lên cầm quyền (1936) với chính sách cởi mở tạo điều kiện đấu tranh công khai."
+    },
+    {
+      "id": "VNR202-C1B-029",
+      "type": "choice",
+      "prompt": "Phong trào cách mạng nào có khả năng và điều kiện đấu tranh công khai hợp pháp?",
+      "options": [
+        "Phong trào cách mạng 1930 - 1931.",
+        "Phong trào giải phóng dân tộc 1939 - 1945.",
+        "Phong trào (cao trào) dân chủ Đông Dương 1936 - 1939.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 2,
+      "explanation": "Phong trào dân chủ 1936–1939 có điều kiện đấu tranh công khai, hợp pháp."
+    },
+    {
+      "id": "VNR202-C1B-030",
+      "type": "choice",
+      "prompt": "Lực lượng tham gia Mặt trận nhân dân phản đế 1936 - 1939 là?",
+      "options": [
+        "Công nhân.",
+        "Công nhân, nông dân.",
+        "Công nhân, nông dân, trí thức.",
+        "Liên hiệp các giai cấp, tầng lớp yêu nước."
+      ],
+      "correct": 3,
+      "explanation": "Mặt trận Nhân dân Phản đế (1936) tập hợp liên hiệp các giai cấp, tầng lớp yêu nước."
+    },
+    {
+      "id": "VNR202-C1B-031",
+      "type": "choice",
+      "prompt": "Điểm giống nhau giữa phong trào 1930 - 1931 và cao trào (phong trào) 36-39 là?",
+      "options": [
+        "Mục tiêu trước mắt.",
+        "Mục tiêu chiến lược.",
+        "Hình thức đấu tranh.",
+        "Kết quả đấu tranh."
+      ],
+      "correct": 1,
+      "explanation": "Hai phong trào giống nhau ở mục tiêu chiến lược (độc lập dân tộc, người cày có ruộng), khác về mục tiêu trước mắt và hình thức."
+    },
+    {
+      "id": "VNR202-C1B-032",
+      "type": "choice",
+      "prompt": "Nguyên nhân bùng nổ chiến tranh thế giới thứ II là?",
+      "options": [
+        "Mâu thuẫn tôn giáo trở nên gay gắt.",
+        "Sự tranh giành thuộc địa và thị trường.",
+        "Sự đấu tranh mạnh mẽ của các dân tộc thuộc địa.",
+        "Liên Xô tấn công chủ nghĩa phát xít."
+      ],
+      "correct": 1,
+      "explanation": "Chiến tranh thế giới thứ hai bùng nổ do mâu thuẫn tranh giành thuộc địa, thị trường giữa các đế quốc."
+    },
+    {
+      "id": "VNR202-C1B-033",
+      "type": "choice",
+      "prompt": "Sau chiến tranh thế giới II bùng nổ thì cuộc cách mạng ở Đông Dương mang tính chất là cuộc cách mạng gì?",
+      "options": [
+        "Cách mạng giải phóng dân tộc.",
+        "Cách mạng ruộng đất.",
+        "Cách mạng dân tộc dân chủ.",
+        "Cách mạng xã hội chủ nghĩa."
+      ],
+      "correct": 0,
+      "explanation": "Khi Chiến tranh thế giới thứ hai bùng nổ, cách mạng Đông Dương chuyển sang tính chất giải phóng dân tộc."
+    },
+    {
+      "id": "VNR202-C1B-034",
+      "type": "choice",
+      "prompt": "Ai là người chủ trì Hội nghị TW Đảng lần thứ 6 tháng 11/1939?",
+      "options": [
+        "Nguyễn Ái Quốc.",
+        "Nguyễn Văn Cừ.",
+        "Lê Hồng Phong.",
+        "Trường Chinh."
+      ],
+      "correct": 1,
+      "explanation": "Tổng Bí thư Nguyễn Văn Cừ chủ trì Hội nghị Trung ương 6 (11/1939)."
+    },
+    {
+      "id": "VNR202-C1B-035",
+      "type": "choice",
+      "prompt": "Lá cờ đỏ sao vàng xuất hiện lần đầu tiên ở nước ta trong thời gian nào?",
+      "options": [
+        "Cao trào cách mạng 30 - 31.",
+        "Khởi nghĩa Nam kỳ 1940.",
+        "Tổng khởi nghĩa tháng 8/1945.",
+        "Lễ Quốc khánh 2/9/1945."
+      ],
+      "correct": 1,
+      "explanation": "Cờ đỏ sao vàng xuất hiện lần đầu trong Khởi nghĩa Nam Kỳ (11/1940)."
+    },
+    {
+      "id": "VNR202-C1B-036",
+      "type": "choice",
+      "prompt": "Chủ trương điều chỉnh chiến lược cách mạng đặt nhiệm vụ giải phóng dân tộc lên hàng đầu bắt đầu từ Hội nghị Trung ương Đảng nào?",
+      "options": [
+        "Hội nghị TW 2 tháng 7/1936.",
+        "Hội nghị TW 6 tháng 11/1939.",
+        "Hội nghị TW 7 tháng 11/1940.",
+        "Hội nghị TW 8 tháng 5/1941."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị Trung ương 6 (11/1939) bắt đầu đặt nhiệm vụ giải phóng dân tộc lên hàng đầu."
+    },
+    {
+      "id": "VNR202-C1B-037",
+      "type": "choice",
+      "prompt": "Hội nghị TW Đảng nào hoàn chỉnh sự chuyển hướng chiến lược cách mạng Việt Nam khi chiến tranh thế giới II bùng nổ?",
+      "options": [
+        "Hội nghị TW 2, tháng 7/1936.",
+        "Hội nghị TW 6, tháng 11/1939.",
+        "Hội nghị TW 7, tháng 11/1940.",
+        "Hội nghị TW 8, tháng 5/1941."
+      ],
+      "correct": 3,
+      "explanation": "Hội nghị Trung ương 8 (5/1941) hoàn chỉnh chủ trương chuyển hướng chỉ đạo chiến lược."
+    },
+    {
+      "id": "VNR202-C1B-038",
+      "type": "choice",
+      "prompt": "Người chủ trì Hội nghị TW8, tháng 5/1941 của Đảng là?",
+      "options": [
+        "Nguyễn Ái Quốc.",
+        "Lê Hồng Phong.",
+        "Nguyễn Văn Cừ.",
+        "Trường Chinh."
+      ],
+      "correct": 0,
+      "explanation": "Nguyễn Ái Quốc chủ trì Hội nghị Trung ương 8 (5/1941) tại Pác Bó."
+    },
+    {
+      "id": "VNR202-C1B-039",
+      "type": "choice",
+      "prompt": "Nguyễn Ái Quốc trở về Tổ quốc vào thời gian nào?",
+      "options": [
+        "Ngày 3/2/1930.",
+        "Ngày 28/1/1941.",
+        "Ngày 19/5/1945.",
+        "Ngày 22/12/1946."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 28/1/1941 Nguyễn Ái Quốc về nước sau 30 năm bôn ba."
+    },
+    {
+      "id": "VNR202-C1B-040",
+      "type": "choice",
+      "prompt": "Địa danh khi lãnh tụ Hồ Chí Minh về nước lãnh đạo cách mạng nước ta sau 30 năm hoạt động ở nước ngoài là địa danh nào?",
+      "options": [
+        "Hà Giang.",
+        "Tuyên Quang.",
+        "Cao Bằng.",
+        "Bắc Kạn."
+      ],
+      "correct": 2,
+      "explanation": "Nguyễn Ái Quốc về nước qua Cao Bằng (Pác Bó, 1941)."
+    },
+    {
+      "id": "VNR202-C1B-041",
+      "type": "choice",
+      "prompt": "Tổ chức nào được thành lập năm 1941 theo sáng kiến của Nguyễn Ái Quốc ở Cao Bằng nhằm tập hợp rộng rãi mọi lực lượng yêu nước Việt Nam?",
+      "options": [
+        "Mặt trận dân chủ Đông Dương.",
+        "Mặt trận Việt Minh.",
+        "Mặt trận Liên Việt.",
+        "Mặt trận Tổ quốc Việt Nam."
+      ],
+      "correct": 1,
+      "explanation": "Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh) thành lập 19/5/1941 theo sáng kiến của Nguyễn Ái Quốc."
+    },
+    {
+      "id": "VNR202-C1B-042",
+      "type": "choice",
+      "prompt": "Thời kỳ 1939 - 1945 trong đường lối lãnh đạo của Đảng lực lượng nào là lực lượng chủ lực của cách mạng?",
+      "options": [
+        "Công nhân và nông dân.",
+        "Công nhân và tư sản.",
+        "Công nhân và địa chủ.",
+        "Công nhân và trí thức."
+      ],
+      "correct": 0,
+      "explanation": "Thời kỳ 1939–1945, công nhân và nông dân là lực lượng chủ lực của cách mạng."
+    },
+    {
+      "id": "VNR202-C1B-043",
+      "type": "choice",
+      "prompt": "Đội Việt Nam tuyên truyền giải phóng quân tiền thân của Quân đội nhân dân Việt Nam được thành lập vào ngày tháng năm nào?",
+      "options": [
+        "Ngày 22/12/1940.",
+        "Ngày 22/12/1941.",
+        "Ngày 22/12/1944.",
+        "Ngày 22/12/1945."
+      ],
+      "correct": 2,
+      "explanation": "Đội Việt Nam Tuyên truyền Giải phóng quân thành lập ngày 22/12/1944."
+    },
+    {
+      "id": "VNR202-C1B-044",
+      "type": "choice",
+      "prompt": "Việt Nam giải phóng quân là sự hợp nhất của các tổ chức vũ trang nào?",
+      "options": [
+        "Đội Việt Nam tuyên truyền giải phóng quân với Cứu quốc quân.",
+        "Đội Việt Nam tuyên truyền giải phóng quân với Du kích Bắc Sơn.",
+        "Đội Việt Nam tuyên truyền giải phóng quân với Du kích Ba Tơ.",
+        "Đội Việt Nam tuyên truyền giải phóng quân với Tự vệ đỏ."
+      ],
+      "correct": 0,
+      "explanation": "Tháng 5/1945, Đội VNTTGP quân hợp nhất với Cứu quốc quân thành Việt Nam Giải phóng quân."
+    },
+    {
+      "id": "VNR202-C1B-045",
+      "type": "choice",
+      "prompt": "Cao trào kháng Nhật cứu nước diễn ra khi nào?",
+      "options": [
+        "Trước ngày 9/3/1945.",
+        "Sau ngày 9/3/1945.",
+        "Sau ngày 13/8/1945.",
+        "Sau ngày 15/8/1945."
+      ],
+      "correct": 1,
+      "explanation": "Cao trào kháng Nhật cứu nước diễn ra sau cuộc Nhật đảo chính Pháp (9/3/1945)."
+    },
+    {
+      "id": "VNR202-C1B-046",
+      "type": "choice",
+      "prompt": "Chỉ thị \"Nhật - Pháp bắn nhau và hành động của chúng ta\" đã xác định kẻ thù chính trước mắt của nhân dân Đông Dương là gì?",
+      "options": [
+        "Thực dân Pháp.",
+        "Đế quốc Mỹ.",
+        "Phát xít Nhật.",
+        "Thực dân Anh."
+      ],
+      "correct": 2,
+      "explanation": "Sau khi Nhật đảo chính Pháp, chỉ thị xác định phát xít Nhật là kẻ thù chính trước mắt."
+    },
+    {
+      "id": "VNR202-C1B-047",
+      "type": "choice",
+      "prompt": "Khu giải phóng Việt Bắc chính thức thành lập khi nào?",
+      "options": [
+        "Tháng 5/1945.",
+        "Tháng 6/1945.",
+        "Tháng 7/1945.",
+        "Tháng 8/1945."
+      ],
+      "correct": 1,
+      "explanation": "Khu giải phóng Việt Bắc chính thức thành lập tháng 6/1945 (4/6/1945)."
+    },
+    {
+      "id": "VNR202-C1B-048",
+      "type": "choice",
+      "prompt": "Hội nghị toàn quốc của Đảng quyết định phát động Tổng khởi nghĩa giành chính quyền diễn ra thời gian nào?",
+      "options": [
+        "Tháng 5/1945.",
+        "Tháng 6/1945.",
+        "Tháng 8/1945.",
+        "Tháng 9/1945."
+      ],
+      "correct": 2,
+      "explanation": "Hội nghị toàn quốc của Đảng họp ở Tân Trào giữa tháng 8/1945, quyết định Tổng khởi nghĩa."
+    },
+    {
+      "id": "VNR202-C1B-049",
+      "type": "choice",
+      "prompt": "Cơ quan nào được bầu ra tại Đại hội quốc dân ở Tân Trào tháng 8/1945?",
+      "options": [
+        "Ủy ban dân tộc giải phóng Việt Nam.",
+        "Ủy ban khởi nghĩa toàn quốc.",
+        "Chính phủ Việt Nam dân chủ cộng hòa.",
+        "Mặt trận Việt Minh."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội Quốc dân Tân Trào bầu ra Ủy ban Dân tộc Giải phóng Việt Nam, sau thành Chính phủ lâm thời."
+    },
+    {
+      "id": "VNR202-C1B-050",
+      "type": "choice",
+      "prompt": "Địa phương nào giành được chính quyền đầu tiên trong Tổng khởi nghĩa tháng 8/1945?",
+      "options": [
+        "Huế.",
+        "Hà Nội.",
+        "Sài Gòn.",
+        "Bắc Giang."
+      ],
+      "correct": 1,
+      "explanation": "Hà Nội giành chính quyền ngày 19/8/1945. Lưu ý: 4 tỉnh Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền sớm hơn (18/8/1945); file ôn chọn Hà Nội, thành phố lớn đầu tiên."
+    },
+    {
+      "id": "VNR202-C1B-051",
+      "type": "choice",
+      "prompt": "Ngày 15/8/1945 ở Việt Nam diễn ra sự kiện lịch sử nào dưới đây?",
+      "options": [
+        "Quân Nhật đảo chính Pháp.",
+        "Chiến tranh thế giới thứ hai bùng nổ.",
+        "Phát xít Nhật đầu hàng quân Đồng Minh không điều kiện.",
+        "Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn độc lập."
+      ],
+      "correct": 2,
+      "explanation": "Ngày 15/8/1945 Nhật đầu hàng Đồng minh không điều kiện, tạo thời cơ Tổng khởi nghĩa."
+    },
+    {
+      "id": "VNR202-C1B-052",
+      "type": "choice",
+      "prompt": "Một trong những yếu tố khách quan tạo điều kiện thuận lợi cho thắng lợi của Cách mạng Tháng 8 năm 1945 ở Việt Nam là?",
+      "options": [
+        "Sự lãnh đạo sáng suốt của Đảng đứng đầu là Chủ tịch Hồ Chí Minh.",
+        "Phát xít Nhật đầu hàng quân Đồng Minh không điều kiện.",
+        "Quá trình chuẩn bị chu đáo mọi mặt của Đảng trong 15 năm.",
+        "Truyền thống yêu nước tinh thần đoàn kết bất khuất của nhân dân Việt Nam."
+      ],
+      "correct": 1,
+      "explanation": "Nhật đầu hàng Đồng minh là yếu tố khách quan; các phương án còn lại là yếu tố chủ quan."
+    },
+    {
+      "id": "VNR202-C1B-053",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ mấy của Đảng Cộng sản Việt Nam đã quyết định đổi tên Đảng thành Đảng Cộng sản Đông Dương?",
+      "options": [
+        "Đại hội đại biểu toàn quốc lần thứ nhất (3/1935).",
+        "Đại hội đại biểu toàn quốc lần thứ II (2/1951).",
+        "Hội nghị Ban Chấp hành Trung ương tháng 10/1930.",
+        "Hội nghị thành lập Đảng (2/1930)."
+      ],
+      "correct": 2,
+      "explanation": "Hội nghị Trung ương 10/1930 đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương."
+    },
+    {
+      "id": "VNR202-C1B-054",
+      "type": "choice",
+      "prompt": "Điểm giống nhau cơ bản giữa Cương lĩnh chính trị đầu tiên (2/1930) và Luận cương chính trị (10/1930) là gì?",
+      "options": [
+        "Xác định đúng đắn vai trò lãnh đạo của giai cấp công nhân thông qua Đảng Cộng sản.",
+        "Đánh giá đúng khả năng cách mạng của giai cấp tiểu tư sản và tư sản dân tộc.",
+        "Xác định nhiệm vụ hàng đầu là giải phóng dân tộc.",
+        "Đề cao nhiệm vụ đấu tranh giai cấp và cách mạng ruộng đất."
+      ],
+      "correct": 0,
+      "explanation": "Cả hai văn kiện đều khẳng định giai cấp công nhân lãnh đạo cách mạng thông qua Đảng Cộng sản."
+    },
+    {
+      "id": "VNR202-C1B-055",
+      "type": "choice",
+      "prompt": "Cao trào cách mạng 1930 - 1931 đạt đỉnh cao ở đâu và với hình thức nào?",
+      "options": [
+        "Tại các đô thị lớn với hình thức bãi công, biểu tình của công nhân.",
+        "Tại Nghệ An và Hà Tĩnh với sự ra đời của chính quyền Xô viết.",
+        "Tại vùng nông thôn đồng bằng Bắc Bộ với hình thức đấu tranh đòi giảm tô, giảm tức.",
+        "Tại Nam Kỳ với cuộc khởi nghĩa vũ trang quy mô lớn."
+      ],
+      "correct": 1,
+      "explanation": "Cao trào 1930–1931 đạt đỉnh cao ở Nghệ An, Hà Tĩnh với chính quyền Xô viết."
+    },
+    {
+      "id": "VNR202-C1B-056",
+      "type": "choice",
+      "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 8 (5/1941) đã quyết định thành lập mặt trận nào ở Việt Nam?",
+      "options": [
+        "Mặt trận Dân chủ Đông Dương.",
+        "Mặt trận Thống nhất dân tộc phản đế Đông Dương.",
+        "Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh).",
+        "Mặt trận Liên hiệp quốc dân Việt Nam (Liên Việt)."
+      ],
+      "correct": 2,
+      "explanation": "Hội nghị Trung ương 8 (5/1941) quyết định thành lập Mặt trận Việt Minh."
+    },
+    {
+      "id": "VNR202-C1B-057",
+      "type": "choice",
+      "prompt": "Sau khi Nhật đảo chính Pháp (9/3/1945), Ban Thường vụ Trung ương Đảng đã ra chỉ thị gì?",
+      "options": [
+        "\"Sửa soạn khởi nghĩa\".",
+        "\"Nhật - Pháp bắn nhau và hành động của chúng ta\".",
+        "\"Kháng chiến kiến quốc\".",
+        "\"Toàn dân kháng chiến\"."
+      ],
+      "correct": 1,
+      "explanation": "Sau đảo chính 9/3/1945, Ban Thường vụ ra chỉ thị \"Nhật – Pháp bắn nhau và hành động của chúng ta\" (12/3/1945)."
+    },
+    {
+      "id": "VNR202-C1B-058",
+      "type": "choice",
+      "prompt": "Cuộc khai thác thuộc địa lần thứ nhất của thực dân Pháp ở Đông Dương diễn ra trong khoảng thời gian nào?",
+      "options": [
+        "1858 - 1884.",
+        "1897 - 1914.",
+        "1919 - 1929.",
+        "1930 - 1939."
+      ],
+      "correct": 1,
+      "explanation": "Khai thác thuộc địa lần thứ nhất diễn ra từ 1897 đến 1914."
+    },
+    {
+      "id": "VNR202-C1B-059",
+      "type": "choice",
+      "prompt": "Cuộc khai thác thuộc địa lần thứ hai của thực dân Pháp ở Đông Dương diễn ra trong khoảng thời gian nào?",
+      "options": [
+        "1897 - 1914.",
+        "1914 - 1918.",
+        "1919 - 1929.",
+        "1936 - 1939."
+      ],
+      "correct": 2,
+      "explanation": "Khai thác thuộc địa lần thứ hai diễn ra từ 1919 đến 1929."
+    },
+    {
+      "id": "VNR202-C1B-060",
+      "type": "choice",
+      "prompt": "Hội nghị hợp nhất các tổ chức cộng sản thành lập Đảng Cộng sản Việt Nam diễn ra ở đâu và vào thời gian nào?",
+      "options": [
+        "Tại Quảng Châu (Trung Quốc) từ ngày 6/1 đến 7/2/1930.",
+        "Tại Cửu Long, Hương Cảng (Trung Quốc) từ ngày 6/1 đến 7/2/1930.",
+        "Tại Ma Cao (Trung Quốc) tháng 3/1935.",
+        "Tại Pác Bó, Cao Bằng tháng 5/1941."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị hợp nhất họp tại Cửu Long, Hương Cảng (6/1–7/2/1930)."
+    },
+    {
+      "id": "VNR202-C1B-061",
+      "type": "choice",
+      "prompt": "Hạn chế chủ yếu của Luận cương chính trị tháng 10/1930 do Trần Phú soạn thảo so với Cương lĩnh chính trị đầu tiên là gì?",
+      "options": [
+        "Không nhận thức được vai trò lãnh đạo của Đảng Cộng sản.",
+        "Chưa thấy được mâu thuẫn chủ yếu của xã hội thuộc địa nên không đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, đánh giá không đúng khả năng cách mạng của các giai cấp khác ngoài công - nông.",
+        "Chủ trương đi theo con đường cách mạng tư sản.",
+        "Từ bỏ mục tiêu tiến lên chủ nghĩa xã hội."
+      ],
+      "correct": 1,
+      "explanation": "Luận cương không thấy mâu thuẫn chủ yếu là mâu thuẫn dân tộc, chưa đặt giải phóng dân tộc lên hàng đầu, đánh giá sai các giai cấp ngoài công – nông."
+    },
+    {
+      "id": "VNR202-C1B-062",
+      "type": "choice",
+      "prompt": "Trong phong trào cách mạng 1930 - 1931, chính quyền Xô viết Nghệ - Tĩnh đã thực hiện chính sách nào thể hiện tính chất của một chính quyền kiểu mới?",
+      "options": [
+        "Tịch thu ruộng đất của đế quốc, địa chủ phản động chia cho dân cày nghèo.",
+        "Duy trì các thứ thuế vô lý của thực dân Pháp.",
+        "Bảo vệ quyền lợi của giai cấp địa chủ và tư sản mại bản.",
+        "Cấm nhân dân tham gia các tổ chức quần chúng."
+      ],
+      "correct": 0,
+      "explanation": "Xô viết Nghệ – Tĩnh tịch thu ruộng đất của đế quốc, địa chủ phản động chia cho dân cày nghèo."
+    },
+    {
+      "id": "VNR202-C1B-063",
+      "type": "choice",
+      "prompt": "Đại hội đại biểu toàn quốc lần thứ nhất của Đảng (3/1935) họp tại Ma Cao (Trung Quốc) đã đề ra ba nhiệm vụ chủ yếu trước mắt là gì?",
+      "options": [
+        "Củng cố và phát triển Đảng, đẩy mạnh vận động tập hợp quần chúng, mở rộng tuyên truyền chống đế quốc, chống chiến tranh, ủng hộ Liên Xô.",
+        "Phát động tổng khởi nghĩa giành chính quyền trên toàn quốc.",
+        "Đòi quyền tự do, dân sinh, dân chủ, cơm áo, hòa bình.",
+        "Tịch thu ruộng đất của địa chủ chia cho nông dân."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội I (3/1935, Ma Cao) đề ra ba nhiệm vụ: củng cố Đảng, tập hợp quần chúng, chống đế quốc chiến tranh và ủng hộ Liên Xô."
+    },
+    {
+      "id": "VNR202-C1B-064",
+      "type": "choice",
+      "prompt": "Kẻ thù trực tiếp, trước mắt của nhân dân Đông Dương được Đảng ta xác định trong giai đoạn 1936 - 1939 là ai?",
+      "options": [
+        "Toàn bộ đế quốc Pháp nói chung.",
+        "Bọn phản động thuộc địa Pháp và tay sai không chịu thi hành chính sách của Mặt trận Nhân dân Pháp.",
+        "Phát xít Nhật và tay sai.",
+        "Đế quốc Mỹ và chính quyền tay sai."
+      ],
+      "correct": 1,
+      "explanation": "Giai đoạn 1936–1939, kẻ thù trước mắt là bọn phản động thuộc địa Pháp và tay sai."
+    },
+    {
+      "id": "VNR202-C1B-065",
+      "type": "choice",
+      "prompt": "Mục tiêu đấu tranh trước mắt của phong trào dân chủ 1936 - 1939 là gì?",
+      "options": [
+        "Đánh đổ đế quốc Pháp, giành độc lập hoàn toàn cho dân tộc.",
+        "Tịch thu ruộng đất của địa chủ chia cho dân cày.",
+        "Đòi tự do, dân sinh, dân chủ, cơm áo và hòa bình.",
+        "Thành lập chính quyền công - nông - binh."
+      ],
+      "correct": 2,
+      "explanation": "Mục tiêu trước mắt 1936–1939: tự do, dân sinh, dân chủ, cơm áo, hòa bình."
+    },
+    {
+      "id": "VNR202-C1B-066",
+      "type": "choice",
+      "prompt": "Mặt trận dân tộc thống nhất được thành lập trong giai đoạn 1936 - 1939 có tên gọi ban đầu là gì?",
+      "options": [
+        "Mặt trận Việt Minh.",
+        "Mặt trận Thống nhất nhân dân phản đế Đông Dương (sau đổi là Mặt trận Dân chủ Đông Dương).",
+        "Mặt trận Liên Việt.",
+        "Mặt trận Tổ quốc Việt Nam."
+      ],
+      "correct": 1,
+      "explanation": "Năm 1936 lập Mặt trận Thống nhất nhân dân phản đế Đông Dương, năm 1938 đổi thành Mặt trận Dân chủ Đông Dương."
+    },
+    {
+      "id": "VNR202-C1B-067",
+      "type": "choice",
+      "prompt": "Cuốn sách \"Vấn đề dân cày\" do ai viết và xuất bản năm 1938 đã góp phần làm sáng tỏ vai trò của giai cấp nông dân trong cách mạng Việt Nam?",
+      "options": [
+        "Nguyễn Ái Quốc và Lê Hồng Phong.",
+        "Qua Ninh (Trường Chinh) và Vân Đình (Võ Nguyên Giáp).",
+        "Trần Phú và Hà Huy Tập.",
+        "Nguyễn Văn Cừ và Phan Đăng Lưu."
+      ],
+      "correct": 1,
+      "explanation": "\"Vấn đề dân cày\" (1938) do Qua Ninh (Trường Chinh) và Vân Đình (Võ Nguyên Giáp) viết."
+    },
+    {
+      "id": "VNR202-C1B-068",
+      "type": "choice",
+      "prompt": "Tác phẩm \"Tự chỉ trích\" (1939) nhằm thẳng thắn đấu tranh tự phê bình và phê bình trong Đảng là của tác giả nào?",
+      "options": [
+        "Trường Chinh.",
+        "Nguyễn Văn Cừ.",
+        "Lê Duẩn.",
+        "Phạm Văn Đồng."
+      ],
+      "correct": 1,
+      "explanation": "\"Tự chỉ trích\" (1939) của Nguyễn Văn Cừ đề cao tự phê bình và phê bình trong Đảng."
+    },
+    {
+      "id": "VNR202-C1B-069",
+      "type": "choice",
+      "prompt": "Khi Chiến tranh thế giới thứ hai bùng nổ (9/1939), thực dân Pháp ở Đông Dương đã thực hiện chính sách gì?",
+      "options": [
+        "Nới rộng các quyền tự do dân chủ cho nhân dân thuộc địa.",
+        "Thi hành chính sách \"Kinh tế chỉ huy\", phát xít hóa bộ máy thống trị, đàn áp phong trào cách mạng.",
+        "Trao trả độc lập từng phần cho các nước Đông Dương.",
+        "Liên minh với phát xít Nhật để chống lại nhân dân Đông Dương."
+      ],
+      "correct": 1,
+      "explanation": "Khi Chiến tranh thế giới thứ hai nổ ra, Pháp thi hành \"kinh tế chỉ huy\", phát xít hóa bộ máy cai trị."
+    },
+    {
+      "id": "VNR202-C1B-070",
+      "type": "choice",
+      "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 6 (11/1939) xác định nhiệm vụ trung tâm của cách mạng Đông Dương lúc này là gì?",
+      "options": [
+        "Đấu tranh đòi quyền tự do dân chủ.",
+        "Đánh đổ đế quốc và tay sai, giải phóng các dân tộc Đông Dương, làm cho Đông Dương hoàn toàn độc lập.",
+        "Tiến hành cách mạng ruộng đất triệt để.",
+        "Xây dựng chính quyền Xô viết."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị Trung ương 6 (11/1939) xác định nhiệm vụ trung tâm là đánh đổ đế quốc, giải phóng các dân tộc Đông Dương."
+    },
+    {
+      "id": "VNR202-C1B-071",
+      "type": "choice",
+      "prompt": "Ba cuộc khởi nghĩa vũ trang mở đầu cho thời kỳ đấu tranh giải phóng dân tộc ở nước ta vào cuối năm 1940 đầu năm 1941 là gì?",
+      "options": [
+        "Khởi nghĩa Yên Bái, khởi nghĩa Thái Nguyên, khởi nghĩa Hương Khê.",
+        "Khởi nghĩa Bắc Sơn, khởi nghĩa Nam Kỳ và binh biến Đô Lương.",
+        "Khởi nghĩa Ba Tơ, khởi nghĩa Trà Bồng, khởi nghĩa Bến Tre.",
+        "Khởi nghĩa Hà Nội, khởi nghĩa Huế, khởi nghĩa Sài Gòn."
+      ],
+      "correct": 1,
+      "explanation": "Ba cuộc khởi nghĩa: Bắc Sơn (9/1940), Nam Kỳ (11/1940), binh biến Đô Lương (1/1941)."
+    },
+    {
+      "id": "VNR202-C1B-072",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 8 (5/1941) đã giải quyết vấn đề dân tộc trong khuôn khổ nào?",
+      "options": [
+        "Giải quyết chung cho toàn cõi Đông Dương dưới một chính phủ liên bang.",
+        "Giải quyết trong khuôn khổ từng nước ở Đông Dương, thi hành chính sách \"dân tộc tự quyết\".",
+        "Chỉ giải quyết vấn đề dân tộc ở Việt Nam.",
+        "Tạm gác vấn đề dân tộc để tập trung giải quyết vấn đề giai cấp."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị Trung ương 8 giải quyết vấn đề dân tộc trong khuôn khổ từng nước, thi hành chính sách dân tộc tự quyết."
+    },
+    {
+      "id": "VNR202-C1B-073",
+      "type": "choice",
+      "prompt": "Hội nghị Trung ương 8 (5/1941) xác định hình thái của cuộc khởi nghĩa giành chính quyền ở nước ta sẽ diễn ra như thế nào?",
+      "options": [
+        "Đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa.",
+        "Tổng khởi nghĩa đồng loạt trên cả nước ngay từ đầu.",
+        "Khởi nghĩa ở các đô thị lớn trước rồi mới lan về nông thôn.",
+        "Chỉ sử dụng đấu tranh chính trị hòa bình để giành chính quyền."
+      ],
+      "correct": 0,
+      "explanation": "Hội nghị Trung ương 8 xác định đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa."
+    },
+    {
+      "id": "VNR202-C1B-074",
+      "type": "choice",
+      "prompt": "Sự kiện nào diễn ra vào đêm 9/3/1945 đã tạo ra tình thế trực tiếp cho cao trào kháng Nhật cứu nước bùng nổ?",
+      "options": [
+        "Quân Đồng minh đổ bộ vào Đông Dương.",
+        "Nhật đảo chính lật đổ Pháp độc chiếm Đông Dương.",
+        "Phát xít Đức đầu hàng quân Đồng minh.",
+        "Nhân dân Hà Nội nổi dậy giành chính quyền."
+      ],
+      "correct": 1,
+      "explanation": "Đêm 9/3/1945 Nhật đảo chính Pháp, tạo tình thế cho cao trào kháng Nhật cứu nước."
+    },
+    {
+      "id": "VNR202-C1B-075",
+      "type": "choice",
+      "prompt": "Khẩu hiệu nào được Đảng ta đề ra để giải quyết nạn đói cho nhân dân trong cao trào kháng Nhật cứu nước (từ tháng 3/1945)?",
+      "options": [
+        "\"Người cày có ruộng\".",
+        "\"Phá kho thóc, giải quyết nạn đói\".",
+        "\"Tấc đất tấc vàng\".",
+        "\"Không một tấc đất bỏ hoang\"."
+      ],
+      "correct": 1,
+      "explanation": "Khẩu hiệu \"Phá kho thóc, giải quyết nạn đói\" thu hút đông đảo quần chúng vào cao trào."
+    },
+    {
+      "id": "VNR202-C1B-076",
+      "type": "choice",
+      "prompt": "Quân lệnh số 1 chính thức phát lệnh Tổng khởi nghĩa trên cả nước được ban bố vào thời gian nào?",
+      "options": [
+        "Đêm 13/8/1945.",
+        "Sáng 16/8/1945.",
+        "Ngày 19/8/1945.",
+        "Ngày 2/9/1945."
+      ],
+      "correct": 0,
+      "explanation": "Quân lệnh số 1 phát lệnh Tổng khởi nghĩa đêm 13/8/1945."
+    },
+    {
+      "id": "VNR202-C1B-077",
+      "type": "choice",
+      "prompt": "Bốn tỉnh giành được chính quyền sớm nhất trong cả nước (ngày 18/8/1945) trong Cách mạng Tháng Tám là những tỉnh nào?",
+      "options": [
+        "Hà Nội, Huế, Sài Gòn, Đà Nẵng.",
+        "Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam.",
+        "Cao Bằng, Bắc Kạn, Lạng Sơn, Thái Nguyên.",
+        "Nghệ An, Thanh Hóa, Ninh Bình, Nam Định."
+      ],
+      "correct": 1,
+      "explanation": "Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam giành chính quyền sớm nhất (18/8/1945)."
+    },
+    {
+      "id": "VNR202-C1B-078",
+      "type": "choice",
+      "prompt": "Vua Bảo Đại tuyên bố thoái vị, chấm dứt chế độ phong kiến hàng nghìn năm ở Việt Nam vào ngày tháng năm nào?",
+      "options": [
+        "Ngày 19/8/1945.",
+        "Ngày 23/8/1945.",
+        "Ngày 25/8/1945.",
+        "Ngày 30/8/1945."
+      ],
+      "correct": 3,
+      "explanation": "Ngày 30/8/1945 Bảo Đại thoái vị, chấm dứt chế độ phong kiến."
+    },
+    {
+      "id": "VNR202-C1B-079",
+      "type": "choice",
+      "prompt": "Sự kiện lịch sử trọng đại nào diễn ra tại Quảng trường Ba Đình (Hà Nội) vào ngày 2/9/1945?",
+      "options": [
+        "Quốc hội khóa I họp kỳ đầu tiên.",
+        "Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập khai sinh ra nước Việt Nam Dân chủ Cộng hòa.",
+        "Phát động Tuần lễ vàng trên toàn quốc.",
+        "Ký kết Hiệp định Sơ bộ với đại diện Chính phủ Pháp."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 2/9/1945 Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa."
+    },
+    {
+      "id": "VNR202-C1B-080",
+      "type": "choice",
+      "prompt": "Tính chất của Cách mạng Tháng Tám năm 1945 ở Việt Nam là gì?",
+      "options": [
+        "Là một cuộc cách mạng giải phóng dân tộc mang tính chất dân chủ mới.",
+        "Là một cuộc cách mạng xã hội chủ nghĩa thuần túy.",
+        "Là một cuộc cách mạng tư sản dân quyền kiểu cũ.",
+        "Là một cuộc cải cách chính trị ôn hòa."
+      ],
+      "correct": 0,
+      "explanation": "Cách mạng Tháng Tám là cách mạng giải phóng dân tộc mang tính chất dân chủ mới."
+    },
+    {
+      "id": "VNR202-C1B-081",
+      "type": "choice",
+      "prompt": "Trong lịch sử Đảng Cộng sản Việt Nam, vị Tổng Bí thư đầu tiên của Đảng là ai?",
+      "options": [
+        "Nguyễn Ái Quốc.",
+        "Trần Phú.",
+        "Lê Hồng Phong.",
+        "Hà Huy Tập."
+      ],
+      "correct": 1,
+      "explanation": "Trần Phú là Tổng Bí thư đầu tiên (10/1930)."
+    },
+    {
+      "id": "VNR202-C1B-082",
+      "type": "choice",
+      "prompt": "Câu nói nổi tiếng: \"Hãy giữ vững chí khí chiến đấu!\" là của vị Tổng Bí thư nào trước lúc hy sinh?",
+      "options": [
+        "Trần Phú.",
+        "Lê Hồng Phong.",
+        "Nguyễn Văn Cừ.",
+        "Hà Huy Tập."
+      ],
+      "correct": 0,
+      "explanation": "Trần Phú để lại lời nhắn \"Hãy giữ vững chí khí chiến đấu!\" trước khi hy sinh (1931)."
+    },
+    {
+      "id": "VNR202-C1B-083",
+      "type": "choice",
+      "prompt": "Nhiệm vụ hàng đầu của cách mạng Việt Nam trong suốt thời kỳ từ năm 1930 đến năm 1945 là gì?",
+      "options": [
+        "Giải phóng dân tộc, giành độc lập tự do cho Tổ quốc.",
+        "Cải cách ruộng đất, chia ruộng cho dân cày.",
+        "Xây dựng cơ sở vật chất cho chủ nghĩa xã hội.",
+        "Phát triển kinh tế hàng hóa nhiều thành phần."
+      ],
+      "correct": 0,
+      "explanation": "Nhiệm vụ hàng đầu 1930–1945 là giải phóng dân tộc, giành độc lập tự do."
+    },
+    {
+      "id": "VNR202-C1B-084",
+      "type": "choice",
+      "prompt": "Tại sao nói Cách mạng Tháng Tám năm 1945 ở Việt Nam là một cuộc cách mạng giải phóng dân tộc điển hình?",
+      "options": [
+        "Vì đã tập trung hoàn thành nhiệm vụ hàng đầu là giải phóng dân tộc, thành lập nhà nước của toàn dân tộc và giải quyết đúng đắn mối quan hệ giữa nhiệm vụ dân tộc và dân chủ.",
+        "Vì cuộc cách mạng chỉ do một mình giai cấp công nhân tiến hành.",
+        "Vì cuộc cách mạng được thực hiện hoàn toàn bằng con đường đấu tranh nghị trường.",
+        "Vì cuộc cách mạng đã xóa bỏ hoàn toàn chế độ tư hữu ngay lập tức."
+      ],
+      "correct": 0,
+      "explanation": "Cách mạng Tháng Tám tập trung giải quyết nhiệm vụ giải phóng dân tộc, giành chính quyền về tay nhân dân."
+    },
+    {
+      "id": "VNR202-C1B-085",
+      "type": "choice",
+      "prompt": "Bài học kinh nghiệm nào từ Cách mạng Tháng Tám năm 1945 vẫn còn nguyên giá trị trong công cuộc đổi mới và hội nhập hiện nay?",
+      "options": [
+        "Nắm bắt đúng thời cơ, chủ động tạo thời cơ và kiên quyết chớp thời cơ để hành động kịp thời.",
+        "Dựa hoàn toàn vào sự giúp đỡ quân sự từ bên ngoài.",
+        "Chỉ tập trung phát triển lực lượng ở vùng rừng núi.",
+        "Tạm gác mọi nhiệm vụ phát triển kinh tế để tập trung đấu tranh chính trị."
+      ],
+      "correct": 0,
+      "explanation": "Bài học Cách mạng Tháng Tám: nắm bắt đúng thời cơ, chủ động tạo thời cơ và kiên quyết hành động."
+    },
+    {
+      "id": "VNR202-C1B-086",
+      "type": "choice",
+      "prompt": "Trong lịch sử cách mạng Việt Nam, tổ chức nào là tiền thân trực tiếp của Mặt trận Tổ quốc Việt Nam ngày nay?",
+      "options": [
+        "Hội Phản đế Đồng minh (thành lập ngày 18/11/1930).",
+        "Hội Việt Nam Cách mạng Thanh niên.",
+        "Đông Dương Cộng sản Đảng.",
+        "Đội Việt Nam Tuyên truyền Giải phóng quân."
+      ],
+      "correct": 0,
+      "explanation": "Hội Phản đế Đồng minh (18/11/1930) là tiền thân trực tiếp của Mặt trận Tổ quốc Việt Nam."
+    },
+    {
+      "id": "VNR202-C1B-087",
+      "type": "choice",
+      "prompt": "Ngày truyền thống của Mặt trận Tổ quốc Việt Nam hằng năm được lấy theo ngày thành lập tổ chức nào?",
+      "options": [
+        "Ngày 3/2/1930 (Thành lập Đảng Cộng sản Việt Nam).",
+        "Ngày 18/11/1930 (Thành lập Hội Phản đế Đồng minh).",
+        "Ngày 19/5/1941 (Thành lập Mặt trận Việt Minh).",
+        "Ngày 20/12/1960 (Thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam)."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 18/11 (thành lập Hội Phản đế Đồng minh năm 1930) là ngày truyền thống Mặt trận Tổ quốc Việt Nam."
+    },
+    {
+      "id": "VNR202-C1B-088",
+      "type": "choice",
+      "prompt": "Trong phong trào dân chủ 1936 - 1939, Đảng ta chủ trương thành lập mặt trận nào?",
+      "options": [
+        "Mặt trận Việt Minh.",
+        "Mặt trận Liên Việt.",
+        "Mặt trận Dân chủ Đông Dương.",
+        "Mặt trận Tổ quốc Việt Nam."
+      ],
+      "correct": 2,
+      "explanation": "Năm 1938, mặt trận thời kỳ 1936–1939 được đổi tên thành Mặt trận Dân chủ Đông Dương."
+    },
+    {
+      "id": "VNR202-C1B-089",
+      "type": "choice",
+      "prompt": "Tại Hội nghị hợp nhất các tổ chức cộng sản (đầu năm 1930), hai tổ chức cộng sản nào đã cử đại biểu tham dự chính thức cùng với Nguyễn Ái Quốc?",
+      "options": [
+        "Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng.",
+        "An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn.",
+        "Đông Dương Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn.",
+        "Hội Việt Nam Cách mạng Thanh niên và Tân Việt Cách mạng Đảng."
+      ],
+      "correct": 0,
+      "explanation": "Đông Dương Cộng sản Đảng và An Nam Cộng sản Đảng cử đại biểu dự hội nghị hợp nhất."
+    },
+    {
+      "id": "VNR202-C1B-090",
+      "type": "choice",
+      "prompt": "Đông Dương Cộng sản Liên đoàn được chấp nhận gia nhập Đảng Cộng sản Việt Nam vào ngày tháng năm nào?",
+      "options": [
+        "Ngày 3/2/1930.",
+        "Ngày 24/2/1930.",
+        "Ngày 1/5/1930.",
+        "Ngày 14/10/1930."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 24/2/1930 Đông Dương Cộng sản Liên đoàn được chấp nhận gia nhập Đảng Cộng sản Việt Nam."
+    },
+    {
+      "id": "VNR202-C1B-091",
+      "type": "choice",
+      "prompt": "Ý nghĩa lịch sử của phong trào cách mạng 1930 - 1931 với đỉnh cao là Xô viết Nghệ - Tĩnh là gì?",
+      "options": [
+        "Là cuộc tổng diễn tập đầu tiên của Đảng và quần chúng nhân dân chuẩn bị cho thắng lợi của Cách mạng Tháng Tám sau này.",
+        "Đã lật đổ hoàn toàn ách thống trị của thực dân Pháp trên cả nước.",
+        "Buộc thực dân Pháp phải trao trả quyền tự do dân chủ cho nhân dân Đông Dương.",
+        "Hoàn thành triệt để cuộc cách mạng ruộng đất ở miền Trung."
+      ],
+      "correct": 0,
+      "explanation": "Phong trào 1930–1931 là cuộc tổng diễn tập đầu tiên cho Cách mạng Tháng Tám."
+    },
+    {
+      "id": "VNR202-C1B-092",
+      "type": "choice",
+      "prompt": "Quốc tế Cộng sản đã công nhận Đảng Cộng sản Đông Dương là một chi bộ độc lập trực thuộc Quốc tế Cộng sản vào thời gian nào?",
+      "options": [
+        "Tháng 2/1930.",
+        "Tháng 10/1930.",
+        "Tháng 4/1931.",
+        "Tháng 7/1935."
+      ],
+      "correct": 2,
+      "explanation": "Tháng 4/1931 Quốc tế Cộng sản công nhận Đảng Cộng sản Đông Dương là chi bộ độc lập."
+    },
+    {
+      "id": "VNR202-C1B-093",
+      "type": "choice",
+      "prompt": "Đại hội lần thứ VII của Quốc tế Cộng sản (7/1935) đã xác định kẻ thù nguy hiểm trước mắt của nhân dân thế giới là gì?",
+      "options": [
+        "Chủ nghĩa đế quốc thực dân.",
+        "Chủ nghĩa phát xít.",
+        "Chủ nghĩa quân phiệt.",
+        "Giai cấp địa chủ phong kiến."
+      ],
+      "correct": 1,
+      "explanation": "Đại hội VII Quốc tế Cộng sản (1935) xác định kẻ thù nguy hiểm trước mắt là chủ nghĩa phát xít."
+    },
+    {
+      "id": "VNR202-C1B-094",
+      "type": "choice",
+      "prompt": "Phong trào Đông Dương Đại hội (1936) được tổ chức nhằm mục đích gì?",
+      "options": [
+        "Phát động khởi nghĩa vũ trang giành chính quyền ở các thành phố lớn.",
+        "Thu thập dân nguyện, tập hợp quần chúng đấu tranh đòi các quyền tự do, dân sinh, dân chủ.",
+        "Bầu cử Quốc hội nước Việt Nam Dân chủ Cộng hòa.",
+        "Chuẩn bị lực lượng để chống lại phát xít Nhật."
+      ],
+      "correct": 1,
+      "explanation": "Phong trào Đông Dương Đại hội (1936) thu thập nguyện vọng của dân, tập hợp quần chúng đấu tranh."
+    },
+    {
+      "id": "VNR202-C1B-095",
+      "type": "choice",
+      "prompt": "Ý nghĩa của phong trào dân chủ 1936 - 1939 đối với cách mạng Việt Nam là gì?",
+      "options": [
+        "Là cuộc tổng diễn tập thứ hai chuẩn bị cho Cách mạng Tháng Tám 1945, giúp Đảng tích lũy kinh nghiệm tổ chức và lãnh đạo quần chúng đấu tranh công khai, hợp pháp.",
+        "Đã giành được độc lập dân tộc cho ba nước Đông Dương.",
+        "Đã xóa bỏ hoàn toàn chế độ thuế khóa của thực dân Pháp.",
+        "Thành lập được quân đội chính quy của cách mạng."
+      ],
+      "correct": 0,
+      "explanation": "Phong trào dân chủ 1936–1939 là cuộc tổng diễn tập thứ hai cho Cách mạng Tháng Tám."
+    },
+    {
+      "id": "VNR202-C1B-096",
+      "type": "choice",
+      "prompt": "Căn cứ địa cách mạng đầu tiên của nước ta được xây dựng ở đâu sau khi Nguyễn Ái Quốc về nước đầu năm 1941?",
+      "options": [
+        "Tân Trào (Tuyên Quang).",
+        "Pác Bó (Cao Bằng).",
+        "Bắc Sơn - Võ Nhai.",
+        "Chiến khu Đ (Đông Nam Bộ)."
+      ],
+      "correct": 1,
+      "explanation": "Pác Bó (Cao Bằng) là căn cứ địa đầu tiên sau khi Nguyễn Ái Quốc về nước (1941)."
+    },
+    {
+      "id": "VNR202-C1B-097",
+      "type": "choice",
+      "prompt": "Bản Đề cương về văn hóa Việt Nam do Tổng Bí thư Trường Chinh soạn thảo được Ban Thường vụ Trung ương Đảng thông qua vào năm nào?",
+      "options": [
+        "Năm 1930.",
+        "Năm 1941.",
+        "Năm 1943.",
+        "Năm 1945."
+      ],
+      "correct": 2,
+      "explanation": "Đề cương về văn hóa Việt Nam được Ban Thường vụ Trung ương thông qua năm 1943."
+    },
+    {
+      "id": "VNR202-C1B-098",
+      "type": "choice",
+      "prompt": "Ba nguyên tắc vận động của nền văn hóa mới được xác định trong Đề cương về văn hóa Việt Nam năm 1943 là gì?",
+      "options": [
+        "Dân tộc, khoa học, đại chúng.",
+        "Tiên tiến, đậm đà bản sắc dân tộc.",
+        "Độc lập, tự do, hạnh phúc.",
+        "Công bằng, dân chủ, văn minh."
+      ],
+      "correct": 0,
+      "explanation": "Ba nguyên tắc của nền văn hóa mới: dân tộc hóa, khoa học hóa, đại chúng hóa."
+    },
+    {
+      "id": "VNR202-C1B-099",
+      "type": "choice",
+      "prompt": "Chỉ thị \"Sửa soạn khởi nghĩa\" của Tổng bộ Việt Minh được ban hành vào thời gian nào?",
+      "options": [
+        "Tháng 5/1941.",
+        "Tháng 5/1944.",
+        "Tháng 3/1945.",
+        "Tháng 8/1945."
+      ],
+      "correct": 1,
+      "explanation": "Chỉ thị \"Sửa soạn khởi nghĩa\" của Tổng bộ Việt Minh ban hành tháng 5/1944."
+    },
+    {
+      "id": "VNR202-C1B-100",
+      "type": "choice",
+      "prompt": "Hội nghị quân sự cách mạng Bắc Kỳ (4/1945) đã quyết định thống nhất các lực lượng vũ trang cách mạng thành tổ chức nào?",
+      "options": [
+        "Đội Việt Nam Tuyên truyền Giải phóng quân.",
+        "Việt Nam Giải phóng quân.",
+        "Quân đội Quốc gia Việt Nam.",
+        "Quân đội Nhân dân Việt Nam."
+      ],
+      "correct": 1,
+      "explanation": "Hội nghị quân sự Bắc Kỳ (4/1945) quyết định thống nhất các lực lượng vũ trang thành Việt Nam Giải phóng quân."
+    },
+    {
+      "id": "VNR202-C1B-101",
+      "type": "choice",
+      "prompt": "Đại hội Quốc dân họp tại Tân Trào (16 - 17/8/1945) đã quyết định quy định Quốc kỳ và Quốc ca của nước Việt Nam mới là gì?",
+      "options": [
+        "Quốc kỳ là lá cờ đỏ sao vàng năm cánh, Quốc ca là bài Tiến quân ca.",
+        "Quốc kỳ là lá cờ đỏ búa liềm, Quốc ca là bài Quốc tế ca.",
+        "Quốc kỳ là lá cờ đỏ sao vàng, Quốc ca là bài Diệt phát xít.",
+        "Quốc kỳ là lá cờ nền vàng ba sọc đỏ, Quốc ca là bài Thanh niên hành khúc."
+      ],
+      "correct": 0,
+      "explanation": "Đại hội Quốc dân Tân Trào quy định Quốc kỳ là cờ đỏ sao vàng, Quốc ca là bài \"Tiến quân ca\"."
+    },
+    {
+      "id": "VNR202-C1B-102",
+      "type": "choice",
+      "prompt": "Nguyên nhân sâu xa dẫn đến sự bùng nổ của phong trào cách mạng 1930 - 1931 ở Việt Nam là gì?",
+      "options": [
+        "Mâu thuẫn gay gắt giữa toàn thể dân tộc Việt Nam với thực dân Pháp xâm lược và tay sai, cùng sự ra đời kịp thời của Đảng Cộng sản Việt Nam lãnh đạo quần chúng đấu tranh.",
+        "Sự giúp đỡ trực tiếp về vũ khí của Liên Xô và Quốc tế Cộng sản.",
+        "Thực dân Pháp nới lỏng chính sách cai trị ở Đông Dương.",
+        "Giai cấp địa chủ phong kiến tự nguyện chia ruộng đất cho nông dân."
+      ],
+      "correct": 0,
+      "explanation": "Nguyên nhân sâu xa là mâu thuẫn dân tộc gay gắt, cộng với việc Đảng ra đời kịp thời để lãnh đạo."
+    },
+    {
+      "id": "VNR202-C1B-103",
+      "type": "choice",
+      "prompt": "Bài học kinh nghiệm quý báu nào được Đảng ta rút ra từ phong trào dân chủ 1936 - 1939?",
+      "options": [
+        "Xây dựng mặt trận dân tộc thống nhất rộng rãi, kết hợp linh hoạt các hình thức đấu tranh công khai và bí mật, hợp pháp và bất hợp pháp.",
+        "Chỉ sử dụng bạo lực vũ trang để giải quyết mọi mâu thuẫn xã hội.",
+        "Từ bỏ mục tiêu độc lập dân tộc để tập trung đòi quyền lợi kinh tế trước mắt.",
+        "Chỉ tập hợp giai cấp công nhân và nông dân trong mặt trận dân tộc thống nhất."
+      ],
+      "correct": 0,
+      "explanation": "Bài học 1936–1939: xây dựng mặt trận rộng rãi, kết hợp linh hoạt các hình thức đấu tranh."
+    },
+    {
+      "id": "VNR202-C1B-104",
+      "type": "choice",
+      "prompt": "Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 8 (5/1941) đã chủ trương thành lập nhà nước kiểu mới nào sau khi đánh đuổi đế quốc Pháp - Nhật?",
+      "options": [
+        "Nhà nước Việt Nam Dân chủ Cộng hòa (chính phủ của toàn thể dân tộc).",
+        "Nhà nước Xô viết công - nông - binh.",
+        "Nhà nước quân chủ lập hiến.",
+        "Nhà nước liên bang Đông Dương."
+      ],
+      "correct": 0,
+      "explanation": "Hội nghị Trung ương 8 chủ trương lập nước Việt Nam Dân chủ Cộng hòa, chính phủ của toàn dân tộc."
+    },
+    {
+      "id": "VNR202-C1B-105",
+      "type": "choice",
+      "prompt": "Sự kiện nào đánh dấu thời cơ \"ngàn năm có một\" để nhân dân Việt Nam vùng lên Tổng khởi nghĩa giành chính quyền trong Cách mạng Tháng Tám năm 1945?",
+      "options": [
+        "Phát xít Nhật đầu hàng quân Đồng minh không điều kiện (15/8/1945) và trước khi quân Đồng minh kéo vào Đông Dương giải giáp quân Nhật.",
+        "Quân Nhật đảo chính lật đổ thực dân Pháp (9/3/1945).",
+        "Hồng quân Liên Xô tấn công đánh bại phát xít Đức ở Béc-lin (5/1945).",
+        "Quân đội Mỹ ném hai quả bom nguyên tử xuống Nhật Bản (8/1945)."
+      ],
+      "correct": 0,
+      "explanation": "Thời cơ \"ngàn năm có một\" là khi Nhật đầu hàng (15/8/1945) và trước khi quân Đồng minh vào Đông Dương."
+    },
+    {
+      "id": "VNR202-C1B-106",
+      "type": "choice",
+      "prompt": "Nguyên nhân quyết định nhất làm nên thắng lợi của Cách mạng Tháng Tám năm 1945 ở Việt Nam là gì?",
+      "options": [
+        "Sự lãnh đạo đúng đắn, sáng suốt và kịp thời của Đảng Cộng sản Đông Dương, đứng đầu là Chủ tịch Hồ Chí Minh.",
+        "Chiến thắng của quân Đồng minh đối với chủ nghĩa phát xít trong Chiến tranh thế giới thứ hai.",
+        "Sự suy yếu hoàn toàn của thực dân Pháp và phát xít Nhật.",
+        "Sự ủng hộ vật chất trực tiếp của các nước xã hội chủ nghĩa."
+      ],
+      "correct": 0,
+      "explanation": "Nguyên nhân quyết định nhất là sự lãnh đạo đúng đắn, kịp thời của Đảng do Hồ Chí Minh đứng đầu."
+    }
+  ]
+}

@@ -1,0 +1,890 @@
+{
+  "id": "VNR202-C1A",
+  "title": "VNR202 — Chương 1.1 — Bối cảnh & Đảng ra đời",
+  "questions": [
+    {
+      "id": "VNR202-C1A-001",
+      "type": "choice",
+      "prompt": "Đặc điểm cơ bản của tình hình thế giới cuối thế kỷ 19 đầu thế kỷ 20 là:",
+      "options": [
+        "Quan hệ quốc tế từ đối đầu sang đối thoại.",
+        "Cục diện thế giới 2 cực đang hình thành.",
+        "CNTB chuyển thành CNĐQ trên phạm vi toàn thế giới.",
+        "Chủ nghĩa phát xít đe dọa hòa bình thế giới."
+      ],
+      "correct": 2,
+      "explanation": "Cuối thế kỷ XIX – đầu XX, chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa, đẩy mạnh xâm chiếm thuộc địa."
+    },
+    {
+      "id": "VNR202-C1A-002",
+      "type": "choice",
+      "prompt": "Thực dân Pháp chính thức nổ súng xâm lược nước ta vào năm?",
+      "options": [
+        "Năm 1858.",
+        "Năm 1848.",
+        "Năm 1911.",
+        "Năm 1878."
+      ],
+      "correct": 0,
+      "explanation": "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng tấn công Đà Nẵng, mở đầu cuộc xâm lược."
+    },
+    {
+      "id": "VNR202-C1A-003",
+      "type": "choice",
+      "prompt": "Tổng đốc thành Hà Nội lãnh đạo nhân dân kháng chiến chống Pháp xâm lược Bắc Kỳ lần thứ nhất là ai?",
+      "options": [
+        "Hoàng Diệu.",
+        "Nguyễn Trung Trực.",
+        "Nguyễn Tri Phương.",
+        "Nguyễn Lâm."
+      ],
+      "correct": 2,
+      "explanation": "Năm 1873, Tổng đốc Nguyễn Tri Phương chỉ huy giữ thành Hà Nội khi Pháp đánh Bắc Kỳ lần thứ nhất."
+    },
+    {
+      "id": "VNR202-C1A-004",
+      "type": "choice",
+      "prompt": "Sự kiện nào được đánh giá như chim én nhỏ báo hiệu mùa xuân?",
+      "options": [
+        "Vụ mưu sát toàn quyền Méclanh ở Sa Diện 1924 của Phạm Hồng Thái.",
+        "Cách mạng Tháng 10 Nga bùng nổ và thắng lợi.",
+        "Thành lập Đảng Cộng sản Pháp.",
+        "Thành lập Hội Việt Nam cách mạng Thanh niên."
+      ],
+      "correct": 0,
+      "explanation": "Tiếng bom Sa Diện (6/1924) của Phạm Hồng Thái được Nguyễn Ái Quốc ví như \"chim én nhỏ báo hiệu mùa xuân\"."
+    },
+    {
+      "id": "VNR202-C1A-005",
+      "type": "choice",
+      "prompt": "Nguyên nhân nào dẫn đến thực dân Pháp nổ súng xâm lược nước ta?",
+      "options": [
+        "Thực hiện khai hóa văn minh.",
+        "Bành trướng xâm chiếm thị trường.",
+        "Truyền giáo.",
+        "Mâu thuẫn về các quyền lợi."
+      ],
+      "correct": 1,
+      "explanation": "Nguyên nhân sâu xa là nhu cầu bành trướng, tìm thị trường, nguyên liệu của chủ nghĩa tư bản Pháp; truyền giáo chỉ là cái cớ."
+    },
+    {
+      "id": "VNR202-C1A-006",
+      "type": "choice",
+      "prompt": "Thực dân Pháp tiến hành mấy cuộc khai thác thuộc địa ở Việt Nam?",
+      "options": [
+        "2.",
+        "3.",
+        "4.",
+        "1."
+      ],
+      "correct": 0,
+      "explanation": "Pháp tiến hành hai cuộc khai thác thuộc địa: lần 1 (1897–1914) và lần 2 (1919–1929)."
+    },
+    {
+      "id": "VNR202-C1A-007",
+      "type": "choice",
+      "prompt": "Trong các chính sách thống trị khai thác thuộc địa của thực dân Pháp, chúng đã sử dụng phương thức bóc lột kinh tế nào là cơ bản?",
+      "options": [
+        "Phương thức sản xuất châu Á.",
+        "Phương thức sản xuất tư bản.",
+        "Phương thức sản xuất phong kiến.",
+        "Kết hợp phương thức tư bản và phong kiến."
+      ],
+      "correct": 3,
+      "explanation": "Pháp kết hợp bóc lột tư bản chủ nghĩa với duy trì quan hệ bóc lột phong kiến ở Việt Nam."
+    },
+    {
+      "id": "VNR202-C1A-008",
+      "type": "choice",
+      "prompt": "Tổng đốc thành Hà Nội lãnh đạo nhân dân kháng chiến chống Pháp xâm lược tại Bắc Kỳ lần thứ 2 là ai?",
+      "options": [
+        "Hoàng Diệu.",
+        "Nguyễn Tri Phương.",
+        "Nguyễn Trung Trực.",
+        "Võ Nguyên Giáp."
+      ],
+      "correct": 0,
+      "explanation": "Năm 1882, Tổng đốc Hoàng Diệu tử thủ thành Hà Nội khi Pháp đánh Bắc Kỳ lần thứ hai."
+    },
+    {
+      "id": "VNR202-C1A-009",
+      "type": "choice",
+      "prompt": "Chính sách \"chia để trị\" và \"dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh\" là của đế quốc nào áp dụng ở Việt Nam?",
+      "options": [
+        "Nhật.",
+        "Mỹ.",
+        "Pháp.",
+        "Pháp - Mỹ."
+      ],
+      "correct": 2,
+      "explanation": "\"Chia để trị\" và \"dùng người Việt đánh người Việt, lấy chiến tranh nuôi chiến tranh\" là chính sách của thực dân Pháp."
+    },
+    {
+      "id": "VNR202-C1A-010",
+      "type": "choice",
+      "prompt": "Những chuyển biến kinh tế ở Việt Nam đầu thế kỷ XX là:",
+      "options": [
+        "Kinh tế Việt Nam phụ thuộc kinh tế Pháp - Nhật.",
+        "Kinh tế Việt Nam phụ thuộc kinh tế Pháp.",
+        "Kinh tế Việt Nam phụ thuộc kinh tế Pháp - Tưởng.",
+        "Kinh tế tự cung tự cấp là chính."
+      ],
+      "correct": 1,
+      "explanation": "Qua khai thác thuộc địa, kinh tế Việt Nam đầu thế kỷ XX trở nên lệ thuộc vào kinh tế Pháp."
+    },
+    {
+      "id": "VNR202-C1A-011",
+      "type": "choice",
+      "prompt": "Chính cương vắn tắt, sách lược vắn tắt được thông qua tại đại hội nào của Đảng?",
+      "options": [
+        "Hội nghị thành lập Đảng tháng 2/1930.",
+        "Hội nghị BCHTW tháng 10/1930.",
+        "Hội nghị BCHTW tháng 7/1936.",
+        "Hội nghị BCHTW tháng 11/1939."
+      ],
+      "correct": 0,
+      "explanation": "Chánh cương vắn tắt, Sách lược vắn tắt được thông qua tại Hội nghị thành lập Đảng (đầu năm 1930), hợp thành Cương lĩnh đầu tiên."
+    },
+    {
+      "id": "VNR202-C1A-012",
+      "type": "choice",
+      "prompt": "Chế độ chính trị thực dân Pháp thực thi ở Bắc Kỳ và Trung Kỳ là:",
+      "options": [
+        "Xóa bỏ chế độ phong kiến thực thi quyền lực trực tiếp.",
+        "Duy trì chế độ phong kiến làm tay sai.",
+        "Chế độ bán bảo hộ.",
+        "Các nhận định trên đúng."
+      ],
+      "correct": 1,
+      "explanation": "Ở Bắc Kỳ và Trung Kỳ, Pháp duy trì triều đình phong kiến làm tay sai, còn Nam Kỳ là xứ thuộc địa."
+    },
+    {
+      "id": "VNR202-C1A-013",
+      "type": "choice",
+      "prompt": "Đầu thế kỷ XX, xã hội Việt Nam có mấy mâu thuẫn cơ bản?",
+      "options": [
+        "Có 2.",
+        "Có 3.",
+        "Có 4.",
+        "Có 5."
+      ],
+      "correct": 0,
+      "explanation": "Đầu thế kỷ XX có hai mâu thuẫn cơ bản: dân tộc Việt Nam với thực dân Pháp và nông dân với địa chủ phong kiến."
+    },
+    {
+      "id": "VNR202-C1A-014",
+      "type": "choice",
+      "prompt": "Giai cấp công nhân Việt Nam ra đời vào thời điểm nào?",
+      "options": [
+        "Trong cuộc khai thác thuộc địa lần thứ nhất.",
+        "Trong cuộc khai thác thuộc địa lần thứ hai.",
+        "Năm 1930.",
+        "Những năm 20 của thế kỷ XX."
+      ],
+      "correct": 0,
+      "explanation": "Giai cấp công nhân Việt Nam ra đời trong cuộc khai thác thuộc địa lần thứ nhất của Pháp (1897–1914)."
+    },
+    {
+      "id": "VNR202-C1A-015",
+      "type": "choice",
+      "prompt": "Giai cấp tư sản Việt Nam ra đời vào thời điểm nào?",
+      "options": [
+        "Cuối thế kỷ XIX.",
+        "Đầu thế kỷ XX.",
+        "Năm 1930.",
+        "Năm 1945."
+      ],
+      "correct": 1,
+      "explanation": "Giai cấp tư sản Việt Nam hình thành đầu thế kỷ XX, phát triển rõ sau Chiến tranh thế giới thứ nhất."
+    },
+    {
+      "id": "VNR202-C1A-016",
+      "type": "choice",
+      "prompt": "Phong trào yêu nước điển hình theo khuynh hướng phong kiến cuối thế kỷ XIX đầu thế kỷ XX là?",
+      "options": [
+        "Phong trào khởi nghĩa nông dân Yên Thế.",
+        "Phong trào Đông kinh nghĩa thục.",
+        "Phong trào Đông Du.",
+        "Phong trào Duy Tân."
+      ],
+      "correct": 0,
+      "explanation": "Yên Thế là khởi nghĩa nông dân mang tư tưởng cũ; các phương án còn lại thuộc khuynh hướng dân chủ tư sản. Lưu ý: Cần Vương mới là điển hình khuynh hướng phong kiến."
+    },
+    {
+      "id": "VNR202-C1A-017",
+      "type": "choice",
+      "prompt": "Chủ trì thành lập Đảng tháng 2/1930 là ai?",
+      "options": [
+        "Nguyễn Ái Quốc.",
+        "Trần Phú.",
+        "Hà Huy Tập.",
+        "Lê Hồng Phong."
+      ],
+      "correct": 0,
+      "explanation": "Nguyễn Ái Quốc chủ trì Hội nghị thành lập Đảng (đầu năm 1930, Hương Cảng)."
+    },
+    {
+      "id": "VNR202-C1A-018",
+      "type": "choice",
+      "prompt": "Người đứng đầu phong trào yêu nước Việt Nam quang phục hội là?",
+      "options": [
+        "Phan Châu Trinh.",
+        "Phan Bội Châu.",
+        "Hoàng Hoa Thám.",
+        "Nguyễn Thái Học."
+      ],
+      "correct": 1,
+      "explanation": "Phan Bội Châu lập Việt Nam Quang phục hội (1912), theo xu hướng bạo động."
+    },
+    {
+      "id": "VNR202-C1A-019",
+      "type": "choice",
+      "prompt": "Cuộc khởi nghĩa Yên Bái là của:",
+      "options": [
+        "Nguyễn Thái Học.",
+        "Hoàng Hoa Thám.",
+        "Phan Châu Trinh.",
+        "Phan Bội Châu."
+      ],
+      "correct": 0,
+      "explanation": "Khởi nghĩa Yên Bái (2/1930) do Nguyễn Thái Học lãnh đạo."
+    },
+    {
+      "id": "VNR202-C1A-020",
+      "type": "choice",
+      "prompt": "Hạn chế các cuộc khởi nghĩa chống thực dân Pháp cuối thế kỷ XIX ở Việt Nam là?",
+      "options": [
+        "Chỉ diễn ra địa bàn rừng núi hiểm trở.",
+        "Tinh thần chiến đấu của nghĩa quân chưa quyết liệt.",
+        "Nặng phòng thủ ít chủ động tiến công.",
+        "Chưa được đông đảo quần chúng nhân dân ủng hộ."
+      ],
+      "correct": 2,
+      "explanation": "Các cuộc khởi nghĩa cuối thế kỷ XIX nặng về phòng thủ, ít chủ động tiến công, nên dễ bị đàn áp."
+    },
+    {
+      "id": "VNR202-C1A-021",
+      "type": "choice",
+      "prompt": "Khởi nghĩa Yên Bái tháng 2/1930 do tổ chức nào phát động?",
+      "options": [
+        "Tân Việt cách mạng Đảng.",
+        "Đảng cộng sản Việt Nam.",
+        "Việt Nam quốc dân Đảng.",
+        "Đông Dương cộng sản liên đoàn."
+      ],
+      "correct": 2,
+      "explanation": "Khởi nghĩa Yên Bái do Việt Nam Quốc dân đảng phát động."
+    },
+    {
+      "id": "VNR202-C1A-022",
+      "type": "choice",
+      "prompt": "Trong quá trình tìm đường cứu nước, Nguyễn Ái Quốc đã lựa chọn con đường:",
+      "options": [
+        "Cách mạng XHCN.",
+        "Cách mạng vô sản.",
+        "Cách mạng tư sản.",
+        "Cách mạng ruộng đất."
+      ],
+      "correct": 1,
+      "explanation": "Nguyễn Ái Quốc chọn con đường cách mạng vô sản để giải phóng dân tộc."
+    },
+    {
+      "id": "VNR202-C1A-023",
+      "type": "choice",
+      "prompt": "Nguyên nhân khách quan dẫn đến sự thất bại của phong trào yêu nước theo khuynh hướng tư sản đầu thế kỷ XX ở Việt Nam là?",
+      "options": [
+        "Địa vị kinh tế và chính trị yếu kém của giai cấp tư sản.",
+        "Thực dân Pháp đàn áp và khủng bố.",
+        "Giai cấp tư sản không đi theo giai cấp công nhân.",
+        "Giai cấp tư sản có tư tưởng cải lương."
+      ],
+      "correct": 1,
+      "explanation": "Nguyên nhân khách quan là thực dân Pháp đàn áp, khủng bố; nguyên nhân chủ quan là giai cấp tư sản yếu kém."
+    },
+    {
+      "id": "VNR202-C1A-024",
+      "type": "choice",
+      "prompt": "Nguyễn Ái Quốc thành lập Hội Việt Nam cách mạng thanh niên vào năm:",
+      "options": [
+        "Năm 1925.",
+        "Năm 1929.",
+        "Năm 1927.",
+        "Năm 1920."
+      ],
+      "correct": 0,
+      "explanation": "Hội Việt Nam Cách mạng Thanh niên được thành lập năm 1925 tại Quảng Châu."
+    },
+    {
+      "id": "VNR202-C1A-025",
+      "type": "choice",
+      "prompt": "Nguyễn Ái Quốc đọc sơ thảo lần thứ nhất luận cương về vấn đề dân tộc và thuộc địa của Lênin vào thời gian nào, ở đâu?",
+      "options": [
+        "Năm 1917 ở Anh.",
+        "Năm 1920 ở Pháp.",
+        "Năm 1920 ở Liên Xô.",
+        "Năm 1920 ở Trung Quốc."
+      ],
+      "correct": 1,
+      "explanation": "Tháng 7/1920 tại Pháp, Nguyễn Ái Quốc đọc Sơ thảo luận cương về vấn đề dân tộc và thuộc địa của Lênin."
+    },
+    {
+      "id": "VNR202-C1A-026",
+      "type": "choice",
+      "prompt": "Nguyễn Ái Quốc đến với chủ nghĩa Lênin khi nào?",
+      "options": [
+        "Tháng 6/1911.",
+        "Tháng 10/1917.",
+        "Tháng 7/1920.",
+        "Tháng 6/1925."
+      ],
+      "correct": 2,
+      "explanation": "Tháng 7/1920, qua Luận cương của Lênin, Nguyễn Ái Quốc đến với chủ nghĩa Lênin."
+    },
+    {
+      "id": "VNR202-C1A-027",
+      "type": "choice",
+      "prompt": "Trong quá trình tìm đường cứu nước, Nguyễn Ái Quốc đã lựa chọn con đường nào?",
+      "options": [
+        "Cách mạng XHCN.",
+        "Cách mạng vô sản.",
+        "Cách mạng tư sản.",
+        "Cách mạng ruộng đất."
+      ],
+      "correct": 1,
+      "explanation": "Nguyễn Ái Quốc lựa chọn con đường cách mạng vô sản."
+    },
+    {
+      "id": "VNR202-C1A-028",
+      "type": "choice",
+      "prompt": "Sự kiện đánh dấu bước ngoặt trong cuộc đời hoạt động cách mạng của Nguyễn Ái Quốc từ người yêu nước thành người cộng sản?",
+      "options": [
+        "Bỏ phiếu tán thành việc gia nhập QTCS và tham gia thành lập Đảng Cộng sản Pháp.",
+        "Đọc sơ thảo lần thứ nhất luận cương về vấn đề dân tộc và thuộc địa của Lênin.",
+        "Gửi bản yêu sách 8 điểm của nhân dân An Nam tới hội nghị Vécxây.",
+        "Trở về Trung Quốc hoạt động với tư cách là phái viên Quốc tế Cộng sản."
+      ],
+      "correct": 0,
+      "explanation": "Tại Đại hội Tua (12/1920), Nguyễn Ái Quốc bỏ phiếu gia nhập Quốc tế III, tham gia sáng lập Đảng Cộng sản Pháp, trở thành người cộng sản."
+    },
+    {
+      "id": "VNR202-C1A-029",
+      "type": "choice",
+      "prompt": "Sự kiện nào được Nguyễn Ái Quốc đánh giá như chim én nhỏ báo hiệu mùa xuân?",
+      "options": [
+        "Cách mạng tháng 10 Nga thành công.",
+        "Phạm Hồng Thái mưu sát toàn quyền Đông Dương Méclanh.",
+        "Thành lập Đảng Cộng sản Pháp.",
+        "Thành lập Hội Việt Nam cách mạng Thanh niên."
+      ],
+      "correct": 1,
+      "explanation": "Nguyễn Ái Quốc ví tiếng bom của Phạm Hồng Thái (1924) như \"chim én nhỏ báo hiệu mùa xuân\"."
+    },
+    {
+      "id": "VNR202-C1A-030",
+      "type": "choice",
+      "prompt": "Tác phẩm của Nguyễn Ái Quốc chỉ rõ âm mưu và thủ đoạn của CNĐQ che giấu bộ mặt xâm lược sau cái vỏ bọc khai hóa văn minh là?",
+      "options": [
+        "Bản yêu sách của nhân dân An Nam.",
+        "Vở kịch Lời than vãn của Bà Trưng Trắc.",
+        "Bản án chế độ thực dân Pháp.",
+        "Tác phẩm Đường Kách mệnh."
+      ],
+      "correct": 2,
+      "explanation": "\"Bản án chế độ thực dân Pháp\" vạch trần bộ mặt xâm lược đằng sau chiêu bài \"khai hóa văn minh\"."
+    },
+    {
+      "id": "VNR202-C1A-031",
+      "type": "choice",
+      "prompt": "Nguyễn Ái Quốc thành lập Hội Việt Nam cách mạng Thanh niên vào thời gian nào?",
+      "options": [
+        "Năm 1925.",
+        "Năm 1911.",
+        "Năm 1920.",
+        "Năm 1929."
+      ],
+      "correct": 0,
+      "explanation": "Hội Việt Nam Cách mạng Thanh niên ra đời tháng 6/1925."
+    },
+    {
+      "id": "VNR202-C1A-032",
+      "type": "choice",
+      "prompt": "Ở Quảng Châu - Trung Quốc, Nguyễn Ái Quốc thành lập tổ chức nào để trực tiếp xúc tiến các điều kiện thành lập Đảng?",
+      "options": [
+        "Hội Liên hiệp các dân tộc bị áp bức.",
+        "Hội Việt Nam cách mạng thanh niên.",
+        "Hội Việt Nam độc lập đồng minh.",
+        "Hội Việt Nam cách mạng đồng minh."
+      ],
+      "correct": 1,
+      "explanation": "Tại Quảng Châu, Nguyễn Ái Quốc lập Hội Việt Nam Cách mạng Thanh niên để chuẩn bị thành lập Đảng."
+    },
+    {
+      "id": "VNR202-C1A-033",
+      "type": "choice",
+      "prompt": "Cơ quan ngôn luận của Hội Việt Nam cách mạng Thanh niên là tờ báo:",
+      "options": [
+        "Người cùng khổ.",
+        "Báo Lao động.",
+        "Báo Búa liềm.",
+        "Báo Thanh niên."
+      ],
+      "correct": 3,
+      "explanation": "Báo Thanh niên (từ 6/1925) là cơ quan ngôn luận của Hội Việt Nam Cách mạng Thanh niên."
+    },
+    {
+      "id": "VNR202-C1A-034",
+      "type": "choice",
+      "prompt": "Nguyễn Ái Quốc viết tác phẩm nổi tiếng xuất bản năm 1927 là:",
+      "options": [
+        "Con rồng tre.",
+        "Bản án chế độ thực dân Pháp.",
+        "Đường Kách mệnh.",
+        "Người cùng khổ."
+      ],
+      "correct": 2,
+      "explanation": "\"Đường Kách mệnh\" (1927) tập hợp bài giảng của Nguyễn Ái Quốc cho các lớp huấn luyện cán bộ."
+    },
+    {
+      "id": "VNR202-C1A-035",
+      "type": "choice",
+      "prompt": "Chuẩn bị tiền đề xúc tiến cho việc thành lập Đảng Cộng sản là tổ chức nào?",
+      "options": [
+        "Đông Dương Cộng sản Đảng.",
+        "Hội Việt Nam cách mạng Thanh niên.",
+        "Hội Liên hiệp thuộc địa.",
+        "Hội Liên hiệp các dân tộc bị áp bức Á Đông."
+      ],
+      "correct": 1,
+      "explanation": "Hội Việt Nam Cách mạng Thanh niên chuẩn bị về tư tưởng, chính trị, tổ chức cho việc thành lập Đảng."
+    },
+    {
+      "id": "VNR202-C1A-036",
+      "type": "choice",
+      "prompt": "Phong trào đình công, bãi công của công nhân Việt Nam trong thời kỳ 1925 - 1930 thuộc khuynh hướng chính trị nào?",
+      "options": [
+        "Khuynh hướng phong kiến.",
+        "Khuynh hướng dân chủ tư sản.",
+        "Khuynh hướng cải cách chính trị ôn hòa.",
+        "Khuynh hướng vô sản."
+      ],
+      "correct": 3,
+      "explanation": "Phong trào công nhân 1925–1930 mang tính tự giác, theo khuynh hướng vô sản."
+    },
+    {
+      "id": "VNR202-C1A-037",
+      "type": "choice",
+      "prompt": "Chi bộ cộng sản đầu tiên ở Việt Nam thành lập vào:",
+      "options": [
+        "Tháng 3/1928.",
+        "Tháng 3/1929.",
+        "Tháng 2/1930.",
+        "Tháng 3/1935."
+      ],
+      "correct": 1,
+      "explanation": "Chi bộ cộng sản đầu tiên thành lập tháng 3/1929 tại 5D Hàm Long, Hà Nội."
+    },
+    {
+      "id": "VNR202-C1A-038",
+      "type": "choice",
+      "prompt": "Tổ chức cộng sản nào ra đời đầu tiên ở Việt Nam?",
+      "options": [
+        "Hội Việt Nam cách mạng Thanh niên.",
+        "Đông Dương cộng sản Liên đoàn.",
+        "An Nam cộng sản Đảng.",
+        "Đông Dương cộng sản Đảng."
+      ],
+      "correct": 3,
+      "explanation": "Đông Dương Cộng sản Đảng (6/1929) là tổ chức cộng sản đầu tiên ở Việt Nam."
+    },
+    {
+      "id": "VNR202-C1A-039",
+      "type": "choice",
+      "prompt": "Hội Việt Nam cách mạng Thanh niên được hiểu là:",
+      "options": [
+        "Tổ chức tiền thân của Đảng.",
+        "Hoạt động cách mạng.",
+        "Tuyên truyền giáo dục.",
+        "Ba nhận định trên đúng."
+      ],
+      "correct": 3,
+      "explanation": "Hội Việt Nam Cách mạng Thanh niên vừa là tổ chức tiền thân của Đảng, vừa hoạt động cách mạng và tuyên truyền giáo dục."
+    },
+    {
+      "id": "VNR202-C1A-040",
+      "type": "choice",
+      "prompt": "Nguyên nhân chủ yếu nào dẫn đến sự thất bại của các phong trào yêu nước theo khuynh hướng phong kiến và dân chủ tư sản ở Việt Nam cuối thế kỷ XIX đầu thế kỷ XX?",
+      "options": [
+        "Do sự đàn áp khốc liệt của thực dân Pháp.",
+        "Do chưa có một chính đảng tiên phong lãnh đạo và thiếu đường lối cứu nước đúng đắn.",
+        "Do lực lượng cách mạng còn non yếu, thiếu vũ khí hiện đại.",
+        "Do giai cấp tư sản và tiểu tư sản còn non yếu, dễ thỏa hiệp."
+      ],
+      "correct": 1,
+      "explanation": "Nguyên nhân chủ yếu là thiếu một chính đảng tiên phong và đường lối cứu nước đúng đắn."
+    },
+    {
+      "id": "VNR202-C1A-041",
+      "type": "choice",
+      "prompt": "Tính chất của xã hội Việt Nam dưới sự thống trị của thực dân Pháp là gì?",
+      "options": [
+        "Xã hội phong kiến thuần túy.",
+        "Xã hội thuộc địa nửa phong kiến.",
+        "Xã hội tư bản chủ nghĩa phát triển.",
+        "Xã hội nửa thuộc địa."
+      ],
+      "correct": 1,
+      "explanation": "Dưới ách Pháp, xã hội Việt Nam là xã hội thuộc địa nửa phong kiến."
+    },
+    {
+      "id": "VNR202-C1A-042",
+      "type": "choice",
+      "prompt": "Dưới tác động của chính sách khai thác thuộc địa của thực dân Pháp, giai cấp nào mới ra đời ở Việt Nam và mang bản chất cách mạng triệt để nhất?",
+      "options": [
+        "Giai cấp tư sản dân tộc.",
+        "Giai cấp tiểu tư sản.",
+        "Giai cấp công nhân.",
+        "Giai cấp địa chủ phong kiến."
+      ],
+      "correct": 2,
+      "explanation": "Giai cấp công nhân ra đời từ khai thác thuộc địa, có tinh thần cách mạng triệt để nhất."
+    },
+    {
+      "id": "VNR202-C1A-043",
+      "type": "choice",
+      "prompt": "Hai mâu thuẫn cơ bản và chủ yếu trong xã hội Việt Nam thuộc địa nửa phong kiến đầu thế kỷ XX là gì?",
+      "options": [
+        "Mâu thuẫn giữa giai cấp tư sản với giai cấp vô sản và giữa nông dân với địa chủ.",
+        "Mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân Pháp xâm lược và giữa nhân dân (chủ yếu là nông dân) với giai cấp địa chủ phong kiến.",
+        "Mâu thuẫn giữa giai cấp tiểu tư sản với thực dân Pháp và giữa công nhân với tư sản.",
+        "Mâu thuẫn giữa triều đình nhà Nguyễn với thực dân Pháp và giữa nông dân với tư sản."
+      ],
+      "correct": 1,
+      "explanation": "Hai mâu thuẫn cơ bản: dân tộc Việt Nam với thực dân Pháp, và nhân dân (chủ yếu là nông dân) với địa chủ phong kiến."
+    },
+    {
+      "id": "VNR202-C1A-044",
+      "type": "choice",
+      "prompt": "Trong hai mâu thuẫn cơ bản của xã hội Việt Nam dưới chế độ thuộc địa nửa phong kiến, mâu thuẫn nào là mâu thuẫn chủ yếu và gay gắt nhất?",
+      "options": [
+        "Mâu thuẫn giữa nông dân với địa chủ phong kiến.",
+        "Mâu thuẫn giữa công nhân với tư sản.",
+        "Mâu thuẫn giữa toàn thể dân tộc Việt Nam với đế quốc Pháp xâm lược và tay sai.",
+        "Mâu thuẫn giữa tiểu tư sản trí thức với chính quyền thực dân."
+      ],
+      "correct": 2,
+      "explanation": "Mâu thuẫn dân tộc (dân tộc Việt Nam với đế quốc Pháp và tay sai) là mâu thuẫn chủ yếu, gay gắt nhất."
+    },
+    {
+      "id": "VNR202-C1A-045",
+      "type": "choice",
+      "prompt": "Phong trào Cần Vương (1885 - 1896) thất bại đã chứng tỏ điều gì?",
+      "options": [
+        "Ngọn cờ phong kiến đã lỗi thời, không đủ sức giải quyết nhiệm vụ giải phóng dân tộc.",
+        "Nhân dân Việt Nam không có tinh thần yêu nước chống ngoại xâm.",
+        "Thực dân Pháp quá mạnh không thể đánh bại.",
+        "Giai cấp nông dân không có khả năng tham gia cách mạng."
+      ],
+      "correct": 0,
+      "explanation": "Cần Vương thất bại cho thấy ngọn cờ phong kiến đã lỗi thời."
+    },
+    {
+      "id": "VNR202-C1A-046",
+      "type": "choice",
+      "prompt": "Xu hướng cứu nước của cụ Phan Bội Châu đầu thế kỷ XX là gì?",
+      "options": [
+        "Dựa vào Pháp để tiến hành cải cách kinh tế, văn hóa.",
+        "Sử dụng bạo lực cách mạng, dựa vào sự giúp đỡ của Nhật Bản để đánh đuổi thực dân Pháp.",
+        "Phát động khởi nghĩa nông dân ở vùng rừng núi phía Bắc.",
+        "Kết hợp đấu tranh chính trị với đấu tranh vũ trang theo con đường vô sản."
+      ],
+      "correct": 1,
+      "explanation": "Phan Bội Châu theo xu hướng bạo động, dựa vào Nhật để đánh Pháp (phong trào Đông Du)."
+    },
+    {
+      "id": "VNR202-C1A-047",
+      "type": "choice",
+      "prompt": "Xu hướng cứu nước của cụ Phan Châu Trinh đầu thế kỷ XX là gì?",
+      "options": [
+        "Dựa vào Nhật Bản để đánh đuổi thực dân Pháp.",
+        "Tiến hành cải cách, khai dân trí, chấn dân khí, hậu dân sinh, ỷ Pháp cầu tiến bộ.",
+        "Thành lập chính đảng của giai cấp vô sản để lãnh đạo cách mạng.",
+        "Tổ chức ám sát các viên chức cao cấp của thực dân Pháp."
+      ],
+      "correct": 1,
+      "explanation": "Phan Châu Trinh theo xu hướng cải cách: khai dân trí, chấn dân khí, hậu dân sinh, \"ỷ Pháp cầu tiến bộ\"."
+    },
+    {
+      "id": "VNR202-C1A-048",
+      "type": "choice",
+      "prompt": "Nguyễn Tất Thành ra đi tìm đường cứu nước vào ngày tháng năm nào, tại đâu?",
+      "options": [
+        "Ngày 3/2/1930 tại Hương Cảng (Trung Quốc).",
+        "Ngày 5/6/1911 tại bến cảng Nhà Rồng (Sài Gòn).",
+        "Ngày 18/6/1919 tại Pari (Pháp).",
+        "Ngày 28/1/1941 tại Pác Bó (Cao Bằng)."
+      ],
+      "correct": 1,
+      "explanation": "Ngày 5/6/1911, Nguyễn Tất Thành ra đi từ bến Nhà Rồng."
+    },
+    {
+      "id": "VNR202-C1A-049",
+      "type": "choice",
+      "prompt": "Sự kiện nào đánh dấu Nguyễn Ái Quốc đã tìm thấy con đường cứu nước đúng đắn cho dân tộc Việt Nam?",
+      "options": [
+        "Gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Vécxây (6/1919).",
+        "Đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin (7/1920).",
+        "Tham gia sáng lập Đảng Cộng sản Pháp tại Đại hội Tua (12/1920).",
+        "Thành lập Hội Việt Nam Cách mạng Thanh niên (6/1925)."
+      ],
+      "correct": 1,
+      "explanation": "Đọc Luận cương của Lênin (7/1920), Nguyễn Ái Quốc tìm thấy con đường cứu nước đúng đắn."
+    },
+    {
+      "id": "VNR202-C1A-050",
+      "type": "choice",
+      "prompt": "Tổ chức tiền thân nào có vai trò trực tiếp truyền bá chủ nghĩa Mác - Lênin vào phong trào công nhân và phong trào yêu nước Việt Nam?",
+      "options": [
+        "Tân Việt Cách mạng Đảng.",
+        "Việt Nam Quốc dân Đảng.",
+        "Hội Việt Nam Cách mạng Thanh niên.",
+        "Đông Dương Cộng sản Liên đoàn."
+      ],
+      "correct": 2,
+      "explanation": "Hội Việt Nam Cách mạng Thanh niên truyền bá chủ nghĩa Mác – Lênin vào phong trào công nhân và phong trào yêu nước."
+    },
+    {
+      "id": "VNR202-C1A-051",
+      "type": "choice",
+      "prompt": "Ba nhân tố dẫn đến sự ra đời của Đảng Cộng sản Việt Nam đầu năm 1930 là gì?",
+      "options": [
+        "Chủ nghĩa Mác - Lênin, phong trào công nhân và phong trào yêu nước.",
+        "Chủ nghĩa Mác - Lênin, phong trào nông dân và phong trào trí thức.",
+        "Tư tưởng Hồ Chí Minh, phong trào công nhân và sự giúp đỡ của Quốc tế Cộng sản.",
+        "Phong trào yêu nước, phong trào nông dân và sự ủng hộ của Đảng Cộng sản Pháp."
+      ],
+      "correct": 0,
+      "explanation": "Đảng ra đời từ sự kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước."
+    },
+    {
+      "id": "VNR202-C1A-052",
+      "type": "choice",
+      "prompt": "Cương lĩnh chính trị đầu tiên của Đảng (2/1930) xác định phương hướng chiến lược của cách mạng Việt Nam là gì?",
+      "options": [
+        "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản.",
+        "Làm cách mạng xã hội chủ nghĩa ngay từ đầu.",
+        "Làm cách mạng dân chủ tư sản kiểu cũ.",
+        "Chỉ tập trung làm cách mạng ruộng đất cho nông dân."
+      ],
+      "correct": 0,
+      "explanation": "Cương lĩnh đầu tiên chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
+    },
+    {
+      "id": "VNR202-C1A-053",
+      "type": "choice",
+      "prompt": "Văn kiện nào sau đây không thuộc Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam?",
+      "options": [
+        "Chánh cương vắn tắt của Đảng.",
+        "Sách lược vắn tắt của Đảng.",
+        "Chương trình tóm tắt của Đảng.",
+        "Luận cương chính trị của Đảng Cộng sản Đông Dương."
+      ],
+      "correct": 3,
+      "explanation": "Luận cương chính trị (10/1930) là văn kiện riêng do Trần Phú soạn, không thuộc Cương lĩnh đầu tiên."
+    },
+    {
+      "id": "VNR202-C1A-054",
+      "type": "choice",
+      "prompt": "Ý nghĩa lịch sử lớn nhất của sự kiện thành lập Đảng Cộng sản Việt Nam (3/2/1930) là gì?",
+      "options": [
+        "Chấm dứt sự khủng hoảng bế tắc về đường lối cứu nước và giai cấp lãnh đạo của cách mạng Việt Nam.",
+        "Đánh dấu sự thắng lợi hoàn toàn của cuộc cách mạng giải phóng dân tộc.",
+        "Làm cho thực dân Pháp phải nhượng bộ và trao trả độc lập cho Việt Nam.",
+        "Đưa Việt Nam trở thành một nước xã hội chủ nghĩa."
+      ],
+      "correct": 0,
+      "explanation": "Thành lập Đảng chấm dứt khủng hoảng về đường lối cứu nước và giai cấp lãnh đạo."
+    },
+    {
+      "id": "VNR202-C1A-055",
+      "type": "choice",
+      "prompt": "Cương lĩnh chính trị đầu tiên của Đảng (2/1930) do ai soạn thảo?",
+      "options": [
+        "Trần Phú.",
+        "Nguyễn Ái Quốc.",
+        "Lê Hồng Phong.",
+        "Hà Huy Tập."
+      ],
+      "correct": 1,
+      "explanation": "Nguyễn Ái Quốc soạn thảo Cương lĩnh chính trị đầu tiên (Chánh cương, Sách lược vắn tắt)."
+    },
+    {
+      "id": "VNR202-C1A-056",
+      "type": "choice",
+      "prompt": "Cơ quan ngôn luận đầu tiên của Đảng Cộng sản Việt Nam sau khi thành lập là tờ báo nào?",
+      "options": [
+        "Báo Thanh niên.",
+        "Báo Người cùng khổ.",
+        "Báo Tranh đấu.",
+        "Báo Nhân dân."
+      ],
+      "correct": 2,
+      "explanation": "Theo đáp án tài liệu, báo Tranh đấu là cơ quan ngôn luận đầu tiên của Đảng sau khi thành lập."
+    },
+    {
+      "id": "VNR202-C1A-057",
+      "type": "choice",
+      "prompt": "Nội dung nào sau đây phản ánh đúng bản chất của giai cấp công nhân Việt Nam?",
+      "options": [
+        "Là giai cấp gắn liền với nền sản xuất đại công nghiệp, có tinh thần cách mạng triệt để, có ý thức tổ chức kỷ luật cao và có mối liên hệ máu thịt với giai cấp nông dân.",
+        "Là giai cấp chiếm số lượng đông đảo nhất trong xã hội Việt Nam đầu thế kỷ XX.",
+        "Là giai cấp có nhiều tài sản và tư liệu sản xuất lớn.",
+        "Là giai cấp chỉ đấu tranh đòi quyền lợi kinh tế cục bộ."
+      ],
+      "correct": 0,
+      "explanation": "Giai cấp công nhân gắn với nền sản xuất đại công nghiệp, có tính tổ chức, kỷ luật và tinh thần cách mạng triệt để."
+    },
+    {
+      "id": "VNR202-C1A-058",
+      "type": "choice",
+      "prompt": "Phong trào công nhân Việt Nam chuyển từ đấu tranh tự phát sang đấu tranh tự giác được đánh dấu bằng sự kiện tiêu biểu nào?",
+      "options": [
+        "Cuộc bãi công của công nhân xưởng đóng tàu Ba Son (Sài Gòn) tháng 8/1925.",
+        "Cuộc bãi công của công nhân đồn điền cao su Phú Riềng năm 1930.",
+        "Cuộc biểu tình của công nhân Vinh - Bến Thủy ngày 1/5/1930.",
+        "Cuộc bãi công của công nhân mỏ than Hòn Gai năm 1936."
+      ],
+      "correct": 0,
+      "explanation": "Bãi công Ba Son (8/1925) đánh dấu bước chuyển của phong trào công nhân từ tự phát sang tự giác."
+    },
+    {
+      "id": "VNR202-C1A-059",
+      "type": "choice",
+      "prompt": "Tờ báo \"Le Paria\" (Người cùng khổ) do Nguyễn Ái Quốc đồng sáng lập và làm chủ bút được xuất bản tại Pháp vào năm nào?",
+      "options": [
+        "Năm 1919.",
+        "Năm 1920.",
+        "Năm 1922.",
+        "Năm 1925."
+      ],
+      "correct": 2,
+      "explanation": "Báo Le Paria (Người cùng khổ) được xuất bản tại Pháp năm 1922."
+    },
+    {
+      "id": "VNR202-C1A-060",
+      "type": "choice",
+      "prompt": "Tác phẩm \"Đường Kách mệnh\" (1927) của Nguyễn Ái Quốc là tập hợp các bài giảng của Người tại đâu?",
+      "options": [
+        "Trường Đại học Phương Đông ở Mátxcơva (Liên Xô).",
+        "Các lớp huấn luyện cán bộ cách mạng tại Quảng Châu (Trung Quốc).",
+        "Các buổi sinh hoạt của Hội Liên hiệp thuộc địa tại Pari (Pháp).",
+        "Lớp huấn luyện cán bộ tại Pác Bó (Cao Bằng)."
+      ],
+      "correct": 1,
+      "explanation": "\"Đường Kách mệnh\" tập hợp bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện cán bộ ở Quảng Châu."
+    },
+    {
+      "id": "VNR202-C1A-061",
+      "type": "choice",
+      "prompt": "Tổ chức cộng sản nào ra đời ở Trung Kỳ (9/1929) trên cơ sở sự phân hóa của Tân Việt Cách mạng Đảng?",
+      "options": [
+        "Đông Dương Cộng sản Đảng.",
+        "An Nam Cộng sản Đảng.",
+        "Đông Dương Cộng sản Liên đoàn.",
+        "Hội Việt Nam Cách mạng Thanh niên."
+      ],
+      "correct": 2,
+      "explanation": "Đông Dương Cộng sản Liên đoàn (9/1929) ra đời từ sự phân hóa của Tân Việt Cách mạng Đảng."
+    },
+    {
+      "id": "VNR202-C1A-062",
+      "type": "choice",
+      "prompt": "Chi bộ cộng sản đầu tiên của Việt Nam được thành lập vào tháng 3/1929 tại số nhà 5D phố Hàm Long (Hà Nội) gồm có mấy đảng viên?",
+      "options": [
+        "5 đảng viên.",
+        "7 đảng viên.",
+        "9 đảng viên.",
+        "12 đảng viên."
+      ],
+      "correct": 1,
+      "explanation": "Chi bộ cộng sản đầu tiên (3/1929, 5D Hàm Long) gồm 7 đảng viên."
+    },
+    {
+      "id": "VNR202-C1A-063",
+      "type": "choice",
+      "prompt": "Về lực lượng cách mạng, Cương lĩnh chính trị đầu tiên của Đảng (2/1930) chủ trương tập hợp những giai cấp, tầng lớp nào?",
+      "options": [
+        "Chỉ tập hợp giai cấp công nhân và giai cấp nông dân.",
+        "Tập hợp công nhân, nông dân, đồng thời đoàn kết với tiểu tư sản, trí thức, trung nông; còn đối với phú nông, trung, tiểu địa chủ và tư bản An Nam chưa rõ mặt phản cách mạng thì phải lợi dụng hoặc làm cho họ trung lập.",
+        "Liên minh với toàn bộ giai cấp địa chủ và tư sản mại bản.",
+        "Chỉ dựa vào tầng lớp trí thức và học sinh, sinh viên."
+      ],
+      "correct": 1,
+      "explanation": "Cương lĩnh đầu tiên lấy công nhân, nông dân làm gốc, đồng thời đoàn kết tiểu tư sản, trí thức, trung nông và lôi kéo hoặc trung lập các tầng lớp khác."
+    },
+    {
+      "id": "VNR202-C1A-064",
+      "type": "choice",
+      "prompt": "Cuộc bãi công của công nhân Ba Son (8/1925) có điểm gì mới so với các cuộc đấu tranh của công nhân Việt Nam trước đó?",
+      "options": [
+        "Không chỉ đòi quyền lợi kinh tế thuần túy mà còn thể hiện tinh thần đoàn kết quốc tế vô sản (ngăn cản tàu chiến Pháp chở lính sang đàn áp cách mạng Trung Quốc) và có tổ chức lãnh đạo chặt chẽ.",
+        "Là cuộc đấu tranh đầu tiên có sự tham gia của giai cấp địa chủ.",
+        "Đã giành được chính quyền về tay giai cấp công nhân tại Sài Gòn.",
+        "Do Quốc tế Cộng sản trực tiếp cử người sang chỉ huy."
+      ],
+      "correct": 0,
+      "explanation": "Bãi công Ba Son vừa đòi quyền lợi vừa mang tính quốc tế vô sản (ngăn tàu Pháp sang đàn áp cách mạng Trung Quốc)."
+    },
+    {
+      "id": "VNR202-C1A-065",
+      "type": "choice",
+      "prompt": "Phong trào \"Vô sản hóa\" do Hội Việt Nam Cách mạng Thanh niên phát động từ năm 1928 nhằm mục đích gì?",
+      "options": [
+        "Đưa hội viên vào các nhà máy, hầm mỏ, đồn điền để cùng lao động và sinh hoạt với công nhân, qua đó rèn luyện lập trường giai cấp và truyền bá chủ nghĩa Mác - Lênin vào phong trào công nhân.",
+        "Kêu gọi giai cấp tư sản từ bỏ tài sản để gia nhập giai cấp vô sản.",
+        "Vận động nông dân rời bỏ ruộng đất lên thành thị làm công nhân.",
+        "Thành lập các công đoàn hợp pháp dưới sự cho phép của chính quyền thực dân."
+      ],
+      "correct": 0,
+      "explanation": "\"Vô sản hóa\" (1928) đưa hội viên vào nhà máy, hầm mỏ, đồn điền để rèn luyện và truyền bá chủ nghĩa Mác – Lênin."
+    },
+    {
+      "id": "VNR202-C1A-066",
+      "type": "choice",
+      "prompt": "Tác phẩm \"Bản án chế độ thực dân Pháp\" của Nguyễn Ái Quốc được xuất bản lần đầu tiên bằng tiếng Pháp tại Pari vào năm nào?",
+      "options": [
+        "Năm 1920.",
+        "Năm 1922.",
+        "Năm 1925.",
+        "Năm 1927."
+      ],
+      "correct": 2,
+      "explanation": "\"Bản án chế độ thực dân Pháp\" xuất bản lần đầu tại Pari năm 1925."
+    },
+    {
+      "id": "VNR202-C1A-067",
+      "type": "choice",
+      "prompt": "Điểm sáng tạo nổi bật của Nguyễn Ái Quốc trong việc vận dụng học thuyết Mác - Lênin vào điều kiện cụ thể của Việt Nam khi thành lập Đảng là gì?",
+      "options": [
+        "Kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước Việt Nam.",
+        "Chỉ dựa vào phong trào công nhân ở các khu công nghiệp lớn.",
+        "Đặt nhiệm vụ đấu tranh giai cấp lên trên nhiệm vụ giải phóng dân tộc.",
+        "Chờ đợi cách mạng vô sản thắng lợi ở chính quốc rồi mới làm cách mạng ở thuộc địa."
+      ],
+      "correct": 0,
+      "explanation": "Sáng tạo của Nguyễn Ái Quốc là kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và phong trào yêu nước."
+    },
+    {
+      "id": "VNR202-C1A-068",
+      "type": "choice",
+      "prompt": "Trong Cương lĩnh chính trị đầu tiên (2/1930), Nguyễn Ái Quốc xác định lực lượng nào là gốc của cách mạng?",
+      "options": [
+        "Công nhân và nông dân.",
+        "Tiểu tư sản và trí thức.",
+        "Tư sản dân tộc và địa chủ vừa và nhỏ.",
+        "Học sinh và sinh viên."
+      ],
+      "correct": 0,
+      "explanation": "Cương lĩnh đầu tiên xác định công nhân và nông dân là gốc của cách mạng."
+    }
+  ]
+}
